@@ -1,0 +1,111 @@
+{
+ "id": "digest",
+ "source": {
+  "name": "AI-generated summary (claude-sonnet-5-5)",
+  "url": "https://www.anthropic.com/",
+  "license": null
+ },
+ "status": "ok",
+ "fetchedAt": "2026-12-05T05:24:08.987Z",
+ "lastSuccessAt": "2026-12-05T05:24:08.987Z",
+ "error": null,
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "inputTokens": 1886,
+  "outputTokens": 498
+ },
+ "attempts": 1,
+ "firstAttemptDropped": [],
+ "droppedParagraphs": [],
+ "droppedIds": [],
+ "data": {
+  "label": "AI-generated",
+  "paragraphs": [
+   {
+    "text": "In today's headlines on conflict, ianslive.in reports that India condemns attacks on commercial shipping and guarantees safety to its seafaring community. The Times of India reports that 20 Indian seafarers have been killed in conflicts this year. Maitland Mercury reports four killed at a Kyiv mall in a third straight daytime raid.",
+    "sources": [
+     {
+      "title": "Concerned India condemns attacks on commercial shipping, guarantees safety to its seafaring community",
+      "source": "ianslive.in",
+      "url": "https://ianslive.in/concerned-india-condemns-attacks-on-commercial-shipping-guarantees-safety-to-its-seafaring-community--20261204155253"
+     },
+     {
+      "title": "Four killed at Kyiv mall in third straight daytime raid",
+      "source": "maitlandmercury.com.au",
+      "url": "https://www.maitlandmercury.com.au/story/9403028/four-killed-at-kyiv-mall-in-third-straight-daytime-raid/"
+     },
+     {
+      "title": "Paid a heavy price: 20 Indian seafarers killed in conflicts this year | India News",
+      "source": "timesofindia.indiatimes.com",
+      "url": "https://timesofindia.indiatimes.com/india/paid-a-heavy-price-20-indian-seafarers-killed-in-conflicts-this-year/articleshow/136439796.cms"
+     }
+    ]
+   },
+   {
+    "text": "On work and AI, Xinhua reports the U.S. private sector added 76,000 jobs in November. Fox32chicago.com reports Amazon cuts more jobs across Kindle, books, HR and other divisions, and digit.in also reports cuts of hundreds of jobs. Phoronix reports SUSE is laying off 10% of its workforce due to AI and automation. Gadgetreview.com and jsdev.space publish pieces saying AI layoffs are backfiring as companies rehire workers.",
+    "sources": [
+     {
+      "title": "Roundup: U. S. private sector adds 76,000 jobs in Nov .- Xinhua",
+      "source": "english.news.cn",
+      "url": "https://english.news.cn/northamerica/20261204/cd8d7d411ffb4a8b961e404d1cf7c877/c.html"
+     },
+     {
+      "title": "Amazon cuts more jobs across Kindle, books, HR and other divisions",
+      "source": "fox32chicago.com",
+      "url": "https://www.fox32chicago.com/news/amazon-job-cuts-across-divisions"
+     },
+     {
+      "title": "Amazon layoffs: Company cuts hundreds of jobs across Kindle, books and HR units, here is why",
+      "source": "digit.in",
+      "url": "https://www.digit.in/news/general/amazon-layoffs-company-cuts-hundreds-of-jobs-across-kindle-books-and-hr-units-here-is-why.html"
+     },
+     {
+      "title": "SUSE Laying Off 10% of Its Workforce Due to AI and Automation",
+      "source": "phoronix.com (via Hacker News)",
+      "url": "https://www.phoronix.com/news/SUSE-Layoffs-10p-AI"
+     },
+     {
+      "title": "AI Layoffs Backfire as Companies Start Rehiring Workers",
+      "source": "jsdev.space (via Hacker News)",
+      "url": "https://jsdev.space/companies-rehiring-workers/"
+     },
+     {
+      "title": "The AI Layoff Experiment Is Backfiring as Companies Rehire Humans",
+      "source": "gadgetreview.com (via Hacker News)",
+      "url": "https://www.gadgetreview.com/the-ai-layoff-experiment-is-backfiring-and-companies-are-quietly-rehiring-humans"
+     }
+    ]
+   },
+   {
+    "text": "The USGS recorded an M6.4 earthquake in the Fiji region, an M5.2 earthquake 33 km WSW of Nanwalek, Alaska, an M4.8 earthquake 9 km NW of Point MacKenzie, Alaska, an M4.4 earthquake 18 km SE of Silver Springs, Nevada, and an M4.0 earthquake 7 km WSW of Manhattan Beach, CA.",
+    "sources": [
+     {
+      "title": "M6.4 earthquake — Fiji region",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm"
+     },
+     {
+      "title": "M4.0 earthquake — 7 km WSW of Manhattan Beach, CA",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584824"
+     },
+     {
+      "title": "M4.8 earthquake — 9 km NW of Point MacKenzie, Alaska",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji"
+     },
+     {
+      "title": "M5.2 earthquake — 33 km WSW of Nanwalek, Alaska",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh"
+     },
+     {
+      "title": "M4.4 earthquake — 18 km SE of Silver Springs, Nevada",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927657"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "generatedAt": "2026-12-05T13:39:45.152Z",
+ "sources": {
+  "climate": {
+   "status": "ok",
+   "fetchedAt": "2026-12-05T05:24:07.258Z",
+   "lastSuccessAt": "2026-12-05T05:24:07.258Z",
+   "error": null,
+   "mode": null
+  },
+  "curated": {
+   "status": "ok",
+   "fetchedAt": "2026-12-05T13:39:45.139Z",
+   "lastSuccessAt": "2026-12-05T13:39:45.139Z",
+   "error": null,
+   "mode": null
+  },
+  "digest": {
+   "status": "ok",
+   "fetchedAt": "2026-12-05T05:24:08.987Z",
+   "lastSuccessAt": "2026-12-05T05:24:08.987Z",
+   "error": null,
+   "mode": null
+  },
+  "eonet": {
+   "status": "ok",
+   "fetchedAt": "2026-12-05T13:37:47.242Z",
+   "lastSuccessAt": "2026-12-05T13:37:47.242Z",
+   "error": null,
+   "mode": null
+  },
+  "gdelt-doc": {
+   "status": "partial",
+   "fetchedAt": "2026-12-05T13:37:50.199Z",
+   "lastSuccessAt": "2026-12-05T13:37:50.199Z",
+   "error": null,
+   "mode": null
+  },
+  "gdelt-events": {
+   "status": "ok",
+   "fetchedAt": "2026-12-05T13:37:49.809Z",
+   "lastSuccessAt": "2026-12-05T13:37:49.809Z",
+   "error": null,
+   "mode": null
+  },
+  "index": {
+   "status": "ok",
+   "fetchedAt": "2026-12-05T13:39:45.145Z",
+   "lastSuccessAt": "2026-12-05T13:39:45.145Z",
+   "error": null,
+   "mode": null
+  },
+  "pulse": {
+   "status": "ok",
+   "fetchedAt": "2026-12-05T13:39:42.110Z",
+   "lastSuccessAt": "2026-12-05T13:39:42.110Z",
+   "error": null,
+   "mode": null
+  },
+  "ucdp": {
+   "status": "ok",
+   "fetchedAt": "2026-12-05T05:24:03.318Z",
+   "lastSuccessAt": "2026-12-05T05:24:03.318Z",
+   "error": null,
+   "mode": "downloads"
+  },
+  "usgs": {
+   "status": "ok",
+   "fetchedAt": "2026-12-05T13:37:47.057Z",
+   "lastSuccessAt": "2026-12-05T13:37:47.057Z",
+   "error": null,
+   "mode": null
+  },
+  "worldbank": {
+   "status": "ok",
+   "fetchedAt": "2026-12-05T05:23:59.631Z",
+   "lastSuccessAt": "2026-12-05T05:23:59.631Z",
+   "error": null,
+   "mode": null
+  }
+ }
+}
