@@ -1,0 +1,468 @@
+{
+ "id": "gdelt-doc",
+ "source": {
+  "name": "GDELT Project — DOC 2.0 API",
+  "url": "https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/",
+  "license": "Free to use with attribution to the GDELT Project"
+ },
+ "status": "partial",
+ "fetchedAt": "2026-12-06T17:37:47.413Z",
+ "lastSuccessAt": "2026-12-06T17:37:47.413Z",
+ "error": null,
+ "queriesOk": 1,
+ "queriesTotal": 5,
+ "data": {
+  "queries": {
+   "conflictHeadlines": {
+    "key": "conflictHeadlines",
+    "mode": "artlist",
+    "query": "(\"armed conflict\" OR airstrike OR shelling) sourcelang:english",
+    "timespan": "24h",
+    "label": null,
+    "status": "stale",
+    "fetchedAt": "2026-12-06T15:38:05.520Z",
+    "error": "HTTP 429 from api.gdeltproject.org: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset:",
+    "items": [
+     {
+      "title": "US, France, EU Demand Halt to Kabila-led Rebel Offensive on Uvira, Rwandan Troop Withdrawal",
+      "domain": "chimpreports.com",
+      "language": "English",
+      "date": "2026-12-06T04:15:00Z",
+      "url": "https://chimpreports.com/us-france-eu-demand-halt-to-kabila-led-rebel-offensive-on-uvira-rwandan-troop-withdrawal/"
+     },
+     {
+      "title": "Pakistan says all attackers dead following mining camp attack that killed 8 hostages",
+      "domain": "koreatimes.co.kr",
+      "language": "English",
+      "date": "2026-12-06T04:15:00Z",
+      "url": "https://www.koreatimes.co.kr/world/20261206/pakistan-says-all-attackers-dead-following-mining-camp-attack-that-killed-8-hostages"
+     },
+     {
+      "title": "DRC Warplanes Strike Rebel - Held Kamanyola Near Rwanda Border as Battle for Uvira Intensifies",
+      "domain": "chimpreports.com",
+      "language": "English",
+      "date": "2026-12-06T04:15:00Z",
+      "url": "https://chimpreports.com/drc-warplanes-strike-rebel-held-kamanyola-near-rwanda-border-as-battle-for-uvira-intensifies/"
+     }
+    ]
+   },
+   "aiLayoffHeadlines": {
+    "key": "aiLayoffHeadlines",
+    "mode": "artlist",
+    "query": "(layoffs OR \"job cuts\") (\"artificial intelligence\" OR automation) sourcelang:english",
+    "timespan": "72h",
+    "label": null,
+    "status": "ok",
+    "fetchedAt": "2026-12-06T17:38:28.530Z",
+    "error": null,
+    "items": [
+     {
+      "title": "Bill Gates Just Warned AI Will Erase Jobs. His Foundation Sold Its Last Microsoft Share, and Garbage Trucks Now Pay Him and the Foundation About $1 Million a Day",
+      "domain": "247wallst.com",
+      "language": "English",
+      "date": "2026-12-06T04:15:00Z",
+      "url": "https://247wallst.com/investing/2026/12/05/bill-gates-just-warned-ai-will-erase-jobs-his-foundation-sold-its-last-microsoft-share-and-garbage-trucks-now-pay-him-and-the-foundation-about-1-million-a-day/"
+     },
+     {
+      "title": "U. S. loses 6,000 jobs but unemployment falls as retirements, immigration crackdown reshape job marke – Butler Eagle",
+      "domain": "butlereagle.com",
+      "language": "English",
+      "date": "2026-12-05T12:30:00Z",
+      "url": "https://www.butlereagle.com/20261205/u-s-loses-6000-jobs-but-unemployment-falls-as-retirements-immigration-crackdown-reshape-job-marke/"
+     },
+     {
+      "title": "Roundup: U. S. private sector adds 76,000 jobs in Nov .- Xinhua",
+      "domain": "english.news.cn",
+      "language": "English",
+      "date": "2026-12-04T03:30:00Z",
+      "url": "https://english.news.cn/northamerica/20261204/cd8d7d411ffb4a8b961e404d1cf7c877/c.html"
+     }
+    ]
+   },
+   "coverageArmedConflict": {
+    "key": "coverageArmedConflict",
+    "mode": "timelinevol",
+    "query": "\"armed conflict\"",
+    "timespan": "30d",
+    "label": "armed conflict",
+    "status": "stale",
+    "fetchedAt": "2026-12-06T06:08:51.075Z",
+    "error": "HTTP 429 from api.gdeltproject.org: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset:",
+    "items": [
+     {
+      "date": "2026-11-07",
+      "value": 0.0737
+     },
+     {
+      "date": "2026-11-08",
+      "value": 0.0567
+     },
+     {
+      "date": "2026-11-09",
+      "value": 0.0747
+     },
+     {
+      "date": "2026-11-10",
+      "value": 0.0663
+     },
+     {
+      "date": "2026-11-11",
+      "value": 0.0703
+     },
+     {
+      "date": "2026-11-12",
+      "value": 0.1751
+     },
+     {
+      "date": "2026-11-13",
+      "value": 0.1151
+     },
+     {
+      "date": "2026-11-14",
+      "value": 0.0846
+     },
+     {
+      "date": "2026-11-15",
+      "value": 0.1649
+     },
+     {
+      "date": "2026-11-16",
+      "value": 0
+     },
+     {
+      "date": "2026-11-18",
+      "value": 0.0324
+     },
+     {
+      "date": "2026-11-19",
+      "value": 0.2136
+     },
+     {
+      "date": "2026-11-20",
+      "value": 0.0835
+     },
+     {
+      "date": "2026-11-21",
+      "value": 0.0853
+     },
+     {
+      "date": "2026-11-22",
+      "value": 0.2467
+     },
+     {
+      "date": "2026-11-23",
+      "value": 0.1499
+     },
+     {
+      "date": "2026-11-24",
+      "value": 0.1108
+     },
+     {
+      "date": "2026-11-25",
+      "value": 0.1367
+     },
+     {
+      "date": "2026-11-26",
+      "value": 0.0852
+     },
+     {
+      "date": "2026-11-27",
+      "value": 0.1167
+     },
+     {
+      "date": "2026-11-28",
+      "value": 0.1348
+     },
+     {
+      "date": "2026-11-29",
+      "value": 0.1832
+     },
+     {
+      "date": "2026-11-30",
+      "value": 0.1451
+     },
+     {
+      "date": "2026-12-01",
+      "value": 0.1682
+     },
+     {
+      "date": "2026-12-02",
+      "value": 0.0988
+     },
+     {
+      "date": "2026-12-03",
+      "value": 0.0961
+     },
+     {
+      "date": "2026-12-04",
+      "value": 0.2416
+     },
+     {
+      "date": "2026-12-05",
+      "value": 0.1214
+     },
+     {
+      "date": "2026-12-06",
+      "value": 0.3425
+     }
+    ]
+   },
+   "coverageCeasefire": {
+    "key": "coverageCeasefire",
+    "mode": "timelinevol",
+    "query": "ceasefire",
+    "timespan": "30d",
+    "label": "ceasefire",
+    "status": "stale",
+    "fetchedAt": "2026-12-06T15:09:21.578Z",
+    "error": "HTTP 429 from api.gdeltproject.org: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset:",
+    "items": [
+     {
+      "date": "2026-11-07",
+      "value": 0.3215
+     },
+     {
+      "date": "2026-11-08",
+      "value": 0.3685
+     },
+     {
+      "date": "2026-11-09",
+      "value": 0.2613
+     },
+     {
+      "date": "2026-11-10",
+      "value": 0.2763
+     },
+     {
+      "date": "2026-11-11",
+      "value": 0.2485
+     },
+     {
+      "date": "2026-11-12",
+      "value": 0.2994
+     },
+     {
+      "date": "2026-11-13",
+      "value": 0.4028
+     },
+     {
+      "date": "2026-11-14",
+      "value": 0.536
+     },
+     {
+      "date": "2026-11-15",
+      "value": 0.3299
+     },
+     {
+      "date": "2026-11-16",
+      "value": 0.1754
+     },
+     {
+      "date": "2026-11-18",
+      "value": 0.3244
+     },
+     {
+      "date": "2026-11-19",
+      "value": 0.49
+     },
+     {
+      "date": "2026-11-20",
+      "value": 0.2338
+     },
+     {
+      "date": "2026-11-21",
+      "value": 0.3741
+     },
+     {
+      "date": "2026-11-22",
+      "value": 0.3084
+     },
+     {
+      "date": "2026-11-23",
+      "value": 0.1999
+     },
+     {
+      "date": "2026-11-24",
+      "value": 0.171
+     },
+     {
+      "date": "2026-11-25",
+      "value": 0.2014
+     },
+     {
+      "date": "2026-11-26",
+      "value": 0.2694
+     },
+     {
+      "date": "2026-11-27",
+      "value": 0.2262
+     },
+     {
+      "date": "2026-11-28",
+      "value": 0.2438
+     },
+     {
+      "date": "2026-11-29",
+      "value": 0.3503
+     },
+     {
+      "date": "2026-11-30",
+      "value": 0.4082
+     },
+     {
+      "date": "2026-12-01",
+      "value": 0.2128
+     },
+     {
+      "date": "2026-12-02",
+      "value": 0.3046
+     },
+     {
+      "date": "2026-12-03",
+      "value": 0.1701
+     },
+     {
+      "date": "2026-12-04",
+      "value": 0.1798
+     },
+     {
+      "date": "2026-12-05",
+      "value": 0.5867
+     },
+     {
+      "date": "2026-12-06",
+      "value": 0.3425
+     }
+    ]
+   },
+   "coverageSanctions": {
+    "key": "coverageSanctions",
+    "mode": "timelinevol",
+    "query": "sanctions",
+    "timespan": "30d",
+    "label": "sanctions",
+    "status": "stale",
+    "fetchedAt": "2026-12-06T13:09:46.998Z",
+    "error": "HTTP 429 from api.gdeltproject.org: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset:",
+    "items": [
+     {
+      "date": "2026-11-07",
+      "value": 0.9812
+     },
+     {
+      "date": "2026-11-08",
+      "value": 0.8859
+     },
+     {
+      "date": "2026-11-09",
+      "value": 1.314
+     },
+     {
+      "date": "2026-11-10",
+      "value": 1.0314
+     },
+     {
+      "date": "2026-11-11",
+      "value": 0.9894
+     },
+     {
+      "date": "2026-11-12",
+      "value": 1.3682
+     },
+     {
+      "date": "2026-11-13",
+      "value": 0.94
+     },
+     {
+      "date": "2026-11-14",
+      "value": 0.7616
+     },
+     {
+      "date": "2026-11-15",
+      "value": 1.1545
+     },
+     {
+      "date": "2026-11-16",
+      "value": 0.8772
+     },
+     {
+      "date": "2026-11-18",
+      "value": 1.0704
+     },
+     {
+      "date": "2026-11-19",
+      "value": 1.1057
+     },
+     {
+      "date": "2026-11-20",
+      "value": 1.0356
+     },
+     {
+      "date": "2026-11-21",
+      "value": 0.9253
+     },
+     {
+      "date": "2026-11-22",
+      "value": 0.8859
+     },
+     {
+      "date": "2026-11-23",
+      "value": 0.9995
+     },
+     {
+      "date": "2026-11-24",
+      "value": 1.1798
+     },
+     {
+      "date": "2026-11-25",
+      "value": 1.0865
+     },
+     {
+      "date": "2026-11-26",
+      "value": 0.9692
+     },
+     {
+      "date": "2026-11-27",
+      "value": 0.9959
+     },
+     {
+      "date": "2026-11-28",
+      "value": 1.0801
+     },
+     {
+      "date": "2026-11-29",
+      "value": 0.9114
+     },
+     {
+      "date": "2026-11-30",
+      "value": 0.9947
+     },
+     {
+      "date": "2026-12-01",
+      "value": 1.1233
+     },
+     {
+      "date": "2026-12-02",
+      "value": 0.8192
+     },
+     {
+      "date": "2026-12-03",
+      "value": 0.6876
+     },
+     {
+      "date": "2026-12-04",
+      "value": 1.2193
+     },
+     {
+      "date": "2026-12-05",
+      "value": 0.7485
+     },
+     {
+      "date": "2026-12-06",
+      "value": 1.5411
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "id": "digest",
+ "source": {
+  "name": "AI-generated summary (claude-sonnet-5-5)",
+  "url": "https://www.anthropic.com/",
+  "license": null
+ },
+ "status": "ok",
+ "fetchedAt": "2026-12-06T05:24:10.030Z",
+ "lastSuccessAt": "2026-12-06T05:24:10.030Z",
+ "error": null,
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "inputTokens": 1942,
+  "outputTokens": 509
+ },
+ "attempts": 1,
+ "firstAttemptDropped": [],
+ "droppedParagraphs": [],
+ "droppedIds": [],
+ "data": {
+  "label": "AI-generated",
+  "paragraphs": [
+   {
+    "text": "In today's headlines on conflict, aljazeera.com asks whether Pakistan can protect its biggest mining bet after an attack at Reko Diq. timesofearth.com reports that militants seize 30 hostages, including foreign nationals, in a deadly Pakistan mine attack. Winnipeg Free Press and dailyadvance.com report that Saudi Arabia accuses Houthis of a port attack.",
+    "sources": [
+     {
+      "title": "Reko Diq attack: Can Pakistan protect its biggest mining bet?",
+      "source": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet"
+     },
+     {
+      "title": "Militants seize 30 hostages including foreign nationals in deadly Pakistan mine attack",
+      "source": "timesofearth.com",
+      "url": "https://www.timesofearth.com/2026/12/05/militants-seize-30-hostages-including-foreign-nationals-in-deadly-pakistan-mine-attack/"
+     },
+     {
+      "title": "Saudi Arabia accuses Houthis of port attack, and other Mideast news – Winnipeg Free Press",
+      "source": "winnipegfreepress.com",
+      "url": "https://www.winnipegfreepress.com/world/2026/12/05/saudi-arabia-accuses-houthis-of-port-attack-and-other-mideast-news"
+     },
+     {
+      "title": "Saudi Arabia accuses Houthis of port attack, and other Mideast news",
+      "source": "dailyadvance.com",
+      "url": "http://www.dailyadvance.com/news/national/saudi-arabia-accuses-houthis-of-port-attack-and-other-mideast-news/article_eed4bfab-9924-557f-90d3-6ad20ed4cd77.html"
+     }
+    ]
+   },
+   {
+    "text": "On work and AI, Xinhua reports the U.S. private sector adds 76,000 jobs in November, while Butler Eagle reports the U.S. loses 6,000 jobs but unemployment falls. cfodive.com says AI-related job cuts resurge in November, and phoronix.com reports SUSE is laying off 10% of its workforce due to AI and automation. jsdev.space carries a headline saying AI layoffs backfire as companies start rehiring workers.",
+    "sources": [
+     {
+      "title": "U. S. loses 6,000 jobs but unemployment falls as retirements, immigration crackdown reshape job marke – Butler Eagle",
+      "source": "butlereagle.com",
+      "url": "https://www.butlereagle.com/20261205/u-s-loses-6000-jobs-but-unemployment-falls-as-retirements-immigration-crackdown-reshape-job-marke/"
+     },
+     {
+      "title": "Roundup: U. S. private sector adds 76,000 jobs in Nov .- Xinhua",
+      "source": "english.news.cn",
+      "url": "https://english.news.cn/northamerica/20261204/cd8d7d411ffb4a8b961e404d1cf7c877/c.html"
+     },
+     {
+      "title": "AI-related job cuts resurge in November",
+      "source": "cfodive.com (via Hacker News)",
+      "url": "https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/"
+     },
+     {
+      "title": "AI Layoffs Backfire as Companies Start Rehiring Workers",
+      "source": "jsdev.space (via Hacker News)",
+      "url": "https://jsdev.space/companies-rehiring-workers/"
+     },
+     {
+      "title": "SUSE Laying Off 10% of Its Workforce Due to AI and Automation",
+      "source": "phoronix.com (via Hacker News)",
+      "url": "https://www.phoronix.com/news/SUSE-Layoffs-10p-AI"
+     }
+    ]
+   },
+   {
+    "text": "The USGS lists an M6.4 earthquake in the Fiji region, an M5.2 earthquake 33 km WSW of Nanwalek, Alaska, an M4.8 earthquake 9 km NW of Point MacKenzie, Alaska, an M4.4 earthquake 18 km SE of Silver Springs, Nevada, and an M4.0 earthquake 7 km WSW of Manhattan Beach, CA.",
+    "sources": [
+     {
+      "title": "M6.4 earthquake — Fiji region",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm"
+     },
+     {
+      "title": "M4.0 earthquake — 7 km WSW of Manhattan Beach, CA",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584824"
+     },
+     {
+      "title": "M4.8 earthquake — 9 km NW of Point MacKenzie, Alaska",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji"
+     },
+     {
+      "title": "M5.2 earthquake — 33 km WSW of Nanwalek, Alaska",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh"
+     },
+     {
+      "title": "M4.4 earthquake — 18 km SE of Silver Springs, Nevada",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927657"
+     }
+    ]
+   }
+  ]
+ }
+}
