@@ -1,0 +1,121 @@
+{
+ "id": "digest",
+ "source": {
+  "name": "AI-generated summary (claude-sonnet-5-5)",
+  "url": "https://www.anthropic.com/",
+  "license": null
+ },
+ "status": "ok",
+ "fetchedAt": "2026-12-12T05:24:53.286Z",
+ "lastSuccessAt": "2026-12-12T05:24:53.286Z",
+ "error": null,
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "inputTokens": 4430,
+  "outputTokens": 1007
+ },
+ "attempts": 2,
+ "firstAttemptDropped": [
+  {
+   "text": "In today's headlines on work and AI, several iHeart radio station sites (kfyr.ih",
+   "reason": "not in cited headlines: California"
+  }
+ ],
+ "droppedParagraphs": [],
+ "droppedIds": [],
+ "data": {
+  "label": "AI-generated",
+  "paragraphs": [
+   {
+    "text": "In today's headlines on work and AI, several iHeart radio station sites (kfyr.iheart.com, kfab.iheart.com, 1360kktx.iheart.com, 590kqnt.iheart.com, kxic.iheart.com, wrak.iheart.com and newsradiori.iheart.com) carry a headline stating that CA companies must report AI-driven layoffs.",
+    "sources": [
+     {
+      "title": "CA Companies Must Report AI - Driven Layoffs | KFYR 550 AM / 99. 7 FM",
+      "source": "kfyr.iheart.com",
+      "url": "https://kfyr.iheart.com/content/2026-12-09-ca-companies-must-report-ai-driven-layoffs/"
+     },
+     {
+      "title": "CA Companies Must Report AI - Driven Layoffs | NewsRadio 1110 KFAB",
+      "source": "kfab.iheart.com",
+      "url": "https://kfab.iheart.com/content/2026-12-09-ca-companies-must-report-ai-driven-layoffs/"
+     },
+     {
+      "title": "CA Companies Must Report AI - Driven Layoffs | NewsRadio 1360 KKTX",
+      "source": "1360kktx.iheart.com",
+      "url": "https://1360kktx.iheart.com/content/2026-12-09-ca-companies-must-report-ai-driven-layoffs/"
+     },
+     {
+      "title": "CA Companies Must Report AI - Driven Layoffs",
+      "source": "590kqnt.iheart.com",
+      "url": "https://590kqnt.iheart.com/content/2026-12-09-ca-companies-must-report-ai-driven-layoffs/"
+     },
+     {
+      "title": "CA Companies Must Report AI - Driven Layoffs | Sports Radio 800 KXIC",
+      "source": "kxic.iheart.com",
+      "url": "https://kxic.iheart.com/content/2026-12-09-ca-companies-must-report-ai-driven-layoffs/"
+     },
+     {
+      "title": "CA Companies Must Report AI - Driven Layoffs | News Radio 1400 WRAK",
+      "source": "wrak.iheart.com",
+      "url": "https://wrak.iheart.com/content/2026-12-09-ca-companies-must-report-ai-driven-layoffs/"
+     }
+    ]
+   },
+   {
+    "text": "newsweek.com (via Hacker News) has headlines about states that require companies to admit AI is taking jobs in layoffs. cfodive.com (via Hacker News) reports that AI-related job cuts resurge in November. Other Hacker News links include a 2tinteractive.com piece titled \"The AI Layoff Alibi: Capex Cannibalism and the White-Collar Exodus\" and a youtube.com video on Kotlin, layoffs and AI.",
+    "sources": [
+     {
+      "title": "These States Require Companies to Admit AI Is Taking Your Job in Layoffs",
+      "source": "newsweek.com (via Hacker News)",
+      "url": "https://www.newsweek.com/these-states-require-companies-to-admit-ai-is-taking-your-job-in-layoffs-12791895"
+     },
+     {
+      "title": "AI-related job cuts resurge in November",
+      "source": "cfodive.com (via Hacker News)",
+      "url": "https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/"
+     },
+     {
+      "title": "The AI Layoff Alibi: Capex Cannibalism and the White-Collar Exodus",
+      "source": "2tinteractive.com (via Hacker News)",
+      "url": "https://2tinteractive.com/watch/episodes/5717/"
+     },
+     {
+      "title": "Kotlin 2026: Layoffs, AI, Google – Is the Golden Age Over? Jake Wharton Explains",
+      "source": "youtube.com (via Hacker News)",
+      "url": "https://www.youtube.com/watch?v=9WjPdgOK-68"
+     }
+    ]
+   },
+   {
+    "text": "On earthquakes, the USGS lists an M5.2 quake 8 km NNW of Minto, Alaska, an M4.8 quake 9 km NW of Point MacKenzie, Alaska, and an M6.4 quake in the Fiji region. It also lists an M3.6 quake 9 km WSW of Hermosa Beach, CA, and an M4.0 quake 7 km WSW of Manhattan Beach, CA.",
+    "sources": [
+     {
+      "title": "M5.2 earthquake — 8 km NNW of Minto, Alaska",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv"
+     },
+     {
+      "title": "M3.6 earthquake — 9 km WSW of Hermosa Beach, CA",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586944"
+     },
+     {
+      "title": "M6.4 earthquake — Fiji region",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm"
+     },
+     {
+      "title": "M4.0 earthquake — 7 km WSW of Manhattan Beach, CA",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584824"
+     },
+     {
+      "title": "M4.8 earthquake — 9 km NW of Point MacKenzie, Alaska",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji"
+     }
+    ]
+   }
+  ]
+ }
+}

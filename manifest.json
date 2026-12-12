@@ -1,0 +1,82 @@
+{
+ "generatedAt": "2026-12-12T13:09:33.123Z",
+ "sources": {
+  "climate": {
+   "status": "stale",
+   "fetchedAt": "2026-12-12T05:24:52.376Z",
+   "lastSuccessAt": "2026-12-09T05:24:30.575Z",
+   "error": "climate: upstream format changed — $: expected header month,2t,clim_91-20,ano_91-20,offset_pi,ano_pi, got date,t2m,clim_1991_2020,anom_1991_2020,offset_1850_1900,anom_1850_1900",
+   "mode": null
+  },
+  "curated": {
+   "status": "ok",
+   "fetchedAt": "2026-12-12T13:09:33.115Z",
+   "lastSuccessAt": "2026-12-12T13:09:33.115Z",
+   "error": null,
+   "mode": null
+  },
+  "digest": {
+   "status": "ok",
+   "fetchedAt": "2026-12-12T05:24:53.286Z",
+   "lastSuccessAt": "2026-12-12T05:24:53.286Z",
+   "error": null,
+   "mode": null
+  },
+  "eonet": {
+   "status": "ok",
+   "fetchedAt": "2026-12-12T13:07:45.111Z",
+   "lastSuccessAt": "2026-12-12T13:07:45.111Z",
+   "error": null,
+   "mode": null
+  },
+  "gdelt-doc": {
+   "status": "partial",
+   "fetchedAt": "2026-12-12T13:07:45.589Z",
+   "lastSuccessAt": "2026-12-12T13:07:45.589Z",
+   "error": null,
+   "mode": null
+  },
+  "gdelt-events": {
+   "status": "ok",
+   "fetchedAt": "2026-12-12T13:07:45.334Z",
+   "lastSuccessAt": "2026-12-12T13:07:45.334Z",
+   "error": null,
+   "mode": null
+  },
+  "index": {
+   "status": "ok",
+   "fetchedAt": "2026-12-12T13:09:33.118Z",
+   "lastSuccessAt": "2026-12-12T13:09:33.118Z",
+   "error": null,
+   "mode": null
+  },
+  "pulse": {
+   "status": "ok",
+   "fetchedAt": "2026-12-12T13:09:30.601Z",
+   "lastSuccessAt": "2026-12-12T13:09:30.601Z",
+   "error": null,
+   "mode": null
+  },
+  "ucdp": {
+   "status": "ok",
+   "fetchedAt": "2026-12-12T05:24:48.740Z",
+   "lastSuccessAt": "2026-12-12T05:24:48.740Z",
+   "error": null,
+   "mode": "downloads"
+  },
+  "usgs": {
+   "status": "ok",
+   "fetchedAt": "2026-12-12T13:07:44.899Z",
+   "lastSuccessAt": "2026-12-12T13:07:44.899Z",
+   "error": null,
+   "mode": null
+  },
+  "worldbank": {
+   "status": "ok",
+   "fetchedAt": "2026-12-12T05:24:00.090Z",
+   "lastSuccessAt": "2026-12-12T05:24:00.090Z",
+   "error": null,
+   "mode": null
+  }
+ }
+}
