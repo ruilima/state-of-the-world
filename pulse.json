@@ -1,0 +1,128 @@
+{
+ "id": "pulse",
+ "source": {
+  "name": "Hacker News (Algolia) and arXiv",
+  "url": "https://hn.algolia.com/api",
+  "license": "Titles and links only. Thank you to arXiv for use of its open access interoperability."
+ },
+ "status": "ok",
+ "fetchedAt": "2026-12-19T20:09:41.912Z",
+ "lastSuccessAt": "2026-12-19T20:09:41.912Z",
+ "error": null,
+ "data": {
+  "hn": [
+   {
+    "title": "'China Shock' in 2000s led to mass layoffs. Can the U.S. better prepare for AI?",
+    "date": "2026-12-17T17:59:26Z",
+    "points": 6,
+    "url": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
+    "discussion": "https://news.ycombinator.com/item?id=50939702"
+   },
+   {
+    "title": "AI anxiety moves from layoff worries to existential fears",
+    "date": "2026-12-16T18:47:23Z",
+    "points": 5,
+    "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/ai-anxiety-moves-layoff-worries-existential-fears-2026-12-16/",
+    "discussion": "https://news.ycombinator.com/item?id=50924007"
+   },
+   {
+    "title": "The AI Job Destroyer Isn't Mass Layoffs, but a Silent Hiring Freeze",
+    "date": "2026-12-16T13:25:46Z",
+    "points": 6,
+    "url": "https://www.wsj.com/tech/ai/ai-job-market-3f8b974b",
+    "discussion": "https://news.ycombinator.com/item?id=50919295"
+   },
+   {
+    "title": "Ask HN: Who's hiring more due to AI?",
+    "date": "2026-12-15T22:29:33Z",
+    "points": 9,
+    "url": "https://news.ycombinator.com/item?id=50911750",
+    "discussion": "https://news.ycombinator.com/item?id=50911750"
+   },
+   {
+    "title": "Employers in California Required to Announce AI-Based Layoffs Starting Jan. 1",
+    "date": "2026-12-12T18:14:42Z",
+    "points": 3,
+    "url": "https://gizmodo.com/employers-in-california-required-to-announce-ai-based-layoffs-starting-jan-1-2000852008",
+    "discussion": "https://news.ycombinator.com/item?id=50867913"
+   },
+   {
+    "title": "These States Require Companies to Admit AI Is Taking Your Job in Layoffs",
+    "date": "2026-12-07T16:12:18Z",
+    "points": 3,
+    "url": "https://www.newsweek.com/these-states-require-companies-to-admit-ai-is-taking-your-job-in-layoffs-12791895",
+    "discussion": "https://news.ycombinator.com/item?id=50796927"
+   },
+   {
+    "title": "States Require Companies to Admit AI Is Taking Your Job in Layoffs",
+    "date": "2026-12-07T03:09:16Z",
+    "points": 3,
+    "url": "https://www.newsweek.com/these-states-require-companies-to-admit-ai-is-taking-your-job-in-layoffs-12791895",
+    "discussion": "https://news.ycombinator.com/item?id=50790529"
+   },
+   {
+    "title": "AI-related job cuts resurge in November",
+    "date": "2026-12-05T18:46:44Z",
+    "points": 3,
+    "url": "https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/",
+    "discussion": "https://news.ycombinator.com/item?id=50776538"
+   },
+   {
+    "title": "The AI Layoff Alibi: Capex Cannibalism and the White-Collar Exodus",
+    "date": "2026-11-25T23:44:08Z",
+    "points": 2,
+    "url": "https://2tinteractive.com/watch/episodes/5717/",
+    "discussion": "https://news.ycombinator.com/item?id=50649338"
+   },
+   {
+    "title": "Kotlin 2026: Layoffs, AI, Google – Is the Golden Age Over? Jake Wharton Explains",
+    "date": "2026-11-15T15:38:23Z",
+    "points": 2,
+    "url": "https://www.youtube.com/watch?v=9WjPdgOK-68",
+    "discussion": "https://news.ycombinator.com/item?id=50507726"
+   }
+  ],
+  "arxiv": [
+   {
+    "title": "Predicting a National Survey Without Its Data",
+    "date": "2026-12-16T09:46:03Z",
+    "url": "https://arxiv.org/abs/2612.26238v1"
+   },
+   {
+    "title": "A Framework for Skill Gap Detection and Training Recommendation Using Large Language Models and Reasoning",
+    "date": "2026-12-15T15:16:04Z",
+    "url": "https://arxiv.org/abs/2612.24647v1"
+   },
+   {
+    "title": "Structural Macroeconomics with AI Agents",
+    "date": "2026-12-08T23:58:32Z",
+    "url": "https://arxiv.org/abs/2612.14106v1"
+   },
+   {
+    "title": "All You Need Is Yiji: A Grand Unified Theory of Ontological Lag",
+    "date": "2026-11-26T18:16:12Z",
+    "url": "https://arxiv.org/abs/2611.36505v1"
+   },
+   {
+    "title": "Beyond Gentrification: quantifying the economic, social and cultural dimensions of neighbourhood change through housing markets and digital traces",
+    "date": "2026-11-25T11:39:27Z",
+    "url": "https://arxiv.org/abs/2611.34214v1"
+   },
+   {
+    "title": "Decision Models as Scalable Economic Surrogates that Capture Human Variation",
+    "date": "2026-11-03T19:47:00Z",
+    "url": "https://arxiv.org/abs/2611.05553v1"
+   },
+   {
+    "title": "Is AI Widening the Wage Gap? A Hybrid Agentic Simulation for Labor Equity",
+    "date": "2026-09-27T08:50:23Z",
+    "url": "https://arxiv.org/abs/2609.33367v3"
+   },
+   {
+    "title": "When AI Enters the Workplace, Who Faces Greater Risks? A Gendered Analysis",
+    "date": "2026-09-18T13:27:50Z",
+    "url": "https://arxiv.org/abs/2609.21756v1"
+   }
+  ]
+ }
+}

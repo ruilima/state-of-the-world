@@ -1,0 +1,428 @@
+{
+ "id": "gdelt-doc",
+ "source": {
+  "name": "GDELT Project — DOC 2.0 API",
+  "url": "https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/",
+  "license": "Free to use with attribution to the GDELT Project"
+ },
+ "status": "partial",
+ "fetchedAt": "2026-12-19T20:07:53.379Z",
+ "lastSuccessAt": "2026-12-19T20:07:53.379Z",
+ "error": null,
+ "queriesOk": 1,
+ "queriesTotal": 5,
+ "data": {
+  "queries": {
+   "conflictHeadlines": {
+    "key": "conflictHeadlines",
+    "mode": "artlist",
+    "query": "(\"armed conflict\" OR airstrike OR shelling) sourcelang:english",
+    "timespan": "24h",
+    "label": null,
+    "status": "stale",
+    "fetchedAt": "2026-12-19T19:38:05.761Z",
+    "error": "HTTP 429 from api.gdeltproject.org: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset:",
+    "items": [
+     {
+      "title": "US military strike on a boat in the Caribbean kills 3 people",
+      "domain": "mynbc5.com",
+      "language": "English",
+      "date": "2026-12-19T08:30:00Z",
+      "url": "https://www.mynbc5.com/article/us-military-strike-on-a-boat-accused-of-smuggling-drugs-in-the-caribbean-kills-3-people/74748420"
+     }
+    ]
+   },
+   "aiLayoffHeadlines": {
+    "key": "aiLayoffHeadlines",
+    "mode": "artlist",
+    "query": "(layoffs OR \"job cuts\") (\"artificial intelligence\" OR automation) sourcelang:english",
+    "timespan": "72h",
+    "label": null,
+    "status": "stale",
+    "fetchedAt": "2026-12-19T18:08:27.810Z",
+    "error": "HTTP 429 from api.gdeltproject.org: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset:",
+    "items": [
+     {
+      "title": "AI anxiety moves from layoff worries to existential fears",
+      "domain": "cp24.com",
+      "language": "English",
+      "date": "2026-12-16T21:15:00Z",
+      "url": "https://www.cp24.com/news/world/2026/12/16/ai-anxiety-moves-from-layoff-worries-to-existential-fears/"
+     }
+    ]
+   },
+   "coverageArmedConflict": {
+    "key": "coverageArmedConflict",
+    "mode": "timelinevol",
+    "query": "\"armed conflict\"",
+    "timespan": "30d",
+    "label": "armed conflict",
+    "status": "stale",
+    "fetchedAt": "2026-12-19T19:38:55.680Z",
+    "error": "HTTP 429 from api.gdeltproject.org: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset:",
+    "items": [
+     {
+      "date": "2026-11-20",
+      "value": 0.0835
+     },
+     {
+      "date": "2026-11-21",
+      "value": 0.0853
+     },
+     {
+      "date": "2026-11-22",
+      "value": 0.2467
+     },
+     {
+      "date": "2026-11-23",
+      "value": 0.1499
+     },
+     {
+      "date": "2026-11-24",
+      "value": 0.1108
+     },
+     {
+      "date": "2026-11-25",
+      "value": 0.1367
+     },
+     {
+      "date": "2026-11-26",
+      "value": 0.0852
+     },
+     {
+      "date": "2026-11-27",
+      "value": 0.1167
+     },
+     {
+      "date": "2026-11-28",
+      "value": 0.1348
+     },
+     {
+      "date": "2026-11-29",
+      "value": 0.1832
+     },
+     {
+      "date": "2026-11-30",
+      "value": 0.1451
+     },
+     {
+      "date": "2026-12-01",
+      "value": 0.1682
+     },
+     {
+      "date": "2026-12-02",
+      "value": 0.0988
+     },
+     {
+      "date": "2026-12-03",
+      "value": 0.0961
+     },
+     {
+      "date": "2026-12-04",
+      "value": 0.2416
+     },
+     {
+      "date": "2026-12-05",
+      "value": 0.1214
+     },
+     {
+      "date": "2026-12-06",
+      "value": 0.1819
+     },
+     {
+      "date": "2026-12-07",
+      "value": 0.2417
+     },
+     {
+      "date": "2026-12-08",
+      "value": 0.1513
+     },
+     {
+      "date": "2026-12-09",
+      "value": 0.1694
+     },
+     {
+      "date": "2026-12-10",
+      "value": 0.0803
+     },
+     {
+      "date": "2026-12-12",
+      "value": 0
+     },
+     {
+      "date": "2026-12-13",
+      "value": 0
+     },
+     {
+      "date": "2026-12-14",
+      "value": 0.0711
+     },
+     {
+      "date": "2026-12-15",
+      "value": 0.3571
+     },
+     {
+      "date": "2026-12-16",
+      "value": 0.0779
+     },
+     {
+      "date": "2026-12-17",
+      "value": 0.1721
+     },
+     {
+      "date": "2026-12-19",
+      "value": 0.2491
+     }
+    ]
+   },
+   "coverageCeasefire": {
+    "key": "coverageCeasefire",
+    "mode": "timelinevol",
+    "query": "ceasefire",
+    "timespan": "30d",
+    "label": "ceasefire",
+    "status": "stale",
+    "fetchedAt": "2026-12-19T16:09:22.706Z",
+    "error": "HTTP 429 from api.gdeltproject.org: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset:",
+    "items": [
+     {
+      "date": "2026-11-20",
+      "value": 0.2338
+     },
+     {
+      "date": "2026-11-21",
+      "value": 0.3741
+     },
+     {
+      "date": "2026-11-22",
+      "value": 0.3084
+     },
+     {
+      "date": "2026-11-23",
+      "value": 0.1999
+     },
+     {
+      "date": "2026-11-24",
+      "value": 0.171
+     },
+     {
+      "date": "2026-11-25",
+      "value": 0.2014
+     },
+     {
+      "date": "2026-11-26",
+      "value": 0.2694
+     },
+     {
+      "date": "2026-11-27",
+      "value": 0.2262
+     },
+     {
+      "date": "2026-11-28",
+      "value": 0.2438
+     },
+     {
+      "date": "2026-11-29",
+      "value": 0.3503
+     },
+     {
+      "date": "2026-11-30",
+      "value": 0.4082
+     },
+     {
+      "date": "2026-12-01",
+      "value": 0.2128
+     },
+     {
+      "date": "2026-12-02",
+      "value": 0.3046
+     },
+     {
+      "date": "2026-12-03",
+      "value": 0.1701
+     },
+     {
+      "date": "2026-12-04",
+      "value": 0.1798
+     },
+     {
+      "date": "2026-12-05",
+      "value": 0.5867
+     },
+     {
+      "date": "2026-12-06",
+      "value": 0.6366
+     },
+     {
+      "date": "2026-12-07",
+      "value": 0.4834
+     },
+     {
+      "date": "2026-12-08",
+      "value": 0.1261
+     },
+     {
+      "date": "2026-12-09",
+      "value": 0.1694
+     },
+     {
+      "date": "2026-12-10",
+      "value": 0.2812
+     },
+     {
+      "date": "2026-12-12",
+      "value": 0.3883
+     },
+     {
+      "date": "2026-12-13",
+      "value": 0.9159
+     },
+     {
+      "date": "2026-12-14",
+      "value": 1.2091
+     },
+     {
+      "date": "2026-12-15",
+      "value": 0.3247
+     },
+     {
+      "date": "2026-12-16",
+      "value": 0.2672
+     },
+     {
+      "date": "2026-12-17",
+      "value": 0.2212
+     },
+     {
+      "date": "2026-12-19",
+      "value": 0.7474
+     }
+    ]
+   },
+   "coverageSanctions": {
+    "key": "coverageSanctions",
+    "mode": "timelinevol",
+    "query": "sanctions",
+    "timespan": "30d",
+    "label": "sanctions",
+    "status": "ok",
+    "fetchedAt": "2026-12-19T20:09:41.911Z",
+    "error": null,
+    "items": [
+     {
+      "date": "2026-11-20",
+      "value": 1.0356
+     },
+     {
+      "date": "2026-11-21",
+      "value": 0.9253
+     },
+     {
+      "date": "2026-11-22",
+      "value": 0.8859
+     },
+     {
+      "date": "2026-11-23",
+      "value": 0.9995
+     },
+     {
+      "date": "2026-11-24",
+      "value": 1.1798
+     },
+     {
+      "date": "2026-11-25",
+      "value": 1.0865
+     },
+     {
+      "date": "2026-11-26",
+      "value": 0.9692
+     },
+     {
+      "date": "2026-11-27",
+      "value": 0.9959
+     },
+     {
+      "date": "2026-11-28",
+      "value": 1.0801
+     },
+     {
+      "date": "2026-11-29",
+      "value": 0.9114
+     },
+     {
+      "date": "2026-11-30",
+      "value": 0.9947
+     },
+     {
+      "date": "2026-12-01",
+      "value": 1.1233
+     },
+     {
+      "date": "2026-12-02",
+      "value": 0.8192
+     },
+     {
+      "date": "2026-12-03",
+      "value": 0.6876
+     },
+     {
+      "date": "2026-12-04",
+      "value": 1.2193
+     },
+     {
+      "date": "2026-12-05",
+      "value": 0.7485
+     },
+     {
+      "date": "2026-12-06",
+      "value": 0.8791
+     },
+     {
+      "date": "2026-12-07",
+      "value": 0.9323
+     },
+     {
+      "date": "2026-12-08",
+      "value": 1.3115
+     },
+     {
+      "date": "2026-12-09",
+      "value": 1.1245
+     },
+     {
+      "date": "2026-12-10",
+      "value": 1.3858
+     },
+     {
+      "date": "2026-12-12",
+      "value": 0.7767
+     },
+     {
+      "date": "2026-12-13",
+      "value": 0.5438
+     },
+     {
+      "date": "2026-12-14",
+      "value": 1.458
+     },
+     {
+      "date": "2026-12-15",
+      "value": 1.1039
+     },
+     {
+      "date": "2026-12-16",
+      "value": 1.0242
+     },
+     {
+      "date": "2026-12-17",
+      "value": 0.8358
+     },
+     {
+      "date": "2026-12-19",
+      "value": 0.7972
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "id": "digest",
+ "source": {
+  "name": "AI-generated summary (claude-sonnet-5-5)",
+  "url": "https://www.anthropic.com/",
+  "license": null
+ },
+ "status": "ok",
+ "fetchedAt": "2026-12-19T05:24:51.858Z",
+ "lastSuccessAt": "2026-12-19T05:24:51.858Z",
+ "error": null,
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "inputTokens": 1475,
+  "outputTokens": 453
+ },
+ "attempts": 1,
+ "firstAttemptDropped": [],
+ "droppedParagraphs": [],
+ "droppedIds": [],
+ "data": {
+  "label": "AI-generated",
+  "paragraphs": [
+   {
+    "text": "In today's headlines on work and AI, cp24.com and reuters.com (via Hacker News) both carry a story titled \"AI anxiety moves from layoff worries to existential fears.\" The WSJ, via Hacker News, runs a piece headlined \"The AI Job Destroyer Isn't Mass Layoffs, but a Silent Hiring Freeze.\"",
+    "sources": [
+     {
+      "title": "AI anxiety moves from layoff worries to existential fears",
+      "source": "cp24.com",
+      "url": "https://www.cp24.com/news/world/2026/12/16/ai-anxiety-moves-from-layoff-worries-to-existential-fears/"
+     },
+     {
+      "title": "AI anxiety moves from layoff worries to existential fears",
+      "source": "reuters.com (via Hacker News)",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/ai-anxiety-moves-layoff-worries-existential-fears-2026-12-16/"
+     },
+     {
+      "title": "The AI Job Destroyer Isn't Mass Layoffs, but a Silent Hiring Freeze",
+      "source": "wsj.com (via Hacker News)",
+      "url": "https://www.wsj.com/tech/ai/ai-job-market-3f8b974b"
+     }
+    ]
+   },
+   {
+    "text": "npr.org (via Hacker News) asks whether the U.S. can better prepare for AI, drawing on the \"China Shock\" of the 2000s that led to mass layoffs. Gizmodo, via Hacker News, reports that employers in California are required to announce AI-based layoffs starting Jan. 1. A post on news.ycombinator.com asks who is hiring more due to AI.",
+    "sources": [
+     {
+      "title": "'China Shock' in 2000s led to mass layoffs. Can the U.S. better prepare for AI?",
+      "source": "npr.org (via Hacker News)",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai"
+     },
+     {
+      "title": "Employers in California Required to Announce AI-Based Layoffs Starting Jan. 1",
+      "source": "gizmodo.com (via Hacker News)",
+      "url": "https://gizmodo.com/employers-in-california-required-to-announce-ai-based-layoffs-starting-jan-1-2000852008"
+     },
+     {
+      "title": "Ask HN: Who's hiring more due to AI?",
+      "source": "news.ycombinator.com (via Hacker News)",
+      "url": "https://news.ycombinator.com/item?id=50911750"
+     }
+    ]
+   },
+   {
+    "text": "On earthquakes, the USGS recorded an M7.1 quake east of Hokkaido, Japan, and an M6.4 quake in the Fiji region. It also listed an M5.4 quake 74 km ENE of Dingxi, China, an M5.2 quake 8 km NNW of Minto, Alaska, and an M3.6 quake 9 km WSW of Hermosa Beach, CA.",
+    "sources": [
+     {
+      "title": "M7.1 earthquake — East of Hokkaido, Japan",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727"
+     },
+     {
+      "title": "M6.4 earthquake — Fiji region",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm"
+     },
+     {
+      "title": "M5.4 earthquake — 74 km ENE of Dingxi, China",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
+     },
+     {
+      "title": "M5.2 earthquake — 8 km NNW of Minto, Alaska",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv"
+     },
+     {
+      "title": "M3.6 earthquake — 9 km WSW of Hermosa Beach, CA",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586944"
+     }
+    ]
+   }
+  ]
+ }
+}

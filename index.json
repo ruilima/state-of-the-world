@@ -1,0 +1,1794 @@
+{
+ "id": "index",
+ "source": {
+  "name": "Own calculation (config/index.json)",
+  "url": null,
+  "license": null
+ },
+ "status": "ok",
+ "fetchedAt": "2026-12-19T20:09:44.953Z",
+ "lastSuccessAt": "2026-12-19T20:09:44.953Z",
+ "error": null,
+ "data": {
+  "value": 43.5,
+  "state": "caution",
+  "bpm": 82,
+  "thresholds": {
+   "caution": 40,
+   "danger": 65,
+   "hysteresis": 3
+  },
+  "weightCovered": 70,
+  "weightTotal": 80,
+  "signals": [
+   {
+    "id": "conflictNews",
+    "name": "Conflict in the news",
+    "explain": "Share of events coded by GDELT in the last 24 hours that are 'material conflict' (assaults, fighting, mass violence). Uses GDELT's 15-minute event files only. Calm 10% and alarm 16% are our choice: in recent days the daily share has been about 12–14%.",
+    "unit": "share of events",
+    "calm": 0.1,
+    "alarm": 0.16,
+    "weight": 20,
+    "source": "gdelt-events",
+    "maxAgeHours": 6,
+    "ageBasis": "download",
+    "dueAt": null,
+    "value": 0.1392,
+    "score": 65.3,
+    "missing": null,
+    "effectiveWeight": 28.6
+   },
+   {
+    "id": "conflictDeaths",
+    "name": "Deaths in organised violence",
+    "explain": "Deaths recorded by UCDP in the latest available month (candidate events, 'best' estimate). Events lasting more than one month are split evenly across their days. Calm 5,000 and alarm 25,000 a month are our choice: 25,000 a month is about 300,000 a year, above the highest yearly battle-death total since 1989 (about 285,000 in 2022, which counts only state-based conflict).",
+    "unit": "deaths per month",
+    "calm": 5000,
+    "alarm": 25000,
+    "weight": 30,
+    "source": "ucdp",
+    "maxAgeHours": 1080,
+    "ageBasis": "download",
+    "dueAt": null,
+    "value": 13588,
+    "score": 42.9,
+    "missing": null,
+    "effectiveWeight": 42.9
+   },
+   {
+    "id": "quakes",
+    "name": "Significant earthquakes",
+    "explain": "Earthquakes the USGS classes as significant in the last 7 days (combines magnitude, damage and felt reports). Calm 1 and alarm 8 a week are our choice: 8 means more than one a day.",
+    "unit": "earthquakes per week",
+    "calm": 1,
+    "alarm": 8,
+    "weight": 10,
+    "source": "usgs",
+    "maxAgeHours": 6,
+    "ageBasis": "download",
+    "dueAt": null,
+    "value": 2,
+    "score": 14.3,
+    "missing": null,
+    "effectiveWeight": 14.3
+   },
+   {
+    "id": "naturalEvents",
+    "name": "Active storms and volcanoes",
+    "explain": "Severe storms and active volcanoes open in NASA EONET. Wildfires are left out: there are always dozens and they would swamp the signal. Calm 2 and alarm 15 open events are our choice.",
+    "unit": "open events",
+    "calm": 2,
+    "alarm": 15,
+    "weight": 10,
+    "source": "eonet",
+    "maxAgeHours": 12,
+    "ageBasis": "download",
+    "dueAt": null,
+    "value": 6,
+    "score": 30.8,
+    "missing": null,
+    "effectiveWeight": 14.3
+   },
+   {
+    "id": "aiLayoffs",
+    "name": "Pace of job cuts citing AI",
+    "explain": "Last month's US job cuts where companies cited AI (Challenger), divided by the average of the months before it (up to 12). 1 means a normal pace. Calm 0.8 (below the usual pace) and alarm 2.0 (double it) are our choice. Weighted 10, like the earthquake and storm signals and half the conflict-news signal, because the reason is the companies' own.",
+    "unit": "ratio to average",
+    "calm": 0.8,
+    "alarm": 2,
+    "weight": 10,
+    "source": "curated",
+    "maxAgeHours": 840,
+    "ageBasis": "report",
+    "dueAt": "2026-11-05",
+    "value": null,
+    "score": null,
+    "missing": "the Challenger report due on 2026-11-05 has not been added",
+    "effectiveWeight": 0
+   }
+  ],
+  "history": [
+   {
+    "t": "2026-12-12T23:09:36.198Z",
+    "value": 38.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-12T23:39:33.891Z",
+    "value": 38.7,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T00:09:44.749Z",
+    "value": 38.1,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T00:39:44.309Z",
+    "value": 37.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T01:09:39.258Z",
+    "value": 37.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T01:39:29.960Z",
+    "value": 37.8,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T02:09:39.111Z",
+    "value": 37.1,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T02:39:36.914Z",
+    "value": 37.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T03:09:42.314Z",
+    "value": 37,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T03:39:43.585Z",
+    "value": 37.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T04:09:37.779Z",
+    "value": 37.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T04:39:36.665Z",
+    "value": 37,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T05:09:43.349Z",
+    "value": 37,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T05:24:37.399Z",
+    "value": 37,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T05:39:28.360Z",
+    "value": 37.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T06:09:41.860Z",
+    "value": 37.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T06:39:32.659Z",
+    "value": 36.7,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T07:09:47.171Z",
+    "value": 37.4,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T07:39:40.929Z",
+    "value": 36.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T08:09:34.022Z",
+    "value": 36.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T08:39:33.753Z",
+    "value": 36.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T09:09:48.857Z",
+    "value": 36.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T09:39:45.553Z",
+    "value": 36.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T10:09:38.164Z",
+    "value": 36.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T10:39:33.187Z",
+    "value": 36.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T11:09:36.205Z",
+    "value": 35.7,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T11:39:59.034Z",
+    "value": 35.7,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T12:09:52.146Z",
+    "value": 35.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T12:39:39.211Z",
+    "value": 35.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T13:09:55.641Z",
+    "value": 36.1,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T13:39:42.840Z",
+    "value": 36.1,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T14:09:32.987Z",
+    "value": 36.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T14:39:33.853Z",
+    "value": 36.1,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T15:09:38.920Z",
+    "value": 36.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T15:39:36.994Z",
+    "value": 36.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T16:09:35.379Z",
+    "value": 36.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T16:39:38.840Z",
+    "value": 36.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T17:09:43.434Z",
+    "value": 35.9,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T17:39:34.990Z",
+    "value": 36,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T18:09:46.884Z",
+    "value": 36,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T18:39:38.181Z",
+    "value": 36.1,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T19:09:36.201Z",
+    "value": 35.8,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T19:39:39.873Z",
+    "value": 35.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T20:09:35.673Z",
+    "value": 35.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T20:39:28.787Z",
+    "value": 35.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T21:09:32.588Z",
+    "value": 35.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T21:39:44.647Z",
+    "value": 37.7,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T22:09:41.240Z",
+    "value": 37.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T22:39:33.673Z",
+    "value": 37.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T23:09:48.637Z",
+    "value": 37,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-13T23:39:24.217Z",
+    "value": 37,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T00:09:37.960Z",
+    "value": 36.9,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T00:39:33.680Z",
+    "value": 36.9,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T01:09:36.940Z",
+    "value": 36.7,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T01:39:38.291Z",
+    "value": 36,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T02:09:39.194Z",
+    "value": 35.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T02:39:59.827Z",
+    "value": 35.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T03:09:58.547Z",
+    "value": 35.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T03:39:34.637Z",
+    "value": 35.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T04:10:26.639Z",
+    "value": 35.4,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T04:39:40.589Z",
+    "value": 35.4,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T05:09:36.352Z",
+    "value": 35.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T05:24:28.183Z",
+    "value": 35.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T05:39:54.598Z",
+    "value": 35.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T06:09:40.461Z",
+    "value": 35.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T06:39:44.458Z",
+    "value": 35.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T07:10:07.297Z",
+    "value": 35,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T07:39:35.391Z",
+    "value": 35.1,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T08:09:36.344Z",
+    "value": 35.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T08:39:45.367Z",
+    "value": 35.4,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T09:09:33.660Z",
+    "value": 35.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T09:39:34.369Z",
+    "value": 35.1,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T10:09:46.644Z",
+    "value": 35.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T10:39:33.968Z",
+    "value": 35.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T11:09:43.955Z",
+    "value": 35.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T11:40:07.998Z",
+    "value": 35.1,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T12:10:13.147Z",
+    "value": 34.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T12:40:27.311Z",
+    "value": 34.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T13:09:41.121Z",
+    "value": 34.4,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T13:39:46.289Z",
+    "value": 34.4,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T14:09:59.089Z",
+    "value": 34.4,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T14:39:46.490Z",
+    "value": 34.4,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T15:09:41.470Z",
+    "value": 34.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T15:39:38.909Z",
+    "value": 35,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T16:09:34.395Z",
+    "value": 35.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T16:39:40.952Z",
+    "value": 35.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T17:09:38.911Z",
+    "value": 35.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T17:39:43.285Z",
+    "value": 35.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T18:09:43.664Z",
+    "value": 35.4,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T18:39:48.328Z",
+    "value": 35.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T19:09:51.395Z",
+    "value": 35.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T19:39:40.510Z",
+    "value": 35.9,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T20:09:52.231Z",
+    "value": 36.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T20:39:49.045Z",
+    "value": 36,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T21:09:37.314Z",
+    "value": 36.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T21:39:35.167Z",
+    "value": 36.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T22:09:47.039Z",
+    "value": 36.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T22:39:42.578Z",
+    "value": 36.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T23:09:37.036Z",
+    "value": 34.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-14T23:39:28.499Z",
+    "value": 34.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T00:09:34.943Z",
+    "value": 34.4,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T00:39:31.200Z",
+    "value": 34.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T01:09:42.601Z",
+    "value": 34.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T01:39:38.314Z",
+    "value": 34.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T02:09:39.037Z",
+    "value": 34.7,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T02:39:43.537Z",
+    "value": 34.9,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T03:09:38.916Z",
+    "value": 34.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T03:39:47.224Z",
+    "value": 34.9,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T04:09:48.262Z",
+    "value": 34.9,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T04:39:40.127Z",
+    "value": 35,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T05:09:36.375Z",
+    "value": 35.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T05:24:21.730Z",
+    "value": 35.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T05:39:42.097Z",
+    "value": 35,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T06:09:39.506Z",
+    "value": 35.1,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T06:39:34.543Z",
+    "value": 34.9,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T07:09:42.623Z",
+    "value": 35.1,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T07:39:42.401Z",
+    "value": 35.1,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T08:09:50.886Z",
+    "value": 35,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T08:39:44.253Z",
+    "value": 34.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T09:09:47.121Z",
+    "value": 34.4,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T09:39:33.765Z",
+    "value": 34.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T10:09:37.334Z",
+    "value": 34.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T10:39:47.063Z",
+    "value": 34.1,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T11:09:50.147Z",
+    "value": 34.1,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T11:39:49.081Z",
+    "value": 34.4,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T12:09:39.464Z",
+    "value": 34.7,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T12:39:49.743Z",
+    "value": 34.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T13:09:45.195Z",
+    "value": 34.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T13:39:35.549Z",
+    "value": 34.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T14:09:56.521Z",
+    "value": 34.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T14:39:39.235Z",
+    "value": 34.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T15:09:43.964Z",
+    "value": 34.7,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T15:39:40.138Z",
+    "value": 34.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T16:09:52.281Z",
+    "value": 34.4,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T16:39:57.291Z",
+    "value": 34.1,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T17:09:53.002Z",
+    "value": 33.7,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T17:39:50.167Z",
+    "value": 34,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T18:09:38.558Z",
+    "value": 34,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T18:39:42.966Z",
+    "value": 34,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T19:10:07.259Z",
+    "value": 33.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T19:39:43.312Z",
+    "value": 34,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T20:09:56.032Z",
+    "value": 33.7,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T20:39:48.283Z",
+    "value": 34.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T21:09:35.786Z",
+    "value": 34.4,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T21:40:04.858Z",
+    "value": 34.8,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T22:09:59.183Z",
+    "value": 35,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T22:39:38.407Z",
+    "value": 35.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T23:09:51.488Z",
+    "value": 35.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-15T23:39:51.613Z",
+    "value": 35.4,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T00:09:44.720Z",
+    "value": 35.9,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T00:39:56.739Z",
+    "value": 35.9,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T01:09:39.298Z",
+    "value": 36.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T01:39:36.964Z",
+    "value": 36.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T02:09:38.998Z",
+    "value": 36.4,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T02:39:46.234Z",
+    "value": 36.8,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T03:09:35.520Z",
+    "value": 36.9,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T03:39:33.440Z",
+    "value": 36.7,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T04:09:43.398Z",
+    "value": 36.7,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T04:39:38.162Z",
+    "value": 36.9,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T05:09:51.093Z",
+    "value": 36.8,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T05:24:21.057Z",
+    "value": 36.8,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T05:39:41.938Z",
+    "value": 37,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T06:09:50.054Z",
+    "value": 37,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T06:39:48.173Z",
+    "value": 37.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T07:09:51.667Z",
+    "value": 37.8,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T07:39:56.906Z",
+    "value": 38.1,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T08:09:44.318Z",
+    "value": 38.1,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T08:39:46.410Z",
+    "value": 38.1,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T09:09:37.752Z",
+    "value": 38.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T09:39:51.351Z",
+    "value": 38.4,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T10:09:44.573Z",
+    "value": 38.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T10:39:36.454Z",
+    "value": 38.4,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T11:10:18.500Z",
+    "value": 38.4,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T11:40:18.739Z",
+    "value": 38.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T12:09:47.826Z",
+    "value": 38.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T12:39:42.120Z",
+    "value": 37.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T13:09:36.492Z",
+    "value": 37.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T13:39:55.523Z",
+    "value": 37.4,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T14:09:55.298Z",
+    "value": 37.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T14:39:46.510Z",
+    "value": 37.4,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T15:09:34.326Z",
+    "value": 37.4,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T15:39:48.957Z",
+    "value": 36.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T16:09:37.790Z",
+    "value": 36.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T16:39:55.076Z",
+    "value": 36.8,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T17:09:57.684Z",
+    "value": 37,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T17:39:36.361Z",
+    "value": 36.9,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T18:09:38.361Z",
+    "value": 37.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T18:39:42.286Z",
+    "value": 37.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T19:09:39.211Z",
+    "value": 37.8,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T19:39:37.853Z",
+    "value": 37.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T20:09:44.863Z",
+    "value": 37.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T20:40:16.096Z",
+    "value": 37.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T21:09:46.108Z",
+    "value": 37.1,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T21:39:50.222Z",
+    "value": 37.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T22:09:48.510Z",
+    "value": 37.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T22:39:44.423Z",
+    "value": 37.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T23:09:36.340Z",
+    "value": 37.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-16T23:39:34.753Z",
+    "value": 37.7,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T00:09:40.645Z",
+    "value": 37.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T00:39:37.745Z",
+    "value": 37.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T01:09:49.855Z",
+    "value": 37.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T01:39:35.159Z",
+    "value": 37.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T02:10:51.188Z",
+    "value": 37.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T02:39:37.471Z",
+    "value": 37,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T03:09:54.501Z",
+    "value": 36.9,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T03:39:36.751Z",
+    "value": 36.9,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T04:09:52.879Z",
+    "value": 36.8,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T04:39:42.575Z",
+    "value": 36.8,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T05:09:47.263Z",
+    "value": 37.1,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T05:25:32.670Z",
+    "value": 37.1,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T05:39:46.015Z",
+    "value": 37.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T06:09:54.999Z",
+    "value": 37.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T06:39:45.999Z",
+    "value": 37.1,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T07:09:37.780Z",
+    "value": 37.1,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T07:39:35.206Z",
+    "value": 37.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T08:09:51.286Z",
+    "value": 37.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T08:39:38.242Z",
+    "value": 37.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T09:09:41.906Z",
+    "value": 37.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T09:39:37.133Z",
+    "value": 37.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T10:09:37.924Z",
+    "value": 37.1,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T10:39:36.512Z",
+    "value": 37.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T11:09:54.212Z",
+    "value": 37.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T11:39:49.521Z",
+    "value": 38.1,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T12:09:55.177Z",
+    "value": 38.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T12:40:00.106Z",
+    "value": 38.8,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T13:09:37.252Z",
+    "value": 38.9,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T13:39:58.124Z",
+    "value": 38.9,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T14:09:44.502Z",
+    "value": 38.9,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T14:39:54.554Z",
+    "value": 39.1,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T15:09:47.395Z",
+    "value": 39.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T15:39:51.994Z",
+    "value": 39.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T16:09:38.051Z",
+    "value": 39.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T16:39:41.901Z",
+    "value": 39.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T17:09:42.883Z",
+    "value": 39.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T17:39:43.846Z",
+    "value": 39.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T18:09:38.164Z",
+    "value": 38.7,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T18:39:45.168Z",
+    "value": 38.9,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T19:09:43.999Z",
+    "value": 38.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T19:40:02.150Z",
+    "value": 38.9,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T20:09:56.665Z",
+    "value": 38.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T20:39:44.434Z",
+    "value": 38.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T21:09:41.268Z",
+    "value": 38.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T21:39:45.817Z",
+    "value": 38.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T22:09:39.205Z",
+    "value": 38.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T22:39:50.344Z",
+    "value": 38.7,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T23:09:42.430Z",
+    "value": 38.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-17T23:39:56.026Z",
+    "value": 38.4,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T00:09:39.840Z",
+    "value": 38.4,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T00:39:55.744Z",
+    "value": 38.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T01:09:54.541Z",
+    "value": 38.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T01:39:44.870Z",
+    "value": 38.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T02:10:00.730Z",
+    "value": 38.8,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T02:39:45.767Z",
+    "value": 38.8,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T03:09:44.642Z",
+    "value": 38.8,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T03:40:22.397Z",
+    "value": 38.7,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T04:09:43.082Z",
+    "value": 39,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T04:39:40.495Z",
+    "value": 38.7,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T05:09:41.489Z",
+    "value": 36.8,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T05:24:33.954Z",
+    "value": 36.8,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T05:39:41.982Z",
+    "value": 36.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T06:09:56.635Z",
+    "value": 36.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T06:39:44.299Z",
+    "value": 36,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T07:09:42.679Z",
+    "value": 36.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T07:39:50.494Z",
+    "value": 36.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T08:09:47.646Z",
+    "value": 35.8,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T08:39:39.908Z",
+    "value": 36,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T09:10:06.756Z",
+    "value": 36.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T09:39:43.413Z",
+    "value": 36.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T10:09:50.508Z",
+    "value": 36.1,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T10:39:46.641Z",
+    "value": 36,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T11:09:48.894Z",
+    "value": 35.7,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T11:39:44.030Z",
+    "value": 35.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T12:09:44.433Z",
+    "value": 35.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T12:39:50.626Z",
+    "value": 35.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T13:09:46.330Z",
+    "value": 37.8,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T13:39:55.237Z",
+    "value": 37.9,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T14:10:12.079Z",
+    "value": 37.9,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T14:39:44.489Z",
+    "value": 37.7,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T15:09:44.648Z",
+    "value": 37.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T15:39:55.369Z",
+    "value": 37.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T16:09:40.928Z",
+    "value": 37.8,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T16:39:52.619Z",
+    "value": 37.8,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T17:09:49.571Z",
+    "value": 37.8,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T17:39:45.117Z",
+    "value": 37.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T18:09:57.447Z",
+    "value": 37.9,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T18:39:42.533Z",
+    "value": 37.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T19:09:50.862Z",
+    "value": 38,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T19:40:03.186Z",
+    "value": 37.9,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T20:40:20.269Z",
+    "value": 38.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T21:09:49.630Z",
+    "value": 38.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T21:40:11.769Z",
+    "value": 38.1,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T22:10:10.560Z",
+    "value": 38.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T22:39:52.215Z",
+    "value": 37.9,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T23:09:46.766Z",
+    "value": 38.1,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-18T23:40:05.724Z",
+    "value": 38,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T00:09:47.167Z",
+    "value": 38.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T00:39:44.438Z",
+    "value": 38.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T01:09:51.074Z",
+    "value": 38.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T01:39:48.877Z",
+    "value": 38.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T02:09:48.955Z",
+    "value": 38.7,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T02:39:46.609Z",
+    "value": 39.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T03:09:47.664Z",
+    "value": 39.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T03:39:44.248Z",
+    "value": 39.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T04:10:04.070Z",
+    "value": 39.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T04:40:13.483Z",
+    "value": 39.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T05:09:44.852Z",
+    "value": 39.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T05:24:56.437Z",
+    "value": 39.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T05:39:39.041Z",
+    "value": 39.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T06:09:42.409Z",
+    "value": 39.8,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T06:40:07.212Z",
+    "value": 39.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T07:09:50.790Z",
+    "value": 39.4,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T07:39:45.439Z",
+    "value": 39.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T08:09:49.014Z",
+    "value": 39.7,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T08:39:36.988Z",
+    "value": 39.9,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T09:09:43.724Z",
+    "value": 39.8,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T09:39:44.812Z",
+    "value": 40.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T10:10:04.594Z",
+    "value": 40.4,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T10:39:49.286Z",
+    "value": 40.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T11:09:40.705Z",
+    "value": 40.8,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T11:39:48.498Z",
+    "value": 40.8,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T12:40:08.349Z",
+    "value": 40.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T13:09:48.029Z",
+    "value": 40.5,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T13:39:43.053Z",
+    "value": 40.4,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T14:09:44.699Z",
+    "value": 40.6,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T14:39:47.019Z",
+    "value": 41,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T15:09:42.479Z",
+    "value": 41.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T15:39:49.013Z",
+    "value": 41.3,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T16:09:48.219Z",
+    "value": 41,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T16:39:41.794Z",
+    "value": 41.2,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T17:09:39.458Z",
+    "value": 41.4,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T17:39:44.888Z",
+    "value": 42.1,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T18:09:42.996Z",
+    "value": 42.7,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T18:39:42.207Z",
+    "value": 42.9,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T19:09:39.262Z",
+    "value": 42.9,
+    "state": "stable"
+   },
+   {
+    "t": "2026-12-19T19:39:43.801Z",
+    "value": 43.1,
+    "state": "caution"
+   },
+   {
+    "t": "2026-12-19T20:09:44.953Z",
+    "value": 43.5,
+    "state": "caution"
+   }
+  ],
+  "description": "Condition Index: an editorial indicator, not a scientific one. Each signal is placed on a 0–100 scale between a 'calm' value (0) and an 'alarm' value (100), clipped at both ends. The index is the weighted average of the signals that have data; missing signals are left out and the remaining weights are rescaled."
+ }
+}

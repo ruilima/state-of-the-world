@@ -1,0 +1,82 @@
+{
+ "generatedAt": "2026-12-19T20:09:44.960Z",
+ "sources": {
+  "climate": {
+   "status": "stale",
+   "fetchedAt": "2026-12-19T05:24:50.833Z",
+   "lastSuccessAt": "2026-12-09T05:24:30.575Z",
+   "error": "climate: upstream format changed — $: expected header month,2t,clim_91-20,ano_91-20,offset_pi,ano_pi, got date,t2m,clim_1991_2020,anom_1991_2020,offset_1850_1900,anom_1850_1900",
+   "mode": null
+  },
+  "curated": {
+   "status": "ok",
+   "fetchedAt": "2026-12-19T20:09:44.948Z",
+   "lastSuccessAt": "2026-12-19T20:09:44.948Z",
+   "error": null,
+   "mode": null
+  },
+  "digest": {
+   "status": "ok",
+   "fetchedAt": "2026-12-19T05:24:51.858Z",
+   "lastSuccessAt": "2026-12-19T05:24:51.858Z",
+   "error": null,
+   "mode": null
+  },
+  "eonet": {
+   "status": "ok",
+   "fetchedAt": "2026-12-19T20:07:52.706Z",
+   "lastSuccessAt": "2026-12-19T20:07:52.706Z",
+   "error": null,
+   "mode": null
+  },
+  "gdelt-doc": {
+   "status": "partial",
+   "fetchedAt": "2026-12-19T20:07:53.379Z",
+   "lastSuccessAt": "2026-12-19T20:07:53.379Z",
+   "error": null,
+   "mode": null
+  },
+  "gdelt-events": {
+   "status": "ok",
+   "fetchedAt": "2026-12-19T20:07:53.091Z",
+   "lastSuccessAt": "2026-12-19T20:07:53.091Z",
+   "error": null,
+   "mode": null
+  },
+  "index": {
+   "status": "ok",
+   "fetchedAt": "2026-12-19T20:09:44.953Z",
+   "lastSuccessAt": "2026-12-19T20:09:44.953Z",
+   "error": null,
+   "mode": null
+  },
+  "pulse": {
+   "status": "ok",
+   "fetchedAt": "2026-12-19T20:09:41.912Z",
+   "lastSuccessAt": "2026-12-19T20:09:41.912Z",
+   "error": null,
+   "mode": null
+  },
+  "ucdp": {
+   "status": "ok",
+   "fetchedAt": "2026-12-19T05:24:12.190Z",
+   "lastSuccessAt": "2026-12-19T05:24:12.190Z",
+   "error": null,
+   "mode": "api"
+  },
+  "usgs": {
+   "status": "ok",
+   "fetchedAt": "2026-12-19T20:07:52.418Z",
+   "lastSuccessAt": "2026-12-19T20:07:52.418Z",
+   "error": null,
+   "mode": null
+  },
+  "worldbank": {
+   "status": "stale",
+   "fetchedAt": "2026-12-19T05:24:06.433Z",
+   "lastSuccessAt": "2026-12-16T05:23:58.782Z",
+   "error": "HTTP 502 from api.worldbank.org: <!DOCTYPE html> <html lang=\"en\"> <head> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" /> <link rel=\"shortcut icon\" href=\"https://www.worldbank.or",
+   "mode": null
+  }
+ }
+}
