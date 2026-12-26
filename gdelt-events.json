@@ -1,0 +1,4790 @@
+{
+ "id": "gdelt-events",
+ "source": {
+  "name": "GDELT Project — Event Database 2.0",
+  "url": "https://www.gdeltproject.org/",
+  "license": "Free to use with attribution to the GDELT Project"
+ },
+ "status": "ok",
+ "fetchedAt": "2026-12-26T16:37:53.288Z",
+ "lastSuccessAt": "2026-12-26T16:37:53.288Z",
+ "error": null,
+ "coverage": {
+  "buckets": 672,
+  "expected": 672,
+  "downloadedThisRun": 2,
+  "missingUpstream": 0
+ },
+ "data": {
+  "latestBucket": "2026-12-26T16:45:00.000Z",
+  "materialShare24h": 0.1473,
+  "materialShare7d": 0.1339,
+  "ratio24hTo7d": 1.1,
+  "events24h": 50928,
+  "material24h": 7501,
+  "daily": [
+   {
+    "date": "2026-12-19",
+    "total": 15658,
+    "material": 2378,
+    "verbal": 2471,
+    "materialShare": 0.1519
+   },
+   {
+    "date": "2026-12-20",
+    "total": 55451,
+    "material": 7593,
+    "verbal": 8271,
+    "materialShare": 0.1369
+   },
+   {
+    "date": "2026-12-21",
+    "total": 89358,
+    "material": 11802,
+    "verbal": 12033,
+    "materialShare": 0.1321
+   },
+   {
+    "date": "2026-12-22",
+    "total": 104837,
+    "material": 13779,
+    "verbal": 14585,
+    "materialShare": 0.1314
+   },
+   {
+    "date": "2026-12-23",
+    "total": 99945,
+    "material": 13177,
+    "verbal": 13915,
+    "materialShare": 0.1318
+   },
+   {
+    "date": "2026-12-24",
+    "total": 80500,
+    "material": 10447,
+    "verbal": 11275,
+    "materialShare": 0.1298
+   },
+   {
+    "date": "2026-12-25",
+    "total": 55633,
+    "material": 7357,
+    "verbal": 7478,
+    "materialShare": 0.1322
+   },
+   {
+    "date": "2026-12-26",
+    "total": 36724,
+    "material": 5533,
+    "verbal": 5479,
+    "materialShare": 0.1507
+   }
+  ],
+  "buckets": [
+   {
+    "t": "2026-12-19T17:00:00.000Z",
+    "total": 737,
+    "verbal": 99,
+    "material": 113,
+    "goldsteinMean": 0.41
+   },
+   {
+    "t": "2026-12-19T17:15:00.000Z",
+    "total": 852,
+    "verbal": 148,
+    "material": 111,
+    "goldsteinMean": 0.15
+   },
+   {
+    "t": "2026-12-19T17:30:00.000Z",
+    "total": 603,
+    "verbal": 65,
+    "material": 108,
+    "goldsteinMean": 0.13
+   },
+   {
+    "t": "2026-12-19T17:45:00.000Z",
+    "total": 1055,
+    "verbal": 192,
+    "material": 172,
+    "goldsteinMean": -0.03
+   },
+   {
+    "t": "2026-12-19T18:00:00.000Z",
+    "total": 533,
+    "verbal": 89,
+    "material": 88,
+    "goldsteinMean": -0.11
+   },
+   {
+    "t": "2026-12-19T18:15:00.000Z",
+    "total": 728,
+    "verbal": 100,
+    "material": 110,
+    "goldsteinMean": 0.6
+   },
+   {
+    "t": "2026-12-19T18:30:00.000Z",
+    "total": 532,
+    "verbal": 83,
+    "material": 92,
+    "goldsteinMean": -0.24
+   },
+   {
+    "t": "2026-12-19T18:45:00.000Z",
+    "total": 702,
+    "verbal": 129,
+    "material": 111,
+    "goldsteinMean": -0.32
+   },
+   {
+    "t": "2026-12-19T19:00:00.000Z",
+    "total": 391,
+    "verbal": 42,
+    "material": 68,
+    "goldsteinMean": 0.06
+   },
+   {
+    "t": "2026-12-19T19:15:00.000Z",
+    "total": 530,
+    "verbal": 84,
+    "material": 44,
+    "goldsteinMean": 0.88
+   },
+   {
+    "t": "2026-12-19T19:30:00.000Z",
+    "total": 543,
+    "verbal": 75,
+    "material": 69,
+    "goldsteinMean": 0.54
+   },
+   {
+    "t": "2026-12-19T19:45:00.000Z",
+    "total": 444,
+    "verbal": 70,
+    "material": 84,
+    "goldsteinMean": -0.23
+   },
+   {
+    "t": "2026-12-19T20:00:00.000Z",
+    "total": 725,
+    "verbal": 125,
+    "material": 120,
+    "goldsteinMean": -0.21
+   },
+   {
+    "t": "2026-12-19T20:15:00.000Z",
+    "total": 306,
+    "verbal": 67,
+    "material": 47,
+    "goldsteinMean": -0.2
+   },
+   {
+    "t": "2026-12-19T20:30:00.000Z",
+    "total": 432,
+    "verbal": 67,
+    "material": 70,
+    "goldsteinMean": -0.05
+   },
+   {
+    "t": "2026-12-19T20:45:00.000Z",
+    "total": 449,
+    "verbal": 66,
+    "material": 82,
+    "goldsteinMean": -0.45
+   },
+   {
+    "t": "2026-12-19T21:00:00.000Z",
+    "total": 483,
+    "verbal": 83,
+    "material": 99,
+    "goldsteinMean": -0.41
+   },
+   {
+    "t": "2026-12-19T21:15:00.000Z",
+    "total": 831,
+    "verbal": 125,
+    "material": 83,
+    "goldsteinMean": 0.68
+   },
+   {
+    "t": "2026-12-19T21:30:00.000Z",
+    "total": 638,
+    "verbal": 108,
+    "material": 113,
+    "goldsteinMean": -0.03
+   },
+   {
+    "t": "2026-12-19T21:45:00.000Z",
+    "total": 437,
+    "verbal": 55,
+    "material": 62,
+    "goldsteinMean": 0.29
+   },
+   {
+    "t": "2026-12-19T22:00:00.000Z",
+    "total": 503,
+    "verbal": 110,
+    "material": 67,
+    "goldsteinMean": -0.44
+   },
+   {
+    "t": "2026-12-19T22:15:00.000Z",
+    "total": 551,
+    "verbal": 64,
+    "material": 55,
+    "goldsteinMean": 1.11
+   },
+   {
+    "t": "2026-12-19T22:30:00.000Z",
+    "total": 518,
+    "verbal": 74,
+    "material": 52,
+    "goldsteinMean": 0.68
+   },
+   {
+    "t": "2026-12-19T22:45:00.000Z",
+    "total": 416,
+    "verbal": 52,
+    "material": 70,
+    "goldsteinMean": 0.12
+   },
+   {
+    "t": "2026-12-19T23:00:00.000Z",
+    "total": 471,
+    "verbal": 76,
+    "material": 72,
+    "goldsteinMean": -0.06
+   },
+   {
+    "t": "2026-12-19T23:15:00.000Z",
+    "total": 254,
+    "verbal": 44,
+    "material": 37,
+    "goldsteinMean": 0
+   },
+   {
+    "t": "2026-12-19T23:30:00.000Z",
+    "total": 312,
+    "verbal": 65,
+    "material": 50,
+    "goldsteinMean": -0.09
+   },
+   {
+    "t": "2026-12-19T23:45:00.000Z",
+    "total": 682,
+    "verbal": 114,
+    "material": 129,
+    "goldsteinMean": -0.65
+   },
+   {
+    "t": "2026-12-20T00:00:00.000Z",
+    "total": 653,
+    "verbal": 100,
+    "material": 58,
+    "goldsteinMean": 0.85
+   },
+   {
+    "t": "2026-12-20T00:15:00.000Z",
+    "total": 538,
+    "verbal": 97,
+    "material": 89,
+    "goldsteinMean": -0.33
+   },
+   {
+    "t": "2026-12-20T00:30:00.000Z",
+    "total": 1034,
+    "verbal": 180,
+    "material": 84,
+    "goldsteinMean": 0.81
+   },
+   {
+    "t": "2026-12-20T00:45:00.000Z",
+    "total": 544,
+    "verbal": 106,
+    "material": 89,
+    "goldsteinMean": -0.24
+   },
+   {
+    "t": "2026-12-20T01:00:00.000Z",
+    "total": 736,
+    "verbal": 126,
+    "material": 101,
+    "goldsteinMean": 0.26
+   },
+   {
+    "t": "2026-12-20T01:15:00.000Z",
+    "total": 533,
+    "verbal": 70,
+    "material": 90,
+    "goldsteinMean": 0.01
+   },
+   {
+    "t": "2026-12-20T01:30:00.000Z",
+    "total": 664,
+    "verbal": 119,
+    "material": 84,
+    "goldsteinMean": 0.03
+   },
+   {
+    "t": "2026-12-20T01:45:00.000Z",
+    "total": 275,
+    "verbal": 35,
+    "material": 45,
+    "goldsteinMean": -0.11
+   },
+   {
+    "t": "2026-12-20T02:00:00.000Z",
+    "total": 497,
+    "verbal": 75,
+    "material": 67,
+    "goldsteinMean": 0.32
+   },
+   {
+    "t": "2026-12-20T02:15:00.000Z",
+    "total": 237,
+    "verbal": 38,
+    "material": 17,
+    "goldsteinMean": 1.35
+   },
+   {
+    "t": "2026-12-20T02:30:00.000Z",
+    "total": 535,
+    "verbal": 103,
+    "material": 74,
+    "goldsteinMean": -0.47
+   },
+   {
+    "t": "2026-12-20T02:45:00.000Z",
+    "total": 542,
+    "verbal": 86,
+    "material": 97,
+    "goldsteinMean": -0.14
+   },
+   {
+    "t": "2026-12-20T03:00:00.000Z",
+    "total": 533,
+    "verbal": 90,
+    "material": 62,
+    "goldsteinMean": 0.5
+   },
+   {
+    "t": "2026-12-20T03:15:00.000Z",
+    "total": 562,
+    "verbal": 79,
+    "material": 71,
+    "goldsteinMean": 0.3
+   },
+   {
+    "t": "2026-12-20T03:30:00.000Z",
+    "total": 430,
+    "verbal": 75,
+    "material": 43,
+    "goldsteinMean": 1.3
+   },
+   {
+    "t": "2026-12-20T03:45:00.000Z",
+    "total": 379,
+    "verbal": 58,
+    "material": 53,
+    "goldsteinMean": 0.33
+   },
+   {
+    "t": "2026-12-20T04:00:00.000Z",
+    "total": 306,
+    "verbal": 34,
+    "material": 43,
+    "goldsteinMean": 0.61
+   },
+   {
+    "t": "2026-12-20T04:15:00.000Z",
+    "total": 319,
+    "verbal": 43,
+    "material": 50,
+    "goldsteinMean": 0.06
+   },
+   {
+    "t": "2026-12-20T04:30:00.000Z",
+    "total": 460,
+    "verbal": 84,
+    "material": 92,
+    "goldsteinMean": -0.26
+   },
+   {
+    "t": "2026-12-20T04:45:00.000Z",
+    "total": 411,
+    "verbal": 31,
+    "material": 75,
+    "goldsteinMean": 0.1
+   },
+   {
+    "t": "2026-12-20T05:00:00.000Z",
+    "total": 341,
+    "verbal": 48,
+    "material": 55,
+    "goldsteinMean": 0.21
+   },
+   {
+    "t": "2026-12-20T05:15:00.000Z",
+    "total": 259,
+    "verbal": 42,
+    "material": 34,
+    "goldsteinMean": 0.1
+   },
+   {
+    "t": "2026-12-20T05:30:00.000Z",
+    "total": 584,
+    "verbal": 108,
+    "material": 67,
+    "goldsteinMean": 0.25
+   },
+   {
+    "t": "2026-12-20T05:45:00.000Z",
+    "total": 693,
+    "verbal": 88,
+    "material": 69,
+    "goldsteinMean": 0.72
+   },
+   {
+    "t": "2026-12-20T06:00:00.000Z",
+    "total": 566,
+    "verbal": 79,
+    "material": 72,
+    "goldsteinMean": 0.51
+   },
+   {
+    "t": "2026-12-20T06:15:00.000Z",
+    "total": 586,
+    "verbal": 65,
+    "material": 56,
+    "goldsteinMean": 1.4
+   },
+   {
+    "t": "2026-12-20T06:30:00.000Z",
+    "total": 467,
+    "verbal": 66,
+    "material": 78,
+    "goldsteinMean": -0.24
+   },
+   {
+    "t": "2026-12-20T06:45:00.000Z",
+    "total": 376,
+    "verbal": 47,
+    "material": 42,
+    "goldsteinMean": 0.82
+   },
+   {
+    "t": "2026-12-20T07:00:00.000Z",
+    "total": 705,
+    "verbal": 89,
+    "material": 88,
+    "goldsteinMean": 0.83
+   },
+   {
+    "t": "2026-12-20T07:15:00.000Z",
+    "total": 803,
+    "verbal": 91,
+    "material": 83,
+    "goldsteinMean": 1.11
+   },
+   {
+    "t": "2026-12-20T07:30:00.000Z",
+    "total": 642,
+    "verbal": 98,
+    "material": 71,
+    "goldsteinMean": 0.68
+   },
+   {
+    "t": "2026-12-20T07:45:00.000Z",
+    "total": 467,
+    "verbal": 79,
+    "material": 52,
+    "goldsteinMean": 0.37
+   },
+   {
+    "t": "2026-12-20T08:00:00.000Z",
+    "total": 561,
+    "verbal": 108,
+    "material": 91,
+    "goldsteinMean": -0.36
+   },
+   {
+    "t": "2026-12-20T08:15:00.000Z",
+    "total": 630,
+    "verbal": 84,
+    "material": 106,
+    "goldsteinMean": -0.1
+   },
+   {
+    "t": "2026-12-20T08:30:00.000Z",
+    "total": 288,
+    "verbal": 39,
+    "material": 40,
+    "goldsteinMean": 0.7
+   },
+   {
+    "t": "2026-12-20T08:45:00.000Z",
+    "total": 504,
+    "verbal": 87,
+    "material": 66,
+    "goldsteinMean": 0.24
+   },
+   {
+    "t": "2026-12-20T09:00:00.000Z",
+    "total": 439,
+    "verbal": 54,
+    "material": 78,
+    "goldsteinMean": -0.03
+   },
+   {
+    "t": "2026-12-20T09:15:00.000Z",
+    "total": 495,
+    "verbal": 88,
+    "material": 83,
+    "goldsteinMean": -0.35
+   },
+   {
+    "t": "2026-12-20T09:30:00.000Z",
+    "total": 758,
+    "verbal": 105,
+    "material": 121,
+    "goldsteinMean": -0.01
+   },
+   {
+    "t": "2026-12-20T09:45:00.000Z",
+    "total": 501,
+    "verbal": 74,
+    "material": 45,
+    "goldsteinMean": 0.7
+   },
+   {
+    "t": "2026-12-20T10:00:00.000Z",
+    "total": 453,
+    "verbal": 85,
+    "material": 61,
+    "goldsteinMean": -0.04
+   },
+   {
+    "t": "2026-12-20T10:15:00.000Z",
+    "total": 637,
+    "verbal": 97,
+    "material": 104,
+    "goldsteinMean": -0.49
+   },
+   {
+    "t": "2026-12-20T10:30:00.000Z",
+    "total": 380,
+    "verbal": 54,
+    "material": 47,
+    "goldsteinMean": 0.83
+   },
+   {
+    "t": "2026-12-20T10:45:00.000Z",
+    "total": 651,
+    "verbal": 94,
+    "material": 102,
+    "goldsteinMean": 0.2
+   },
+   {
+    "t": "2026-12-20T11:00:00.000Z",
+    "total": 816,
+    "verbal": 66,
+    "material": 65,
+    "goldsteinMean": 1.55
+   },
+   {
+    "t": "2026-12-20T11:15:00.000Z",
+    "total": 469,
+    "verbal": 58,
+    "material": 48,
+    "goldsteinMean": 0.41
+   },
+   {
+    "t": "2026-12-20T11:30:00.000Z",
+    "total": 625,
+    "verbal": 101,
+    "material": 116,
+    "goldsteinMean": -0.38
+   },
+   {
+    "t": "2026-12-20T11:45:00.000Z",
+    "total": 757,
+    "verbal": 102,
+    "material": 117,
+    "goldsteinMean": 0.03
+   },
+   {
+    "t": "2026-12-20T12:00:00.000Z",
+    "total": 792,
+    "verbal": 121,
+    "material": 93,
+    "goldsteinMean": 0.76
+   },
+   {
+    "t": "2026-12-20T12:15:00.000Z",
+    "total": 672,
+    "verbal": 91,
+    "material": 145,
+    "goldsteinMean": -0.5
+   },
+   {
+    "t": "2026-12-20T12:30:00.000Z",
+    "total": 1039,
+    "verbal": 159,
+    "material": 124,
+    "goldsteinMean": 0.69
+   },
+   {
+    "t": "2026-12-20T12:45:00.000Z",
+    "total": 445,
+    "verbal": 54,
+    "material": 49,
+    "goldsteinMean": 0.73
+   },
+   {
+    "t": "2026-12-20T13:00:00.000Z",
+    "total": 785,
+    "verbal": 104,
+    "material": 66,
+    "goldsteinMean": 1.18
+   },
+   {
+    "t": "2026-12-20T13:15:00.000Z",
+    "total": 891,
+    "verbal": 183,
+    "material": 120,
+    "goldsteinMean": -0.07
+   },
+   {
+    "t": "2026-12-20T13:30:00.000Z",
+    "total": 477,
+    "verbal": 60,
+    "material": 26,
+    "goldsteinMean": 1.32
+   },
+   {
+    "t": "2026-12-20T13:45:00.000Z",
+    "total": 521,
+    "verbal": 66,
+    "material": 96,
+    "goldsteinMean": 0.25
+   },
+   {
+    "t": "2026-12-20T14:00:00.000Z",
+    "total": 681,
+    "verbal": 112,
+    "material": 77,
+    "goldsteinMean": 0.51
+   },
+   {
+    "t": "2026-12-20T14:15:00.000Z",
+    "total": 603,
+    "verbal": 82,
+    "material": 93,
+    "goldsteinMean": 0.35
+   },
+   {
+    "t": "2026-12-20T14:30:00.000Z",
+    "total": 614,
+    "verbal": 109,
+    "material": 89,
+    "goldsteinMean": -0.01
+   },
+   {
+    "t": "2026-12-20T14:45:00.000Z",
+    "total": 787,
+    "verbal": 116,
+    "material": 141,
+    "goldsteinMean": -0.23
+   },
+   {
+    "t": "2026-12-20T15:00:00.000Z",
+    "total": 614,
+    "verbal": 94,
+    "material": 81,
+    "goldsteinMean": 0.5
+   },
+   {
+    "t": "2026-12-20T15:15:00.000Z",
+    "total": 809,
+    "verbal": 86,
+    "material": 85,
+    "goldsteinMean": 1.22
+   },
+   {
+    "t": "2026-12-20T15:30:00.000Z",
+    "total": 536,
+    "verbal": 91,
+    "material": 45,
+    "goldsteinMean": 1.26
+   },
+   {
+    "t": "2026-12-20T15:45:00.000Z",
+    "total": 638,
+    "verbal": 119,
+    "material": 118,
+    "goldsteinMean": -0.47
+   },
+   {
+    "t": "2026-12-20T16:00:00.000Z",
+    "total": 422,
+    "verbal": 69,
+    "material": 99,
+    "goldsteinMean": -0.65
+   },
+   {
+    "t": "2026-12-20T16:15:00.000Z",
+    "total": 454,
+    "verbal": 72,
+    "material": 73,
+    "goldsteinMean": -0.28
+   },
+   {
+    "t": "2026-12-20T16:30:00.000Z",
+    "total": 462,
+    "verbal": 45,
+    "material": 50,
+    "goldsteinMean": 1.02
+   },
+   {
+    "t": "2026-12-20T16:45:00.000Z",
+    "total": 777,
+    "verbal": 111,
+    "material": 135,
+    "goldsteinMean": 0
+   },
+   {
+    "t": "2026-12-20T17:00:00.000Z",
+    "total": 610,
+    "verbal": 97,
+    "material": 62,
+    "goldsteinMean": 0.77
+   },
+   {
+    "t": "2026-12-20T17:15:00.000Z",
+    "total": 865,
+    "verbal": 150,
+    "material": 109,
+    "goldsteinMean": 0.25
+   },
+   {
+    "t": "2026-12-20T17:30:00.000Z",
+    "total": 972,
+    "verbal": 115,
+    "material": 111,
+    "goldsteinMean": 0.74
+   },
+   {
+    "t": "2026-12-20T17:45:00.000Z",
+    "total": 633,
+    "verbal": 117,
+    "material": 73,
+    "goldsteinMean": 0.18
+   },
+   {
+    "t": "2026-12-20T18:00:00.000Z",
+    "total": 654,
+    "verbal": 100,
+    "material": 110,
+    "goldsteinMean": -0.01
+   },
+   {
+    "t": "2026-12-20T18:15:00.000Z",
+    "total": 569,
+    "verbal": 84,
+    "material": 57,
+    "goldsteinMean": 0.88
+   },
+   {
+    "t": "2026-12-20T18:30:00.000Z",
+    "total": 849,
+    "verbal": 122,
+    "material": 148,
+    "goldsteinMean": -0.19
+   },
+   {
+    "t": "2026-12-20T18:45:00.000Z",
+    "total": 328,
+    "verbal": 55,
+    "material": 52,
+    "goldsteinMean": 0
+   },
+   {
+    "t": "2026-12-20T19:00:00.000Z",
+    "total": 517,
+    "verbal": 73,
+    "material": 74,
+    "goldsteinMean": 0.03
+   },
+   {
+    "t": "2026-12-20T19:15:00.000Z",
+    "total": 510,
+    "verbal": 84,
+    "material": 66,
+    "goldsteinMean": 0.5
+   },
+   {
+    "t": "2026-12-20T19:30:00.000Z",
+    "total": 788,
+    "verbal": 131,
+    "material": 107,
+    "goldsteinMean": 0.15
+   },
+   {
+    "t": "2026-12-20T19:45:00.000Z",
+    "total": 655,
+    "verbal": 73,
+    "material": 113,
+    "goldsteinMean": 0.17
+   },
+   {
+    "t": "2026-12-20T20:00:00.000Z",
+    "total": 506,
+    "verbal": 83,
+    "material": 96,
+    "goldsteinMean": -0.17
+   },
+   {
+    "t": "2026-12-20T20:15:00.000Z",
+    "total": 772,
+    "verbal": 144,
+    "material": 85,
+    "goldsteinMean": 0.17
+   },
+   {
+    "t": "2026-12-20T20:30:00.000Z",
+    "total": 379,
+    "verbal": 40,
+    "material": 29,
+    "goldsteinMean": 1
+   },
+   {
+    "t": "2026-12-20T20:45:00.000Z",
+    "total": 526,
+    "verbal": 82,
+    "material": 64,
+    "goldsteinMean": 0.34
+   },
+   {
+    "t": "2026-12-20T21:00:00.000Z",
+    "total": 700,
+    "verbal": 108,
+    "material": 108,
+    "goldsteinMean": 0.42
+   },
+   {
+    "t": "2026-12-20T21:15:00.000Z",
+    "total": 518,
+    "verbal": 89,
+    "material": 59,
+    "goldsteinMean": 0.51
+   },
+   {
+    "t": "2026-12-20T21:30:00.000Z",
+    "total": 788,
+    "verbal": 135,
+    "material": 110,
+    "goldsteinMean": 0.31
+   },
+   {
+    "t": "2026-12-20T21:45:00.000Z",
+    "total": 517,
+    "verbal": 60,
+    "material": 86,
+    "goldsteinMean": 0.33
+   },
+   {
+    "t": "2026-12-20T22:00:00.000Z",
+    "total": 463,
+    "verbal": 43,
+    "material": 109,
+    "goldsteinMean": 0.15
+   },
+   {
+    "t": "2026-12-20T22:15:00.000Z",
+    "total": 513,
+    "verbal": 83,
+    "material": 79,
+    "goldsteinMean": 0.18
+   },
+   {
+    "t": "2026-12-20T22:30:00.000Z",
+    "total": 846,
+    "verbal": 111,
+    "material": 120,
+    "goldsteinMean": 0.23
+   },
+   {
+    "t": "2026-12-20T22:45:00.000Z",
+    "total": 324,
+    "verbal": 38,
+    "material": 48,
+    "goldsteinMean": 0.37
+   },
+   {
+    "t": "2026-12-20T23:00:00.000Z",
+    "total": 449,
+    "verbal": 88,
+    "material": 52,
+    "goldsteinMean": 0.3
+   },
+   {
+    "t": "2026-12-20T23:15:00.000Z",
+    "total": 487,
+    "verbal": 73,
+    "material": 62,
+    "goldsteinMean": 0.54
+   },
+   {
+    "t": "2026-12-20T23:30:00.000Z",
+    "total": 729,
+    "verbal": 85,
+    "material": 99,
+    "goldsteinMean": 0.51
+   },
+   {
+    "t": "2026-12-20T23:45:00.000Z",
+    "total": 324,
+    "verbal": 39,
+    "material": 59,
+    "goldsteinMean": 0.04
+   },
+   {
+    "t": "2026-12-21T00:00:00.000Z",
+    "total": 632,
+    "verbal": 86,
+    "material": 80,
+    "goldsteinMean": 0.58
+   },
+   {
+    "t": "2026-12-21T00:15:00.000Z",
+    "total": 720,
+    "verbal": 101,
+    "material": 113,
+    "goldsteinMean": 0.38
+   },
+   {
+    "t": "2026-12-21T00:30:00.000Z",
+    "total": 742,
+    "verbal": 91,
+    "material": 103,
+    "goldsteinMean": 0.41
+   },
+   {
+    "t": "2026-12-21T00:45:00.000Z",
+    "total": 558,
+    "verbal": 89,
+    "material": 71,
+    "goldsteinMean": 0.36
+   },
+   {
+    "t": "2026-12-21T01:00:00.000Z",
+    "total": 605,
+    "verbal": 90,
+    "material": 98,
+    "goldsteinMean": 0.04
+   },
+   {
+    "t": "2026-12-21T01:15:00.000Z",
+    "total": 505,
+    "verbal": 50,
+    "material": 69,
+    "goldsteinMean": 0.51
+   },
+   {
+    "t": "2026-12-21T01:30:00.000Z",
+    "total": 742,
+    "verbal": 100,
+    "material": 113,
+    "goldsteinMean": 0.31
+   },
+   {
+    "t": "2026-12-21T01:45:00.000Z",
+    "total": 650,
+    "verbal": 63,
+    "material": 67,
+    "goldsteinMean": 0.9
+   },
+   {
+    "t": "2026-12-21T02:00:00.000Z",
+    "total": 419,
+    "verbal": 58,
+    "material": 60,
+    "goldsteinMean": 0.14
+   },
+   {
+    "t": "2026-12-21T02:15:00.000Z",
+    "total": 833,
+    "verbal": 103,
+    "material": 108,
+    "goldsteinMean": 0.44
+   },
+   {
+    "t": "2026-12-21T02:30:00.000Z",
+    "total": 789,
+    "verbal": 145,
+    "material": 94,
+    "goldsteinMean": 0.37
+   },
+   {
+    "t": "2026-12-21T02:45:00.000Z",
+    "total": 752,
+    "verbal": 147,
+    "material": 118,
+    "goldsteinMean": -0.07
+   },
+   {
+    "t": "2026-12-21T03:00:00.000Z",
+    "total": 641,
+    "verbal": 86,
+    "material": 97,
+    "goldsteinMean": 0.6
+   },
+   {
+    "t": "2026-12-21T03:15:00.000Z",
+    "total": 414,
+    "verbal": 26,
+    "material": 51,
+    "goldsteinMean": 0.99
+   },
+   {
+    "t": "2026-12-21T03:30:00.000Z",
+    "total": 794,
+    "verbal": 119,
+    "material": 119,
+    "goldsteinMean": 0.38
+   },
+   {
+    "t": "2026-12-21T03:45:00.000Z",
+    "total": 633,
+    "verbal": 76,
+    "material": 48,
+    "goldsteinMean": 1.32
+   },
+   {
+    "t": "2026-12-21T04:00:00.000Z",
+    "total": 630,
+    "verbal": 168,
+    "material": 74,
+    "goldsteinMean": 0.04
+   },
+   {
+    "t": "2026-12-21T04:15:00.000Z",
+    "total": 603,
+    "verbal": 86,
+    "material": 92,
+    "goldsteinMean": 0.28
+   },
+   {
+    "t": "2026-12-21T04:30:00.000Z",
+    "total": 487,
+    "verbal": 96,
+    "material": 75,
+    "goldsteinMean": -0.02
+   },
+   {
+    "t": "2026-12-21T04:45:00.000Z",
+    "total": 601,
+    "verbal": 97,
+    "material": 77,
+    "goldsteinMean": 0.38
+   },
+   {
+    "t": "2026-12-21T05:00:00.000Z",
+    "total": 337,
+    "verbal": 40,
+    "material": 44,
+    "goldsteinMean": 0.48
+   },
+   {
+    "t": "2026-12-21T05:15:00.000Z",
+    "total": 511,
+    "verbal": 71,
+    "material": 92,
+    "goldsteinMean": 0.11
+   },
+   {
+    "t": "2026-12-21T05:30:00.000Z",
+    "total": 961,
+    "verbal": 127,
+    "material": 117,
+    "goldsteinMean": 0.55
+   },
+   {
+    "t": "2026-12-21T05:45:00.000Z",
+    "total": 889,
+    "verbal": 114,
+    "material": 136,
+    "goldsteinMean": 0.57
+   },
+   {
+    "t": "2026-12-21T06:00:00.000Z",
+    "total": 642,
+    "verbal": 98,
+    "material": 94,
+    "goldsteinMean": 0.05
+   },
+   {
+    "t": "2026-12-21T06:15:00.000Z",
+    "total": 668,
+    "verbal": 75,
+    "material": 84,
+    "goldsteinMean": 0.89
+   },
+   {
+    "t": "2026-12-21T06:30:00.000Z",
+    "total": 654,
+    "verbal": 80,
+    "material": 78,
+    "goldsteinMean": 0.68
+   },
+   {
+    "t": "2026-12-21T06:45:00.000Z",
+    "total": 698,
+    "verbal": 102,
+    "material": 67,
+    "goldsteinMean": 0.76
+   },
+   {
+    "t": "2026-12-21T07:00:00.000Z",
+    "total": 793,
+    "verbal": 123,
+    "material": 73,
+    "goldsteinMean": 0.76
+   },
+   {
+    "t": "2026-12-21T07:15:00.000Z",
+    "total": 1021,
+    "verbal": 133,
+    "material": 152,
+    "goldsteinMean": 0.85
+   },
+   {
+    "t": "2026-12-21T07:30:00.000Z",
+    "total": 441,
+    "verbal": 55,
+    "material": 52,
+    "goldsteinMean": 0.71
+   },
+   {
+    "t": "2026-12-21T07:45:00.000Z",
+    "total": 867,
+    "verbal": 93,
+    "material": 93,
+    "goldsteinMean": 1.27
+   },
+   {
+    "t": "2026-12-21T08:00:00.000Z",
+    "total": 865,
+    "verbal": 127,
+    "material": 80,
+    "goldsteinMean": 0.92
+   },
+   {
+    "t": "2026-12-21T08:15:00.000Z",
+    "total": 831,
+    "verbal": 90,
+    "material": 83,
+    "goldsteinMean": 0.69
+   },
+   {
+    "t": "2026-12-21T08:30:00.000Z",
+    "total": 1085,
+    "verbal": 141,
+    "material": 140,
+    "goldsteinMean": 0.6
+   },
+   {
+    "t": "2026-12-21T08:45:00.000Z",
+    "total": 884,
+    "verbal": 141,
+    "material": 100,
+    "goldsteinMean": 0.79
+   },
+   {
+    "t": "2026-12-21T09:00:00.000Z",
+    "total": 944,
+    "verbal": 130,
+    "material": 93,
+    "goldsteinMean": 1.25
+   },
+   {
+    "t": "2026-12-21T09:15:00.000Z",
+    "total": 601,
+    "verbal": 77,
+    "material": 99,
+    "goldsteinMean": 0.33
+   },
+   {
+    "t": "2026-12-21T09:30:00.000Z",
+    "total": 758,
+    "verbal": 96,
+    "material": 97,
+    "goldsteinMean": 0.89
+   },
+   {
+    "t": "2026-12-21T09:45:00.000Z",
+    "total": 511,
+    "verbal": 45,
+    "material": 61,
+    "goldsteinMean": 1.21
+   },
+   {
+    "t": "2026-12-21T10:00:00.000Z",
+    "total": 860,
+    "verbal": 128,
+    "material": 99,
+    "goldsteinMean": 0.84
+   },
+   {
+    "t": "2026-12-21T10:15:00.000Z",
+    "total": 855,
+    "verbal": 102,
+    "material": 132,
+    "goldsteinMean": 0.32
+   },
+   {
+    "t": "2026-12-21T10:30:00.000Z",
+    "total": 814,
+    "verbal": 94,
+    "material": 83,
+    "goldsteinMean": 0.98
+   },
+   {
+    "t": "2026-12-21T10:45:00.000Z",
+    "total": 1515,
+    "verbal": 227,
+    "material": 184,
+    "goldsteinMean": 0.63
+   },
+   {
+    "t": "2026-12-21T11:00:00.000Z",
+    "total": 914,
+    "verbal": 116,
+    "material": 137,
+    "goldsteinMean": 0.3
+   },
+   {
+    "t": "2026-12-21T11:15:00.000Z",
+    "total": 768,
+    "verbal": 79,
+    "material": 121,
+    "goldsteinMean": 0.48
+   },
+   {
+    "t": "2026-12-21T11:30:00.000Z",
+    "total": 1302,
+    "verbal": 151,
+    "material": 111,
+    "goldsteinMean": 1.14
+   },
+   {
+    "t": "2026-12-21T11:45:00.000Z",
+    "total": 982,
+    "verbal": 108,
+    "material": 112,
+    "goldsteinMean": 1.2
+   },
+   {
+    "t": "2026-12-21T12:00:00.000Z",
+    "total": 1257,
+    "verbal": 138,
+    "material": 130,
+    "goldsteinMean": 0.98
+   },
+   {
+    "t": "2026-12-21T12:15:00.000Z",
+    "total": 1136,
+    "verbal": 124,
+    "material": 160,
+    "goldsteinMean": 0.68
+   },
+   {
+    "t": "2026-12-21T12:30:00.000Z",
+    "total": 1331,
+    "verbal": 204,
+    "material": 160,
+    "goldsteinMean": 0.53
+   },
+   {
+    "t": "2026-12-21T12:45:00.000Z",
+    "total": 949,
+    "verbal": 124,
+    "material": 148,
+    "goldsteinMean": 0.58
+   },
+   {
+    "t": "2026-12-21T13:00:00.000Z",
+    "total": 1258,
+    "verbal": 157,
+    "material": 145,
+    "goldsteinMean": 0.53
+   },
+   {
+    "t": "2026-12-21T13:15:00.000Z",
+    "total": 1068,
+    "verbal": 152,
+    "material": 166,
+    "goldsteinMean": -0.05
+   },
+   {
+    "t": "2026-12-21T13:30:00.000Z",
+    "total": 885,
+    "verbal": 113,
+    "material": 128,
+    "goldsteinMean": 0.55
+   },
+   {
+    "t": "2026-12-21T13:45:00.000Z",
+    "total": 1367,
+    "verbal": 188,
+    "material": 157,
+    "goldsteinMean": 0.78
+   },
+   {
+    "t": "2026-12-21T14:00:00.000Z",
+    "total": 794,
+    "verbal": 129,
+    "material": 85,
+    "goldsteinMean": 0.61
+   },
+   {
+    "t": "2026-12-21T14:15:00.000Z",
+    "total": 1071,
+    "verbal": 116,
+    "material": 128,
+    "goldsteinMean": 0.59
+   },
+   {
+    "t": "2026-12-21T14:30:00.000Z",
+    "total": 1175,
+    "verbal": 132,
+    "material": 118,
+    "goldsteinMean": 1.17
+   },
+   {
+    "t": "2026-12-21T14:45:00.000Z",
+    "total": 1838,
+    "verbal": 281,
+    "material": 233,
+    "goldsteinMean": 0.4
+   },
+   {
+    "t": "2026-12-21T15:00:00.000Z",
+    "total": 1299,
+    "verbal": 137,
+    "material": 151,
+    "goldsteinMean": 1.53
+   },
+   {
+    "t": "2026-12-21T15:15:00.000Z",
+    "total": 1168,
+    "verbal": 182,
+    "material": 152,
+    "goldsteinMean": 0.7
+   },
+   {
+    "t": "2026-12-21T15:30:00.000Z",
+    "total": 1228,
+    "verbal": 148,
+    "material": 156,
+    "goldsteinMean": 0.5
+   },
+   {
+    "t": "2026-12-21T15:45:00.000Z",
+    "total": 1390,
+    "verbal": 179,
+    "material": 181,
+    "goldsteinMean": 0.72
+   },
+   {
+    "t": "2026-12-21T16:00:00.000Z",
+    "total": 1338,
+    "verbal": 147,
+    "material": 207,
+    "goldsteinMean": 0.53
+   },
+   {
+    "t": "2026-12-21T16:15:00.000Z",
+    "total": 1258,
+    "verbal": 136,
+    "material": 134,
+    "goldsteinMean": 0.92
+   },
+   {
+    "t": "2026-12-21T16:30:00.000Z",
+    "total": 1024,
+    "verbal": 148,
+    "material": 107,
+    "goldsteinMean": 0.94
+   },
+   {
+    "t": "2026-12-21T16:45:00.000Z",
+    "total": 1391,
+    "verbal": 167,
+    "material": 193,
+    "goldsteinMean": 0.29
+   },
+   {
+    "t": "2026-12-21T17:00:00.000Z",
+    "total": 1235,
+    "verbal": 194,
+    "material": 179,
+    "goldsteinMean": 0.17
+   },
+   {
+    "t": "2026-12-21T17:15:00.000Z",
+    "total": 892,
+    "verbal": 121,
+    "material": 125,
+    "goldsteinMean": 0.38
+   },
+   {
+    "t": "2026-12-21T17:30:00.000Z",
+    "total": 1014,
+    "verbal": 131,
+    "material": 113,
+    "goldsteinMean": 0.85
+   },
+   {
+    "t": "2026-12-21T17:45:00.000Z",
+    "total": 1033,
+    "verbal": 137,
+    "material": 129,
+    "goldsteinMean": 0.66
+   },
+   {
+    "t": "2026-12-21T18:00:00.000Z",
+    "total": 1494,
+    "verbal": 204,
+    "material": 261,
+    "goldsteinMean": 0.05
+   },
+   {
+    "t": "2026-12-21T18:15:00.000Z",
+    "total": 1175,
+    "verbal": 136,
+    "material": 154,
+    "goldsteinMean": 0.77
+   },
+   {
+    "t": "2026-12-21T18:30:00.000Z",
+    "total": 1030,
+    "verbal": 116,
+    "material": 113,
+    "goldsteinMean": 1.06
+   },
+   {
+    "t": "2026-12-21T18:45:00.000Z",
+    "total": 1110,
+    "verbal": 174,
+    "material": 116,
+    "goldsteinMean": 0.83
+   },
+   {
+    "t": "2026-12-21T19:00:00.000Z",
+    "total": 1359,
+    "verbal": 191,
+    "material": 206,
+    "goldsteinMean": 0.35
+   },
+   {
+    "t": "2026-12-21T19:15:00.000Z",
+    "total": 997,
+    "verbal": 167,
+    "material": 150,
+    "goldsteinMean": 0.07
+   },
+   {
+    "t": "2026-12-21T19:30:00.000Z",
+    "total": 1116,
+    "verbal": 178,
+    "material": 166,
+    "goldsteinMean": 0.14
+   },
+   {
+    "t": "2026-12-21T19:45:00.000Z",
+    "total": 1233,
+    "verbal": 148,
+    "material": 194,
+    "goldsteinMean": 0.41
+   },
+   {
+    "t": "2026-12-21T20:00:00.000Z",
+    "total": 1219,
+    "verbal": 168,
+    "material": 157,
+    "goldsteinMean": 0.52
+   },
+   {
+    "t": "2026-12-21T20:15:00.000Z",
+    "total": 1075,
+    "verbal": 141,
+    "material": 154,
+    "goldsteinMean": 0.67
+   },
+   {
+    "t": "2026-12-21T20:30:00.000Z",
+    "total": 909,
+    "verbal": 104,
+    "material": 158,
+    "goldsteinMean": 0.39
+   },
+   {
+    "t": "2026-12-21T20:45:00.000Z",
+    "total": 1146,
+    "verbal": 149,
+    "material": 170,
+    "goldsteinMean": 0.57
+   },
+   {
+    "t": "2026-12-21T21:00:00.000Z",
+    "total": 1392,
+    "verbal": 225,
+    "material": 172,
+    "goldsteinMean": 0.49
+   },
+   {
+    "t": "2026-12-21T21:15:00.000Z",
+    "total": 1040,
+    "verbal": 152,
+    "material": 145,
+    "goldsteinMean": 0.62
+   },
+   {
+    "t": "2026-12-21T21:30:00.000Z",
+    "total": 989,
+    "verbal": 115,
+    "material": 178,
+    "goldsteinMean": 0.17
+   },
+   {
+    "t": "2026-12-21T21:45:00.000Z",
+    "total": 1103,
+    "verbal": 167,
+    "material": 163,
+    "goldsteinMean": 0.15
+   },
+   {
+    "t": "2026-12-21T22:00:00.000Z",
+    "total": 1112,
+    "verbal": 118,
+    "material": 138,
+    "goldsteinMean": 1.06
+   },
+   {
+    "t": "2026-12-21T22:15:00.000Z",
+    "total": 901,
+    "verbal": 176,
+    "material": 125,
+    "goldsteinMean": 0.13
+   },
+   {
+    "t": "2026-12-21T22:30:00.000Z",
+    "total": 760,
+    "verbal": 113,
+    "material": 82,
+    "goldsteinMean": 1.04
+   },
+   {
+    "t": "2026-12-21T22:45:00.000Z",
+    "total": 917,
+    "verbal": 126,
+    "material": 171,
+    "goldsteinMean": 0.18
+   },
+   {
+    "t": "2026-12-21T23:00:00.000Z",
+    "total": 1057,
+    "verbal": 156,
+    "material": 150,
+    "goldsteinMean": 0.56
+   },
+   {
+    "t": "2026-12-21T23:15:00.000Z",
+    "total": 865,
+    "verbal": 115,
+    "material": 124,
+    "goldsteinMean": 0.62
+   },
+   {
+    "t": "2026-12-21T23:30:00.000Z",
+    "total": 724,
+    "verbal": 96,
+    "material": 148,
+    "goldsteinMean": 0.03
+   },
+   {
+    "t": "2026-12-21T23:45:00.000Z",
+    "total": 515,
+    "verbal": 73,
+    "material": 81,
+    "goldsteinMean": 0.57
+   },
+   {
+    "t": "2026-12-22T00:00:00.000Z",
+    "total": 2141,
+    "verbal": 283,
+    "material": 274,
+    "goldsteinMean": 0.41
+   },
+   {
+    "t": "2026-12-22T00:15:00.000Z",
+    "total": 1672,
+    "verbal": 256,
+    "material": 264,
+    "goldsteinMean": 0.18
+   },
+   {
+    "t": "2026-12-22T00:30:00.000Z",
+    "total": 989,
+    "verbal": 124,
+    "material": 155,
+    "goldsteinMean": 0.47
+   },
+   {
+    "t": "2026-12-22T00:45:00.000Z",
+    "total": 1473,
+    "verbal": 178,
+    "material": 268,
+    "goldsteinMean": 0.08
+   },
+   {
+    "t": "2026-12-22T01:00:00.000Z",
+    "total": 1449,
+    "verbal": 188,
+    "material": 181,
+    "goldsteinMean": 0.68
+   },
+   {
+    "t": "2026-12-22T01:15:00.000Z",
+    "total": 1163,
+    "verbal": 170,
+    "material": 138,
+    "goldsteinMean": 0.67
+   },
+   {
+    "t": "2026-12-22T01:30:00.000Z",
+    "total": 1438,
+    "verbal": 201,
+    "material": 165,
+    "goldsteinMean": 0.77
+   },
+   {
+    "t": "2026-12-22T01:45:00.000Z",
+    "total": 917,
+    "verbal": 128,
+    "material": 168,
+    "goldsteinMean": -0.34
+   },
+   {
+    "t": "2026-12-22T02:00:00.000Z",
+    "total": 982,
+    "verbal": 144,
+    "material": 187,
+    "goldsteinMean": -0.04
+   },
+   {
+    "t": "2026-12-22T02:15:00.000Z",
+    "total": 1046,
+    "verbal": 156,
+    "material": 204,
+    "goldsteinMean": -0.1
+   },
+   {
+    "t": "2026-12-22T02:30:00.000Z",
+    "total": 1136,
+    "verbal": 186,
+    "material": 151,
+    "goldsteinMean": 0.34
+   },
+   {
+    "t": "2026-12-22T02:45:00.000Z",
+    "total": 999,
+    "verbal": 137,
+    "material": 156,
+    "goldsteinMean": 0.33
+   },
+   {
+    "t": "2026-12-22T03:00:00.000Z",
+    "total": 555,
+    "verbal": 79,
+    "material": 79,
+    "goldsteinMean": 0.43
+   },
+   {
+    "t": "2026-12-22T03:15:00.000Z",
+    "total": 1050,
+    "verbal": 206,
+    "material": 113,
+    "goldsteinMean": 0.61
+   },
+   {
+    "t": "2026-12-22T03:30:00.000Z",
+    "total": 569,
+    "verbal": 87,
+    "material": 59,
+    "goldsteinMean": 1.03
+   },
+   {
+    "t": "2026-12-22T03:45:00.000Z",
+    "total": 588,
+    "verbal": 77,
+    "material": 108,
+    "goldsteinMean": 0.07
+   },
+   {
+    "t": "2026-12-22T04:00:00.000Z",
+    "total": 755,
+    "verbal": 109,
+    "material": 133,
+    "goldsteinMean": 0.17
+   },
+   {
+    "t": "2026-12-22T04:15:00.000Z",
+    "total": 722,
+    "verbal": 101,
+    "material": 103,
+    "goldsteinMean": 0.58
+   },
+   {
+    "t": "2026-12-22T04:30:00.000Z",
+    "total": 669,
+    "verbal": 94,
+    "material": 120,
+    "goldsteinMean": 0
+   },
+   {
+    "t": "2026-12-22T04:45:00.000Z",
+    "total": 1434,
+    "verbal": 195,
+    "material": 135,
+    "goldsteinMean": 1.24
+   },
+   {
+    "t": "2026-12-22T05:00:00.000Z",
+    "total": 646,
+    "verbal": 78,
+    "material": 89,
+    "goldsteinMean": 0.35
+   },
+   {
+    "t": "2026-12-22T05:15:00.000Z",
+    "total": 1273,
+    "verbal": 230,
+    "material": 183,
+    "goldsteinMean": 0.12
+   },
+   {
+    "t": "2026-12-22T05:30:00.000Z",
+    "total": 1009,
+    "verbal": 146,
+    "material": 148,
+    "goldsteinMean": 0.3
+   },
+   {
+    "t": "2026-12-22T05:45:00.000Z",
+    "total": 988,
+    "verbal": 130,
+    "material": 135,
+    "goldsteinMean": 0.63
+   },
+   {
+    "t": "2026-12-22T06:00:00.000Z",
+    "total": 712,
+    "verbal": 91,
+    "material": 85,
+    "goldsteinMean": 0.91
+   },
+   {
+    "t": "2026-12-22T06:15:00.000Z",
+    "total": 792,
+    "verbal": 115,
+    "material": 105,
+    "goldsteinMean": 0.56
+   },
+   {
+    "t": "2026-12-22T06:30:00.000Z",
+    "total": 1042,
+    "verbal": 161,
+    "material": 108,
+    "goldsteinMean": 0.96
+   },
+   {
+    "t": "2026-12-22T06:45:00.000Z",
+    "total": 914,
+    "verbal": 143,
+    "material": 113,
+    "goldsteinMean": 0.71
+   },
+   {
+    "t": "2026-12-22T07:00:00.000Z",
+    "total": 832,
+    "verbal": 108,
+    "material": 128,
+    "goldsteinMean": 0.21
+   },
+   {
+    "t": "2026-12-22T07:15:00.000Z",
+    "total": 1150,
+    "verbal": 176,
+    "material": 141,
+    "goldsteinMean": 0.58
+   },
+   {
+    "t": "2026-12-22T07:30:00.000Z",
+    "total": 515,
+    "verbal": 77,
+    "material": 48,
+    "goldsteinMean": 0.76
+   },
+   {
+    "t": "2026-12-22T07:45:00.000Z",
+    "total": 1117,
+    "verbal": 182,
+    "material": 125,
+    "goldsteinMean": 0.37
+   },
+   {
+    "t": "2026-12-22T08:00:00.000Z",
+    "total": 1158,
+    "verbal": 127,
+    "material": 90,
+    "goldsteinMean": 1.46
+   },
+   {
+    "t": "2026-12-22T08:15:00.000Z",
+    "total": 822,
+    "verbal": 103,
+    "material": 96,
+    "goldsteinMean": 0.86
+   },
+   {
+    "t": "2026-12-22T08:30:00.000Z",
+    "total": 1242,
+    "verbal": 136,
+    "material": 171,
+    "goldsteinMean": 0.68
+   },
+   {
+    "t": "2026-12-22T08:45:00.000Z",
+    "total": 1043,
+    "verbal": 140,
+    "material": 162,
+    "goldsteinMean": 0.39
+   },
+   {
+    "t": "2026-12-22T09:00:00.000Z",
+    "total": 1053,
+    "verbal": 183,
+    "material": 182,
+    "goldsteinMean": -0.1
+   },
+   {
+    "t": "2026-12-22T09:15:00.000Z",
+    "total": 1001,
+    "verbal": 135,
+    "material": 97,
+    "goldsteinMean": 1.23
+   },
+   {
+    "t": "2026-12-22T09:30:00.000Z",
+    "total": 943,
+    "verbal": 150,
+    "material": 111,
+    "goldsteinMean": 0.72
+   },
+   {
+    "t": "2026-12-22T09:45:00.000Z",
+    "total": 615,
+    "verbal": 71,
+    "material": 85,
+    "goldsteinMean": 0.66
+   },
+   {
+    "t": "2026-12-22T10:00:00.000Z",
+    "total": 1171,
+    "verbal": 126,
+    "material": 103,
+    "goldsteinMean": 1.25
+   },
+   {
+    "t": "2026-12-22T10:15:00.000Z",
+    "total": 933,
+    "verbal": 148,
+    "material": 138,
+    "goldsteinMean": 0.09
+   },
+   {
+    "t": "2026-12-22T10:30:00.000Z",
+    "total": 1255,
+    "verbal": 122,
+    "material": 84,
+    "goldsteinMean": 1.5
+   },
+   {
+    "t": "2026-12-22T10:45:00.000Z",
+    "total": 1084,
+    "verbal": 126,
+    "material": 105,
+    "goldsteinMean": 0.92
+   },
+   {
+    "t": "2026-12-22T11:00:00.000Z",
+    "total": 745,
+    "verbal": 110,
+    "material": 83,
+    "goldsteinMean": 0.47
+   },
+   {
+    "t": "2026-12-22T11:15:00.000Z",
+    "total": 1059,
+    "verbal": 188,
+    "material": 144,
+    "goldsteinMean": 0.2
+   },
+   {
+    "t": "2026-12-22T11:30:00.000Z",
+    "total": 1255,
+    "verbal": 191,
+    "material": 166,
+    "goldsteinMean": 0.39
+   },
+   {
+    "t": "2026-12-22T11:45:00.000Z",
+    "total": 1204,
+    "verbal": 199,
+    "material": 155,
+    "goldsteinMean": 0.42
+   },
+   {
+    "t": "2026-12-22T12:00:00.000Z",
+    "total": 1205,
+    "verbal": 147,
+    "material": 109,
+    "goldsteinMean": 1.22
+   },
+   {
+    "t": "2026-12-22T12:15:00.000Z",
+    "total": 1269,
+    "verbal": 172,
+    "material": 171,
+    "goldsteinMean": 0.52
+   },
+   {
+    "t": "2026-12-22T12:30:00.000Z",
+    "total": 971,
+    "verbal": 124,
+    "material": 105,
+    "goldsteinMean": 1.08
+   },
+   {
+    "t": "2026-12-22T12:45:00.000Z",
+    "total": 1017,
+    "verbal": 138,
+    "material": 121,
+    "goldsteinMean": 0.74
+   },
+   {
+    "t": "2026-12-22T13:00:00.000Z",
+    "total": 1327,
+    "verbal": 205,
+    "material": 185,
+    "goldsteinMean": 0.52
+   },
+   {
+    "t": "2026-12-22T13:15:00.000Z",
+    "total": 1171,
+    "verbal": 135,
+    "material": 123,
+    "goldsteinMean": 1.31
+   },
+   {
+    "t": "2026-12-22T13:30:00.000Z",
+    "total": 1257,
+    "verbal": 169,
+    "material": 172,
+    "goldsteinMean": 0.5
+   },
+   {
+    "t": "2026-12-22T13:45:00.000Z",
+    "total": 1363,
+    "verbal": 168,
+    "material": 174,
+    "goldsteinMean": 1.15
+   },
+   {
+    "t": "2026-12-22T14:00:00.000Z",
+    "total": 978,
+    "verbal": 117,
+    "material": 128,
+    "goldsteinMean": 0.58
+   },
+   {
+    "t": "2026-12-22T14:15:00.000Z",
+    "total": 1192,
+    "verbal": 149,
+    "material": 156,
+    "goldsteinMean": 0.71
+   },
+   {
+    "t": "2026-12-22T14:30:00.000Z",
+    "total": 1395,
+    "verbal": 200,
+    "material": 185,
+    "goldsteinMean": 0.49
+   },
+   {
+    "t": "2026-12-22T14:45:00.000Z",
+    "total": 1692,
+    "verbal": 238,
+    "material": 220,
+    "goldsteinMean": 0.48
+   },
+   {
+    "t": "2026-12-22T15:00:00.000Z",
+    "total": 1330,
+    "verbal": 159,
+    "material": 159,
+    "goldsteinMean": 0.78
+   },
+   {
+    "t": "2026-12-22T15:15:00.000Z",
+    "total": 1342,
+    "verbal": 215,
+    "material": 176,
+    "goldsteinMean": 0.4
+   },
+   {
+    "t": "2026-12-22T15:30:00.000Z",
+    "total": 985,
+    "verbal": 150,
+    "material": 141,
+    "goldsteinMean": 0.28
+   },
+   {
+    "t": "2026-12-22T15:45:00.000Z",
+    "total": 1504,
+    "verbal": 219,
+    "material": 192,
+    "goldsteinMean": 0.82
+   },
+   {
+    "t": "2026-12-22T16:00:00.000Z",
+    "total": 1336,
+    "verbal": 165,
+    "material": 225,
+    "goldsteinMean": 0.4
+   },
+   {
+    "t": "2026-12-22T16:15:00.000Z",
+    "total": 1159,
+    "verbal": 166,
+    "material": 124,
+    "goldsteinMean": 0.81
+   },
+   {
+    "t": "2026-12-22T16:30:00.000Z",
+    "total": 1437,
+    "verbal": 236,
+    "material": 178,
+    "goldsteinMean": 0.49
+   },
+   {
+    "t": "2026-12-22T16:45:00.000Z",
+    "total": 1269,
+    "verbal": 186,
+    "material": 154,
+    "goldsteinMean": 0.87
+   },
+   {
+    "t": "2026-12-22T17:00:00.000Z",
+    "total": 955,
+    "verbal": 143,
+    "material": 107,
+    "goldsteinMean": 0.64
+   },
+   {
+    "t": "2026-12-22T17:15:00.000Z",
+    "total": 1072,
+    "verbal": 176,
+    "material": 152,
+    "goldsteinMean": 0.2
+   },
+   {
+    "t": "2026-12-22T17:30:00.000Z",
+    "total": 1496,
+    "verbal": 211,
+    "material": 188,
+    "goldsteinMean": 0.61
+   },
+   {
+    "t": "2026-12-22T17:45:00.000Z",
+    "total": 1201,
+    "verbal": 160,
+    "material": 161,
+    "goldsteinMean": 0.48
+   },
+   {
+    "t": "2026-12-22T18:00:00.000Z",
+    "total": 1417,
+    "verbal": 196,
+    "material": 176,
+    "goldsteinMean": 0.6
+   },
+   {
+    "t": "2026-12-22T18:15:00.000Z",
+    "total": 1129,
+    "verbal": 192,
+    "material": 112,
+    "goldsteinMean": 0.74
+   },
+   {
+    "t": "2026-12-22T18:30:00.000Z",
+    "total": 1009,
+    "verbal": 130,
+    "material": 92,
+    "goldsteinMean": 1
+   },
+   {
+    "t": "2026-12-22T18:45:00.000Z",
+    "total": 1431,
+    "verbal": 193,
+    "material": 198,
+    "goldsteinMean": 0.62
+   },
+   {
+    "t": "2026-12-22T19:00:00.000Z",
+    "total": 974,
+    "verbal": 167,
+    "material": 110,
+    "goldsteinMean": 0.61
+   },
+   {
+    "t": "2026-12-22T19:15:00.000Z",
+    "total": 1608,
+    "verbal": 251,
+    "material": 224,
+    "goldsteinMean": 0.16
+   },
+   {
+    "t": "2026-12-22T19:30:00.000Z",
+    "total": 1065,
+    "verbal": 125,
+    "material": 167,
+    "goldsteinMean": 0.12
+   },
+   {
+    "t": "2026-12-22T19:45:00.000Z",
+    "total": 999,
+    "verbal": 122,
+    "material": 107,
+    "goldsteinMean": 1.1
+   },
+   {
+    "t": "2026-12-22T20:00:00.000Z",
+    "total": 1070,
+    "verbal": 137,
+    "material": 161,
+    "goldsteinMean": 0.49
+   },
+   {
+    "t": "2026-12-22T20:15:00.000Z",
+    "total": 1115,
+    "verbal": 138,
+    "material": 142,
+    "goldsteinMean": 0.63
+   },
+   {
+    "t": "2026-12-22T20:30:00.000Z",
+    "total": 773,
+    "verbal": 74,
+    "material": 97,
+    "goldsteinMean": 0.85
+   },
+   {
+    "t": "2026-12-22T20:45:00.000Z",
+    "total": 898,
+    "verbal": 127,
+    "material": 104,
+    "goldsteinMean": 0.72
+   },
+   {
+    "t": "2026-12-22T21:00:00.000Z",
+    "total": 1224,
+    "verbal": 192,
+    "material": 204,
+    "goldsteinMean": 0.15
+   },
+   {
+    "t": "2026-12-22T21:15:00.000Z",
+    "total": 1214,
+    "verbal": 185,
+    "material": 181,
+    "goldsteinMean": -0.01
+   },
+   {
+    "t": "2026-12-22T21:30:00.000Z",
+    "total": 1165,
+    "verbal": 154,
+    "material": 186,
+    "goldsteinMean": 0.18
+   },
+   {
+    "t": "2026-12-22T21:45:00.000Z",
+    "total": 978,
+    "verbal": 119,
+    "material": 118,
+    "goldsteinMean": 0.63
+   },
+   {
+    "t": "2026-12-22T22:00:00.000Z",
+    "total": 1494,
+    "verbal": 241,
+    "material": 183,
+    "goldsteinMean": 0.51
+   },
+   {
+    "t": "2026-12-22T22:15:00.000Z",
+    "total": 892,
+    "verbal": 76,
+    "material": 126,
+    "goldsteinMean": 0.88
+   },
+   {
+    "t": "2026-12-22T22:30:00.000Z",
+    "total": 1201,
+    "verbal": 114,
+    "material": 161,
+    "goldsteinMean": 1.14
+   },
+   {
+    "t": "2026-12-22T22:45:00.000Z",
+    "total": 770,
+    "verbal": 65,
+    "material": 91,
+    "goldsteinMean": 0.93
+   },
+   {
+    "t": "2026-12-22T23:00:00.000Z",
+    "total": 769,
+    "verbal": 97,
+    "material": 142,
+    "goldsteinMean": 0.27
+   },
+   {
+    "t": "2026-12-22T23:15:00.000Z",
+    "total": 711,
+    "verbal": 98,
+    "material": 120,
+    "goldsteinMean": 0.14
+   },
+   {
+    "t": "2026-12-22T23:30:00.000Z",
+    "total": 737,
+    "verbal": 101,
+    "material": 103,
+    "goldsteinMean": 0.25
+   },
+   {
+    "t": "2026-12-22T23:45:00.000Z",
+    "total": 951,
+    "verbal": 152,
+    "material": 127,
+    "goldsteinMean": 0.17
+   },
+   {
+    "t": "2026-12-23T00:00:00.000Z",
+    "total": 1965,
+    "verbal": 276,
+    "material": 238,
+    "goldsteinMean": 0.61
+   },
+   {
+    "t": "2026-12-23T00:15:00.000Z",
+    "total": 1327,
+    "verbal": 161,
+    "material": 200,
+    "goldsteinMean": 0.42
+   },
+   {
+    "t": "2026-12-23T00:30:00.000Z",
+    "total": 1417,
+    "verbal": 178,
+    "material": 185,
+    "goldsteinMean": 0.67
+   },
+   {
+    "t": "2026-12-23T00:45:00.000Z",
+    "total": 1358,
+    "verbal": 167,
+    "material": 187,
+    "goldsteinMean": 0.44
+   },
+   {
+    "t": "2026-12-23T01:00:00.000Z",
+    "total": 996,
+    "verbal": 124,
+    "material": 115,
+    "goldsteinMean": 0.86
+   },
+   {
+    "t": "2026-12-23T01:15:00.000Z",
+    "total": 2068,
+    "verbal": 364,
+    "material": 420,
+    "goldsteinMean": -0.87
+   },
+   {
+    "t": "2026-12-23T01:30:00.000Z",
+    "total": 1181,
+    "verbal": 201,
+    "material": 155,
+    "goldsteinMean": 0.22
+   },
+   {
+    "t": "2026-12-23T01:45:00.000Z",
+    "total": 1047,
+    "verbal": 144,
+    "material": 140,
+    "goldsteinMean": 0.36
+   },
+   {
+    "t": "2026-12-23T02:00:00.000Z",
+    "total": 1154,
+    "verbal": 138,
+    "material": 144,
+    "goldsteinMean": 0.86
+   },
+   {
+    "t": "2026-12-23T02:15:00.000Z",
+    "total": 951,
+    "verbal": 112,
+    "material": 150,
+    "goldsteinMean": 0.41
+   },
+   {
+    "t": "2026-12-23T02:30:00.000Z",
+    "total": 920,
+    "verbal": 130,
+    "material": 143,
+    "goldsteinMean": 0.32
+   },
+   {
+    "t": "2026-12-23T02:45:00.000Z",
+    "total": 653,
+    "verbal": 100,
+    "material": 51,
+    "goldsteinMean": 0.82
+   },
+   {
+    "t": "2026-12-23T03:00:00.000Z",
+    "total": 892,
+    "verbal": 115,
+    "material": 112,
+    "goldsteinMean": 0.69
+   },
+   {
+    "t": "2026-12-23T03:15:00.000Z",
+    "total": 977,
+    "verbal": 140,
+    "material": 137,
+    "goldsteinMean": 0.45
+   },
+   {
+    "t": "2026-12-23T03:30:00.000Z",
+    "total": 898,
+    "verbal": 126,
+    "material": 85,
+    "goldsteinMean": 0.97
+   },
+   {
+    "t": "2026-12-23T03:45:00.000Z",
+    "total": 568,
+    "verbal": 54,
+    "material": 113,
+    "goldsteinMean": 0.04
+   },
+   {
+    "t": "2026-12-23T04:00:00.000Z",
+    "total": 933,
+    "verbal": 130,
+    "material": 84,
+    "goldsteinMean": 1.05
+   },
+   {
+    "t": "2026-12-23T04:15:00.000Z",
+    "total": 844,
+    "verbal": 103,
+    "material": 120,
+    "goldsteinMean": 0.49
+   },
+   {
+    "t": "2026-12-23T04:30:00.000Z",
+    "total": 976,
+    "verbal": 110,
+    "material": 143,
+    "goldsteinMean": 0.53
+   },
+   {
+    "t": "2026-12-23T04:45:00.000Z",
+    "total": 587,
+    "verbal": 103,
+    "material": 63,
+    "goldsteinMean": 0.64
+   },
+   {
+    "t": "2026-12-23T05:00:00.000Z",
+    "total": 906,
+    "verbal": 156,
+    "material": 106,
+    "goldsteinMean": 0.23
+   },
+   {
+    "t": "2026-12-23T05:15:00.000Z",
+    "total": 879,
+    "verbal": 138,
+    "material": 168,
+    "goldsteinMean": -0.41
+   },
+   {
+    "t": "2026-12-23T05:30:00.000Z",
+    "total": 503,
+    "verbal": 81,
+    "material": 56,
+    "goldsteinMean": 0.79
+   },
+   {
+    "t": "2026-12-23T05:45:00.000Z",
+    "total": 1061,
+    "verbal": 125,
+    "material": 138,
+    "goldsteinMean": 0.56
+   },
+   {
+    "t": "2026-12-23T06:00:00.000Z",
+    "total": 855,
+    "verbal": 146,
+    "material": 100,
+    "goldsteinMean": 0.34
+   },
+   {
+    "t": "2026-12-23T06:15:00.000Z",
+    "total": 842,
+    "verbal": 114,
+    "material": 137,
+    "goldsteinMean": 0.17
+   },
+   {
+    "t": "2026-12-23T06:30:00.000Z",
+    "total": 1094,
+    "verbal": 162,
+    "material": 148,
+    "goldsteinMean": 0.6
+   },
+   {
+    "t": "2026-12-23T06:45:00.000Z",
+    "total": 912,
+    "verbal": 120,
+    "material": 99,
+    "goldsteinMean": 0.77
+   },
+   {
+    "t": "2026-12-23T07:00:00.000Z",
+    "total": 664,
+    "verbal": 70,
+    "material": 61,
+    "goldsteinMean": 1.29
+   },
+   {
+    "t": "2026-12-23T07:15:00.000Z",
+    "total": 732,
+    "verbal": 107,
+    "material": 87,
+    "goldsteinMean": 0.9
+   },
+   {
+    "t": "2026-12-23T07:30:00.000Z",
+    "total": 864,
+    "verbal": 103,
+    "material": 71,
+    "goldsteinMean": 1.12
+   },
+   {
+    "t": "2026-12-23T07:45:00.000Z",
+    "total": 1277,
+    "verbal": 189,
+    "material": 134,
+    "goldsteinMean": 0.66
+   },
+   {
+    "t": "2026-12-23T08:00:00.000Z",
+    "total": 946,
+    "verbal": 109,
+    "material": 120,
+    "goldsteinMean": 0.75
+   },
+   {
+    "t": "2026-12-23T08:15:00.000Z",
+    "total": 1010,
+    "verbal": 106,
+    "material": 152,
+    "goldsteinMean": 0.67
+   },
+   {
+    "t": "2026-12-23T08:30:00.000Z",
+    "total": 843,
+    "verbal": 84,
+    "material": 141,
+    "goldsteinMean": 0.19
+   },
+   {
+    "t": "2026-12-23T08:45:00.000Z",
+    "total": 723,
+    "verbal": 126,
+    "material": 96,
+    "goldsteinMean": 0.25
+   },
+   {
+    "t": "2026-12-23T09:00:00.000Z",
+    "total": 865,
+    "verbal": 109,
+    "material": 154,
+    "goldsteinMean": -0.06
+   },
+   {
+    "t": "2026-12-23T09:15:00.000Z",
+    "total": 1265,
+    "verbal": 160,
+    "material": 156,
+    "goldsteinMean": 0.6
+   },
+   {
+    "t": "2026-12-23T09:30:00.000Z",
+    "total": 1102,
+    "verbal": 149,
+    "material": 140,
+    "goldsteinMean": 0.44
+   },
+   {
+    "t": "2026-12-23T09:45:00.000Z",
+    "total": 1125,
+    "verbal": 171,
+    "material": 136,
+    "goldsteinMean": 0.35
+   },
+   {
+    "t": "2026-12-23T10:00:00.000Z",
+    "total": 980,
+    "verbal": 166,
+    "material": 148,
+    "goldsteinMean": 0.15
+   },
+   {
+    "t": "2026-12-23T10:15:00.000Z",
+    "total": 1276,
+    "verbal": 143,
+    "material": 183,
+    "goldsteinMean": 0.45
+   },
+   {
+    "t": "2026-12-23T10:30:00.000Z",
+    "total": 997,
+    "verbal": 156,
+    "material": 95,
+    "goldsteinMean": 1.02
+   },
+   {
+    "t": "2026-12-23T10:45:00.000Z",
+    "total": 874,
+    "verbal": 130,
+    "material": 120,
+    "goldsteinMean": 0.14
+   },
+   {
+    "t": "2026-12-23T11:00:00.000Z",
+    "total": 713,
+    "verbal": 92,
+    "material": 92,
+    "goldsteinMean": 0.52
+   },
+   {
+    "t": "2026-12-23T11:15:00.000Z",
+    "total": 1050,
+    "verbal": 163,
+    "material": 184,
+    "goldsteinMean": -0.05
+   },
+   {
+    "t": "2026-12-23T11:30:00.000Z",
+    "total": 1039,
+    "verbal": 138,
+    "material": 130,
+    "goldsteinMean": 0.55
+   },
+   {
+    "t": "2026-12-23T11:45:00.000Z",
+    "total": 932,
+    "verbal": 152,
+    "material": 112,
+    "goldsteinMean": 0.4
+   },
+   {
+    "t": "2026-12-23T12:00:00.000Z",
+    "total": 1091,
+    "verbal": 178,
+    "material": 157,
+    "goldsteinMean": 0.22
+   },
+   {
+    "t": "2026-12-23T12:15:00.000Z",
+    "total": 1343,
+    "verbal": 171,
+    "material": 166,
+    "goldsteinMean": 0.5
+   },
+   {
+    "t": "2026-12-23T12:30:00.000Z",
+    "total": 1666,
+    "verbal": 279,
+    "material": 196,
+    "goldsteinMean": 0.26
+   },
+   {
+    "t": "2026-12-23T12:45:00.000Z",
+    "total": 1305,
+    "verbal": 179,
+    "material": 174,
+    "goldsteinMean": 0.51
+   },
+   {
+    "t": "2026-12-23T13:00:00.000Z",
+    "total": 1021,
+    "verbal": 138,
+    "material": 124,
+    "goldsteinMean": 0.63
+   },
+   {
+    "t": "2026-12-23T13:15:00.000Z",
+    "total": 1155,
+    "verbal": 111,
+    "material": 133,
+    "goldsteinMean": 1.25
+   },
+   {
+    "t": "2026-12-23T13:30:00.000Z",
+    "total": 858,
+    "verbal": 111,
+    "material": 112,
+    "goldsteinMean": 0.17
+   },
+   {
+    "t": "2026-12-23T13:45:00.000Z",
+    "total": 1069,
+    "verbal": 120,
+    "material": 134,
+    "goldsteinMean": 0.77
+   },
+   {
+    "t": "2026-12-23T14:00:00.000Z",
+    "total": 1093,
+    "verbal": 146,
+    "material": 104,
+    "goldsteinMean": 1.01
+   },
+   {
+    "t": "2026-12-23T14:15:00.000Z",
+    "total": 1506,
+    "verbal": 225,
+    "material": 177,
+    "goldsteinMean": 0.92
+   },
+   {
+    "t": "2026-12-23T14:30:00.000Z",
+    "total": 1098,
+    "verbal": 145,
+    "material": 126,
+    "goldsteinMean": 0.7
+   },
+   {
+    "t": "2026-12-23T14:45:00.000Z",
+    "total": 1412,
+    "verbal": 176,
+    "material": 157,
+    "goldsteinMean": 1.1
+   },
+   {
+    "t": "2026-12-23T15:00:00.000Z",
+    "total": 1152,
+    "verbal": 171,
+    "material": 134,
+    "goldsteinMean": 0.64
+   },
+   {
+    "t": "2026-12-23T15:15:00.000Z",
+    "total": 1149,
+    "verbal": 228,
+    "material": 118,
+    "goldsteinMean": 0.58
+   },
+   {
+    "t": "2026-12-23T15:30:00.000Z",
+    "total": 999,
+    "verbal": 138,
+    "material": 151,
+    "goldsteinMean": 0.32
+   },
+   {
+    "t": "2026-12-23T15:45:00.000Z",
+    "total": 1433,
+    "verbal": 163,
+    "material": 194,
+    "goldsteinMean": 0.75
+   },
+   {
+    "t": "2026-12-23T16:00:00.000Z",
+    "total": 791,
+    "verbal": 118,
+    "material": 94,
+    "goldsteinMean": 0.56
+   },
+   {
+    "t": "2026-12-23T16:15:00.000Z",
+    "total": 1218,
+    "verbal": 167,
+    "material": 150,
+    "goldsteinMean": 0.67
+   },
+   {
+    "t": "2026-12-23T16:30:00.000Z",
+    "total": 1026,
+    "verbal": 140,
+    "material": 128,
+    "goldsteinMean": 0.73
+   },
+   {
+    "t": "2026-12-23T16:45:00.000Z",
+    "total": 1236,
+    "verbal": 182,
+    "material": 112,
+    "goldsteinMean": 0.87
+   },
+   {
+    "t": "2026-12-23T17:00:00.000Z",
+    "total": 1523,
+    "verbal": 201,
+    "material": 204,
+    "goldsteinMean": 0.47
+   },
+   {
+    "t": "2026-12-23T17:15:00.000Z",
+    "total": 1072,
+    "verbal": 158,
+    "material": 144,
+    "goldsteinMean": 0.51
+   },
+   {
+    "t": "2026-12-23T17:30:00.000Z",
+    "total": 1109,
+    "verbal": 158,
+    "material": 138,
+    "goldsteinMean": 0.69
+   },
+   {
+    "t": "2026-12-23T17:45:00.000Z",
+    "total": 1150,
+    "verbal": 132,
+    "material": 201,
+    "goldsteinMean": 0
+   },
+   {
+    "t": "2026-12-23T18:00:00.000Z",
+    "total": 1013,
+    "verbal": 134,
+    "material": 102,
+    "goldsteinMean": 0.99
+   },
+   {
+    "t": "2026-12-23T18:15:00.000Z",
+    "total": 1409,
+    "verbal": 183,
+    "material": 231,
+    "goldsteinMean": 0.38
+   },
+   {
+    "t": "2026-12-23T18:30:00.000Z",
+    "total": 1347,
+    "verbal": 221,
+    "material": 151,
+    "goldsteinMean": 0.54
+   },
+   {
+    "t": "2026-12-23T18:45:00.000Z",
+    "total": 842,
+    "verbal": 100,
+    "material": 129,
+    "goldsteinMean": 0.72
+   },
+   {
+    "t": "2026-12-23T19:00:00.000Z",
+    "total": 802,
+    "verbal": 99,
+    "material": 92,
+    "goldsteinMean": 1.05
+   },
+   {
+    "t": "2026-12-23T19:15:00.000Z",
+    "total": 1136,
+    "verbal": 174,
+    "material": 134,
+    "goldsteinMean": 0.63
+   },
+   {
+    "t": "2026-12-23T19:30:00.000Z",
+    "total": 1230,
+    "verbal": 164,
+    "material": 146,
+    "goldsteinMean": 0.89
+   },
+   {
+    "t": "2026-12-23T19:45:00.000Z",
+    "total": 966,
+    "verbal": 164,
+    "material": 119,
+    "goldsteinMean": 0.41
+   },
+   {
+    "t": "2026-12-23T20:00:00.000Z",
+    "total": 1004,
+    "verbal": 163,
+    "material": 100,
+    "goldsteinMean": 0.64
+   },
+   {
+    "t": "2026-12-23T20:15:00.000Z",
+    "total": 1221,
+    "verbal": 172,
+    "material": 164,
+    "goldsteinMean": 0.27
+   },
+   {
+    "t": "2026-12-23T20:30:00.000Z",
+    "total": 1000,
+    "verbal": 122,
+    "material": 109,
+    "goldsteinMean": 1.19
+   },
+   {
+    "t": "2026-12-23T20:45:00.000Z",
+    "total": 790,
+    "verbal": 90,
+    "material": 142,
+    "goldsteinMean": 0.23
+   },
+   {
+    "t": "2026-12-23T21:00:00.000Z",
+    "total": 1121,
+    "verbal": 163,
+    "material": 166,
+    "goldsteinMean": 0.26
+   },
+   {
+    "t": "2026-12-23T21:15:00.000Z",
+    "total": 838,
+    "verbal": 150,
+    "material": 131,
+    "goldsteinMean": -0.18
+   },
+   {
+    "t": "2026-12-23T21:30:00.000Z",
+    "total": 1159,
+    "verbal": 198,
+    "material": 125,
+    "goldsteinMean": 0.47
+   },
+   {
+    "t": "2026-12-23T21:45:00.000Z",
+    "total": 979,
+    "verbal": 161,
+    "material": 115,
+    "goldsteinMean": 0.64
+   },
+   {
+    "t": "2026-12-23T22:00:00.000Z",
+    "total": 1096,
+    "verbal": 146,
+    "material": 164,
+    "goldsteinMean": 0.37
+   },
+   {
+    "t": "2026-12-23T22:15:00.000Z",
+    "total": 950,
+    "verbal": 115,
+    "material": 144,
+    "goldsteinMean": 0.47
+   },
+   {
+    "t": "2026-12-23T22:30:00.000Z",
+    "total": 682,
+    "verbal": 87,
+    "material": 90,
+    "goldsteinMean": 0.53
+   },
+   {
+    "t": "2026-12-23T22:45:00.000Z",
+    "total": 734,
+    "verbal": 124,
+    "material": 113,
+    "goldsteinMean": 0.14
+   },
+   {
+    "t": "2026-12-23T23:00:00.000Z",
+    "total": 857,
+    "verbal": 102,
+    "material": 173,
+    "goldsteinMean": 0.03
+   },
+   {
+    "t": "2026-12-23T23:15:00.000Z",
+    "total": 670,
+    "verbal": 72,
+    "material": 121,
+    "goldsteinMean": -0.16
+   },
+   {
+    "t": "2026-12-23T23:30:00.000Z",
+    "total": 653,
+    "verbal": 85,
+    "material": 125,
+    "goldsteinMean": 0.35
+   },
+   {
+    "t": "2026-12-23T23:45:00.000Z",
+    "total": 930,
+    "verbal": 150,
+    "material": 114,
+    "goldsteinMean": 0.52
+   },
+   {
+    "t": "2026-12-24T00:00:00.000Z",
+    "total": 1792,
+    "verbal": 234,
+    "material": 202,
+    "goldsteinMean": 0.73
+   },
+   {
+    "t": "2026-12-24T00:15:00.000Z",
+    "total": 1512,
+    "verbal": 208,
+    "material": 208,
+    "goldsteinMean": 0.22
+   },
+   {
+    "t": "2026-12-24T00:30:00.000Z",
+    "total": 995,
+    "verbal": 121,
+    "material": 180,
+    "goldsteinMean": 0.19
+   },
+   {
+    "t": "2026-12-24T00:45:00.000Z",
+    "total": 894,
+    "verbal": 131,
+    "material": 107,
+    "goldsteinMean": 0.69
+   },
+   {
+    "t": "2026-12-24T01:00:00.000Z",
+    "total": 888,
+    "verbal": 140,
+    "material": 120,
+    "goldsteinMean": 0.32
+   },
+   {
+    "t": "2026-12-24T01:15:00.000Z",
+    "total": 988,
+    "verbal": 120,
+    "material": 123,
+    "goldsteinMean": 0.56
+   },
+   {
+    "t": "2026-12-24T01:30:00.000Z",
+    "total": 1126,
+    "verbal": 165,
+    "material": 154,
+    "goldsteinMean": 0.45
+   },
+   {
+    "t": "2026-12-24T01:45:00.000Z",
+    "total": 747,
+    "verbal": 106,
+    "material": 96,
+    "goldsteinMean": 0.35
+   },
+   {
+    "t": "2026-12-24T02:00:00.000Z",
+    "total": 1274,
+    "verbal": 162,
+    "material": 224,
+    "goldsteinMean": 0.1
+   },
+   {
+    "t": "2026-12-24T02:15:00.000Z",
+    "total": 1256,
+    "verbal": 213,
+    "material": 155,
+    "goldsteinMean": 0.68
+   },
+   {
+    "t": "2026-12-24T02:30:00.000Z",
+    "total": 537,
+    "verbal": 86,
+    "material": 78,
+    "goldsteinMean": 0.48
+   },
+   {
+    "t": "2026-12-24T02:45:00.000Z",
+    "total": 685,
+    "verbal": 95,
+    "material": 103,
+    "goldsteinMean": 0.15
+   },
+   {
+    "t": "2026-12-24T03:00:00.000Z",
+    "total": 761,
+    "verbal": 124,
+    "material": 115,
+    "goldsteinMean": 0.13
+   },
+   {
+    "t": "2026-12-24T03:15:00.000Z",
+    "total": 711,
+    "verbal": 93,
+    "material": 101,
+    "goldsteinMean": 0.64
+   },
+   {
+    "t": "2026-12-24T03:30:00.000Z",
+    "total": 999,
+    "verbal": 138,
+    "material": 125,
+    "goldsteinMean": 0.55
+   },
+   {
+    "t": "2026-12-24T03:45:00.000Z",
+    "total": 566,
+    "verbal": 63,
+    "material": 100,
+    "goldsteinMean": 0
+   },
+   {
+    "t": "2026-12-24T04:00:00.000Z",
+    "total": 622,
+    "verbal": 112,
+    "material": 96,
+    "goldsteinMean": 0.13
+   },
+   {
+    "t": "2026-12-24T04:15:00.000Z",
+    "total": 641,
+    "verbal": 100,
+    "material": 70,
+    "goldsteinMean": 0.71
+   },
+   {
+    "t": "2026-12-24T04:30:00.000Z",
+    "total": 849,
+    "verbal": 138,
+    "material": 126,
+    "goldsteinMean": 0.38
+   },
+   {
+    "t": "2026-12-24T04:45:00.000Z",
+    "total": 671,
+    "verbal": 119,
+    "material": 84,
+    "goldsteinMean": 0.63
+   },
+   {
+    "t": "2026-12-24T05:00:00.000Z",
+    "total": 787,
+    "verbal": 108,
+    "material": 106,
+    "goldsteinMean": 0.68
+   },
+   {
+    "t": "2026-12-24T05:15:00.000Z",
+    "total": 310,
+    "verbal": 44,
+    "material": 39,
+    "goldsteinMean": 0.28
+   },
+   {
+    "t": "2026-12-24T05:30:00.000Z",
+    "total": 668,
+    "verbal": 99,
+    "material": 68,
+    "goldsteinMean": 0.95
+   },
+   {
+    "t": "2026-12-24T05:45:00.000Z",
+    "total": 966,
+    "verbal": 190,
+    "material": 167,
+    "goldsteinMean": -0.38
+   },
+   {
+    "t": "2026-12-24T06:00:00.000Z",
+    "total": 473,
+    "verbal": 63,
+    "material": 93,
+    "goldsteinMean": -0.2
+   },
+   {
+    "t": "2026-12-24T06:15:00.000Z",
+    "total": 974,
+    "verbal": 139,
+    "material": 134,
+    "goldsteinMean": 0.59
+   },
+   {
+    "t": "2026-12-24T06:30:00.000Z",
+    "total": 946,
+    "verbal": 100,
+    "material": 144,
+    "goldsteinMean": 0.82
+   },
+   {
+    "t": "2026-12-24T06:45:00.000Z",
+    "total": 1011,
+    "verbal": 115,
+    "material": 151,
+    "goldsteinMean": 0.21
+   },
+   {
+    "t": "2026-12-24T07:00:00.000Z",
+    "total": 763,
+    "verbal": 74,
+    "material": 91,
+    "goldsteinMean": 0.85
+   },
+   {
+    "t": "2026-12-24T07:15:00.000Z",
+    "total": 553,
+    "verbal": 70,
+    "material": 35,
+    "goldsteinMean": 1.09
+   },
+   {
+    "t": "2026-12-24T07:30:00.000Z",
+    "total": 828,
+    "verbal": 96,
+    "material": 78,
+    "goldsteinMean": 1.07
+   },
+   {
+    "t": "2026-12-24T07:45:00.000Z",
+    "total": 876,
+    "verbal": 75,
+    "material": 82,
+    "goldsteinMean": 1.36
+   },
+   {
+    "t": "2026-12-24T08:00:00.000Z",
+    "total": 960,
+    "verbal": 126,
+    "material": 138,
+    "goldsteinMean": 0.37
+   },
+   {
+    "t": "2026-12-24T08:15:00.000Z",
+    "total": 564,
+    "verbal": 77,
+    "material": 61,
+    "goldsteinMean": 1.22
+   },
+   {
+    "t": "2026-12-24T08:30:00.000Z",
+    "total": 1036,
+    "verbal": 184,
+    "material": 116,
+    "goldsteinMean": 0.44
+   },
+   {
+    "t": "2026-12-24T08:45:00.000Z",
+    "total": 1029,
+    "verbal": 136,
+    "material": 152,
+    "goldsteinMean": 0.37
+   },
+   {
+    "t": "2026-12-24T09:00:00.000Z",
+    "total": 740,
+    "verbal": 107,
+    "material": 98,
+    "goldsteinMean": 0.56
+   },
+   {
+    "t": "2026-12-24T09:15:00.000Z",
+    "total": 1038,
+    "verbal": 152,
+    "material": 134,
+    "goldsteinMean": 0.49
+   },
+   {
+    "t": "2026-12-24T09:30:00.000Z",
+    "total": 788,
+    "verbal": 119,
+    "material": 120,
+    "goldsteinMean": 0.12
+   },
+   {
+    "t": "2026-12-24T09:45:00.000Z",
+    "total": 791,
+    "verbal": 136,
+    "material": 96,
+    "goldsteinMean": 0.54
+   },
+   {
+    "t": "2026-12-24T10:00:00.000Z",
+    "total": 700,
+    "verbal": 80,
+    "material": 109,
+    "goldsteinMean": 0.07
+   },
+   {
+    "t": "2026-12-24T10:15:00.000Z",
+    "total": 678,
+    "verbal": 57,
+    "material": 51,
+    "goldsteinMean": 1.41
+   },
+   {
+    "t": "2026-12-24T10:30:00.000Z",
+    "total": 889,
+    "verbal": 112,
+    "material": 147,
+    "goldsteinMean": 0.48
+   },
+   {
+    "t": "2026-12-24T10:45:00.000Z",
+    "total": 1112,
+    "verbal": 136,
+    "material": 131,
+    "goldsteinMean": 1.07
+   },
+   {
+    "t": "2026-12-24T11:00:00.000Z",
+    "total": 746,
+    "verbal": 81,
+    "material": 72,
+    "goldsteinMean": 0.93
+   },
+   {
+    "t": "2026-12-24T11:15:00.000Z",
+    "total": 926,
+    "verbal": 143,
+    "material": 181,
+    "goldsteinMean": -0.44
+   },
+   {
+    "t": "2026-12-24T11:30:00.000Z",
+    "total": 932,
+    "verbal": 194,
+    "material": 101,
+    "goldsteinMean": 0.09
+   },
+   {
+    "t": "2026-12-24T11:45:00.000Z",
+    "total": 821,
+    "verbal": 81,
+    "material": 105,
+    "goldsteinMean": 1.06
+   },
+   {
+    "t": "2026-12-24T12:00:00.000Z",
+    "total": 818,
+    "verbal": 89,
+    "material": 57,
+    "goldsteinMean": 1.49
+   },
+   {
+    "t": "2026-12-24T12:15:00.000Z",
+    "total": 1111,
+    "verbal": 139,
+    "material": 114,
+    "goldsteinMean": 0.76
+   },
+   {
+    "t": "2026-12-24T12:30:00.000Z",
+    "total": 880,
+    "verbal": 120,
+    "material": 99,
+    "goldsteinMean": 0.92
+   },
+   {
+    "t": "2026-12-24T12:45:00.000Z",
+    "total": 1077,
+    "verbal": 174,
+    "material": 148,
+    "goldsteinMean": 0.56
+   },
+   {
+    "t": "2026-12-24T13:00:00.000Z",
+    "total": 1059,
+    "verbal": 124,
+    "material": 108,
+    "goldsteinMean": 1.07
+   },
+   {
+    "t": "2026-12-24T13:15:00.000Z",
+    "total": 794,
+    "verbal": 132,
+    "material": 99,
+    "goldsteinMean": 0.3
+   },
+   {
+    "t": "2026-12-24T13:30:00.000Z",
+    "total": 1733,
+    "verbal": 240,
+    "material": 197,
+    "goldsteinMean": 0.77
+   },
+   {
+    "t": "2026-12-24T13:45:00.000Z",
+    "total": 1229,
+    "verbal": 135,
+    "material": 152,
+    "goldsteinMean": 0.76
+   },
+   {
+    "t": "2026-12-24T14:00:00.000Z",
+    "total": 786,
+    "verbal": 111,
+    "material": 73,
+    "goldsteinMean": 0.78
+   },
+   {
+    "t": "2026-12-24T14:15:00.000Z",
+    "total": 1327,
+    "verbal": 166,
+    "material": 109,
+    "goldsteinMean": 0.98
+   },
+   {
+    "t": "2026-12-24T14:30:00.000Z",
+    "total": 838,
+    "verbal": 115,
+    "material": 115,
+    "goldsteinMean": 0.85
+   },
+   {
+    "t": "2026-12-24T14:45:00.000Z",
+    "total": 1257,
+    "verbal": 153,
+    "material": 150,
+    "goldsteinMean": 0.81
+   },
+   {
+    "t": "2026-12-24T15:00:00.000Z",
+    "total": 801,
+    "verbal": 117,
+    "material": 109,
+    "goldsteinMean": 0.28
+   },
+   {
+    "t": "2026-12-24T15:15:00.000Z",
+    "total": 856,
+    "verbal": 128,
+    "material": 106,
+    "goldsteinMean": 0.48
+   },
+   {
+    "t": "2026-12-24T15:30:00.000Z",
+    "total": 674,
+    "verbal": 95,
+    "material": 80,
+    "goldsteinMean": 0.43
+   },
+   {
+    "t": "2026-12-24T15:45:00.000Z",
+    "total": 852,
+    "verbal": 135,
+    "material": 116,
+    "goldsteinMean": 0.45
+   },
+   {
+    "t": "2026-12-24T16:00:00.000Z",
+    "total": 806,
+    "verbal": 110,
+    "material": 108,
+    "goldsteinMean": 0.36
+   },
+   {
+    "t": "2026-12-24T16:15:00.000Z",
+    "total": 979,
+    "verbal": 128,
+    "material": 115,
+    "goldsteinMean": 0.78
+   },
+   {
+    "t": "2026-12-24T16:30:00.000Z",
+    "total": 801,
+    "verbal": 98,
+    "material": 126,
+    "goldsteinMean": 0.39
+   },
+   {
+    "t": "2026-12-24T16:45:00.000Z",
+    "total": 890,
+    "verbal": 115,
+    "material": 139,
+    "goldsteinMean": 0.31
+   },
+   {
+    "t": "2026-12-24T17:00:00.000Z",
+    "total": 617,
+    "verbal": 92,
+    "material": 68,
+    "goldsteinMean": 0.64
+   },
+   {
+    "t": "2026-12-24T17:15:00.000Z",
+    "total": 1134,
+    "verbal": 145,
+    "material": 165,
+    "goldsteinMean": 0.4
+   },
+   {
+    "t": "2026-12-24T17:30:00.000Z",
+    "total": 1448,
+    "verbal": 271,
+    "material": 216,
+    "goldsteinMean": -0.05
+   },
+   {
+    "t": "2026-12-24T17:45:00.000Z",
+    "total": 856,
+    "verbal": 97,
+    "material": 96,
+    "goldsteinMean": 1.28
+   },
+   {
+    "t": "2026-12-24T18:00:00.000Z",
+    "total": 815,
+    "verbal": 111,
+    "material": 88,
+    "goldsteinMean": 1.05
+   },
+   {
+    "t": "2026-12-24T18:15:00.000Z",
+    "total": 817,
+    "verbal": 102,
+    "material": 85,
+    "goldsteinMean": 0.91
+   },
+   {
+    "t": "2026-12-24T18:30:00.000Z",
+    "total": 827,
+    "verbal": 139,
+    "material": 110,
+    "goldsteinMean": 0.32
+   },
+   {
+    "t": "2026-12-24T18:45:00.000Z",
+    "total": 599,
+    "verbal": 56,
+    "material": 85,
+    "goldsteinMean": 0.74
+   },
+   {
+    "t": "2026-12-24T19:00:00.000Z",
+    "total": 1134,
+    "verbal": 168,
+    "material": 148,
+    "goldsteinMean": 0.56
+   },
+   {
+    "t": "2026-12-24T19:15:00.000Z",
+    "total": 576,
+    "verbal": 63,
+    "material": 56,
+    "goldsteinMean": 1.39
+   },
+   {
+    "t": "2026-12-24T19:30:00.000Z",
+    "total": 565,
+    "verbal": 92,
+    "material": 66,
+    "goldsteinMean": 0.15
+   },
+   {
+    "t": "2026-12-24T19:45:00.000Z",
+    "total": 699,
+    "verbal": 123,
+    "material": 72,
+    "goldsteinMean": 0.61
+   },
+   {
+    "t": "2026-12-24T20:00:00.000Z",
+    "total": 513,
+    "verbal": 85,
+    "material": 49,
+    "goldsteinMean": 0.82
+   },
+   {
+    "t": "2026-12-24T20:15:00.000Z",
+    "total": 617,
+    "verbal": 68,
+    "material": 70,
+    "goldsteinMean": 0.98
+   },
+   {
+    "t": "2026-12-24T20:30:00.000Z",
+    "total": 915,
+    "verbal": 149,
+    "material": 125,
+    "goldsteinMean": 0.24
+   },
+   {
+    "t": "2026-12-24T20:45:00.000Z",
+    "total": 1095,
+    "verbal": 201,
+    "material": 152,
+    "goldsteinMean": -0.01
+   },
+   {
+    "t": "2026-12-24T21:00:00.000Z",
+    "total": 586,
+    "verbal": 96,
+    "material": 99,
+    "goldsteinMean": 0.2
+   },
+   {
+    "t": "2026-12-24T21:15:00.000Z",
+    "total": 585,
+    "verbal": 101,
+    "material": 75,
+    "goldsteinMean": 0.1
+   },
+   {
+    "t": "2026-12-24T21:30:00.000Z",
+    "total": 601,
+    "verbal": 51,
+    "material": 146,
+    "goldsteinMean": -0.23
+   },
+   {
+    "t": "2026-12-24T21:45:00.000Z",
+    "total": 804,
+    "verbal": 125,
+    "material": 92,
+    "goldsteinMean": 0.68
+   },
+   {
+    "t": "2026-12-24T22:00:00.000Z",
+    "total": 713,
+    "verbal": 87,
+    "material": 73,
+    "goldsteinMean": 1.05
+   },
+   {
+    "t": "2026-12-24T22:15:00.000Z",
+    "total": 504,
+    "verbal": 73,
+    "material": 54,
+    "goldsteinMean": 0.54
+   },
+   {
+    "t": "2026-12-24T22:30:00.000Z",
+    "total": 412,
+    "verbal": 55,
+    "material": 80,
+    "goldsteinMean": -0.4
+   },
+   {
+    "t": "2026-12-24T22:45:00.000Z",
+    "total": 414,
+    "verbal": 53,
+    "material": 85,
+    "goldsteinMean": -0.36
+   },
+   {
+    "t": "2026-12-24T23:00:00.000Z",
+    "total": 513,
+    "verbal": 95,
+    "material": 65,
+    "goldsteinMean": 0.13
+   },
+   {
+    "t": "2026-12-24T23:15:00.000Z",
+    "total": 368,
+    "verbal": 57,
+    "material": 32,
+    "goldsteinMean": 1.08
+   },
+   {
+    "t": "2026-12-24T23:30:00.000Z",
+    "total": 336,
+    "verbal": 66,
+    "material": 35,
+    "goldsteinMean": 0.56
+   },
+   {
+    "t": "2026-12-24T23:45:00.000Z",
+    "total": 450,
+    "verbal": 68,
+    "material": 73,
+    "goldsteinMean": -0.15
+   },
+   {
+    "t": "2026-12-25T00:00:00.000Z",
+    "total": 767,
+    "verbal": 125,
+    "material": 75,
+    "goldsteinMean": 0.52
+   },
+   {
+    "t": "2026-12-25T00:15:00.000Z",
+    "total": 974,
+    "verbal": 148,
+    "material": 121,
+    "goldsteinMean": 0.36
+   },
+   {
+    "t": "2026-12-25T00:30:00.000Z",
+    "total": 677,
+    "verbal": 87,
+    "material": 106,
+    "goldsteinMean": 0.46
+   },
+   {
+    "t": "2026-12-25T00:45:00.000Z",
+    "total": 822,
+    "verbal": 146,
+    "material": 80,
+    "goldsteinMean": 0.56
+   },
+   {
+    "t": "2026-12-25T01:00:00.000Z",
+    "total": 679,
+    "verbal": 70,
+    "material": 103,
+    "goldsteinMean": 0.31
+   },
+   {
+    "t": "2026-12-25T01:15:00.000Z",
+    "total": 484,
+    "verbal": 73,
+    "material": 64,
+    "goldsteinMean": 0.46
+   },
+   {
+    "t": "2026-12-25T01:30:00.000Z",
+    "total": 771,
+    "verbal": 112,
+    "material": 72,
+    "goldsteinMean": 0.77
+   },
+   {
+    "t": "2026-12-25T01:45:00.000Z",
+    "total": 455,
+    "verbal": 56,
+    "material": 88,
+    "goldsteinMean": -0.22
+   },
+   {
+    "t": "2026-12-25T02:00:00.000Z",
+    "total": 601,
+    "verbal": 69,
+    "material": 84,
+    "goldsteinMean": 0.78
+   },
+   {
+    "t": "2026-12-25T02:15:00.000Z",
+    "total": 490,
+    "verbal": 72,
+    "material": 83,
+    "goldsteinMean": -0.17
+   },
+   {
+    "t": "2026-12-25T02:30:00.000Z",
+    "total": 582,
+    "verbal": 69,
+    "material": 50,
+    "goldsteinMean": 1.55
+   },
+   {
+    "t": "2026-12-25T02:45:00.000Z",
+    "total": 449,
+    "verbal": 80,
+    "material": 63,
+    "goldsteinMean": 0.19
+   },
+   {
+    "t": "2026-12-25T03:00:00.000Z",
+    "total": 629,
+    "verbal": 104,
+    "material": 81,
+    "goldsteinMean": 0.45
+   },
+   {
+    "t": "2026-12-25T03:15:00.000Z",
+    "total": 832,
+    "verbal": 131,
+    "material": 132,
+    "goldsteinMean": -0.14
+   },
+   {
+    "t": "2026-12-25T03:30:00.000Z",
+    "total": 310,
+    "verbal": 35,
+    "material": 36,
+    "goldsteinMean": 0.51
+   },
+   {
+    "t": "2026-12-25T03:45:00.000Z",
+    "total": 525,
+    "verbal": 94,
+    "material": 51,
+    "goldsteinMean": 0.44
+   },
+   {
+    "t": "2026-12-25T04:00:00.000Z",
+    "total": 543,
+    "verbal": 59,
+    "material": 44,
+    "goldsteinMean": 1.48
+   },
+   {
+    "t": "2026-12-25T04:15:00.000Z",
+    "total": 411,
+    "verbal": 35,
+    "material": 41,
+    "goldsteinMean": 0.88
+   },
+   {
+    "t": "2026-12-25T04:30:00.000Z",
+    "total": 491,
+    "verbal": 50,
+    "material": 73,
+    "goldsteinMean": 0.94
+   },
+   {
+    "t": "2026-12-25T04:45:00.000Z",
+    "total": 423,
+    "verbal": 52,
+    "material": 84,
+    "goldsteinMean": -0.17
+   },
+   {
+    "t": "2026-12-25T05:00:00.000Z",
+    "total": 594,
+    "verbal": 75,
+    "material": 63,
+    "goldsteinMean": 0.98
+   },
+   {
+    "t": "2026-12-25T05:15:00.000Z",
+    "total": 611,
+    "verbal": 57,
+    "material": 54,
+    "goldsteinMean": 1.57
+   },
+   {
+    "t": "2026-12-25T05:30:00.000Z",
+    "total": 419,
+    "verbal": 36,
+    "material": 88,
+    "goldsteinMean": -0.07
+   },
+   {
+    "t": "2026-12-25T05:45:00.000Z",
+    "total": 459,
+    "verbal": 48,
+    "material": 51,
+    "goldsteinMean": 1.11
+   },
+   {
+    "t": "2026-12-25T06:00:00.000Z",
+    "total": 616,
+    "verbal": 82,
+    "material": 78,
+    "goldsteinMean": 0.94
+   },
+   {
+    "t": "2026-12-25T06:15:00.000Z",
+    "total": 717,
+    "verbal": 135,
+    "material": 56,
+    "goldsteinMean": 0.93
+   },
+   {
+    "t": "2026-12-25T06:30:00.000Z",
+    "total": 436,
+    "verbal": 54,
+    "material": 74,
+    "goldsteinMean": 0.24
+   },
+   {
+    "t": "2026-12-25T06:45:00.000Z",
+    "total": 540,
+    "verbal": 55,
+    "material": 36,
+    "goldsteinMean": 1.47
+   },
+   {
+    "t": "2026-12-25T07:00:00.000Z",
+    "total": 566,
+    "verbal": 50,
+    "material": 65,
+    "goldsteinMean": 1.2
+   },
+   {
+    "t": "2026-12-25T07:15:00.000Z",
+    "total": 371,
+    "verbal": 55,
+    "material": 42,
+    "goldsteinMean": 0.59
+   },
+   {
+    "t": "2026-12-25T07:30:00.000Z",
+    "total": 309,
+    "verbal": 35,
+    "material": 36,
+    "goldsteinMean": 1.02
+   },
+   {
+    "t": "2026-12-25T07:45:00.000Z",
+    "total": 833,
+    "verbal": 126,
+    "material": 88,
+    "goldsteinMean": 0.6
+   },
+   {
+    "t": "2026-12-25T08:00:00.000Z",
+    "total": 642,
+    "verbal": 90,
+    "material": 65,
+    "goldsteinMean": 1.25
+   },
+   {
+    "t": "2026-12-25T08:15:00.000Z",
+    "total": 303,
+    "verbal": 48,
+    "material": 43,
+    "goldsteinMean": 0.32
+   },
+   {
+    "t": "2026-12-25T08:30:00.000Z",
+    "total": 647,
+    "verbal": 98,
+    "material": 78,
+    "goldsteinMean": 0.56
+   },
+   {
+    "t": "2026-12-25T08:45:00.000Z",
+    "total": 511,
+    "verbal": 49,
+    "material": 57,
+    "goldsteinMean": 1.29
+   },
+   {
+    "t": "2026-12-25T09:00:00.000Z",
+    "total": 595,
+    "verbal": 53,
+    "material": 130,
+    "goldsteinMean": -0.32
+   },
+   {
+    "t": "2026-12-25T09:15:00.000Z",
+    "total": 667,
+    "verbal": 117,
+    "material": 62,
+    "goldsteinMean": 0.51
+   },
+   {
+    "t": "2026-12-25T09:30:00.000Z",
+    "total": 496,
+    "verbal": 37,
+    "material": 59,
+    "goldsteinMean": 0.99
+   },
+   {
+    "t": "2026-12-25T09:45:00.000Z",
+    "total": 852,
+    "verbal": 122,
+    "material": 85,
+    "goldsteinMean": 1.05
+   },
+   {
+    "t": "2026-12-25T10:00:00.000Z",
+    "total": 819,
+    "verbal": 122,
+    "material": 117,
+    "goldsteinMean": 0.09
+   },
+   {
+    "t": "2026-12-25T10:15:00.000Z",
+    "total": 558,
+    "verbal": 65,
+    "material": 62,
+    "goldsteinMean": 1.13
+   },
+   {
+    "t": "2026-12-25T10:30:00.000Z",
+    "total": 390,
+    "verbal": 66,
+    "material": 42,
+    "goldsteinMean": 0.33
+   },
+   {
+    "t": "2026-12-25T10:45:00.000Z",
+    "total": 524,
+    "verbal": 77,
+    "material": 81,
+    "goldsteinMean": 0.39
+   },
+   {
+    "t": "2026-12-25T11:00:00.000Z",
+    "total": 490,
+    "verbal": 83,
+    "material": 71,
+    "goldsteinMean": 0.34
+   },
+   {
+    "t": "2026-12-25T11:15:00.000Z",
+    "total": 822,
+    "verbal": 129,
+    "material": 68,
+    "goldsteinMean": 0.76
+   },
+   {
+    "t": "2026-12-25T11:30:00.000Z",
+    "total": 697,
+    "verbal": 79,
+    "material": 102,
+    "goldsteinMean": 0.81
+   },
+   {
+    "t": "2026-12-25T11:45:00.000Z",
+    "total": 530,
+    "verbal": 63,
+    "material": 74,
+    "goldsteinMean": 0.6
+   },
+   {
+    "t": "2026-12-25T12:00:00.000Z",
+    "total": 1019,
+    "verbal": 141,
+    "material": 137,
+    "goldsteinMean": 0.08
+   },
+   {
+    "t": "2026-12-25T12:15:00.000Z",
+    "total": 713,
+    "verbal": 102,
+    "material": 115,
+    "goldsteinMean": 0
+   },
+   {
+    "t": "2026-12-25T12:30:00.000Z",
+    "total": 631,
+    "verbal": 80,
+    "material": 85,
+    "goldsteinMean": 0.42
+   },
+   {
+    "t": "2026-12-25T12:45:00.000Z",
+    "total": 884,
+    "verbal": 119,
+    "material": 107,
+    "goldsteinMean": 0.69
+   },
+   {
+    "t": "2026-12-25T13:00:00.000Z",
+    "total": 810,
+    "verbal": 96,
+    "material": 128,
+    "goldsteinMean": 0.29
+   },
+   {
+    "t": "2026-12-25T13:15:00.000Z",
+    "total": 732,
+    "verbal": 96,
+    "material": 114,
+    "goldsteinMean": 0.32
+   },
+   {
+    "t": "2026-12-25T13:30:00.000Z",
+    "total": 561,
+    "verbal": 80,
+    "material": 107,
+    "goldsteinMean": -0.43
+   },
+   {
+    "t": "2026-12-25T13:45:00.000Z",
+    "total": 607,
+    "verbal": 73,
+    "material": 69,
+    "goldsteinMean": 0.63
+   },
+   {
+    "t": "2026-12-25T14:00:00.000Z",
+    "total": 613,
+    "verbal": 78,
+    "material": 102,
+    "goldsteinMean": -0.1
+   },
+   {
+    "t": "2026-12-25T14:15:00.000Z",
+    "total": 418,
+    "verbal": 46,
+    "material": 44,
+    "goldsteinMean": 0.75
+   },
+   {
+    "t": "2026-12-25T14:30:00.000Z",
+    "total": 600,
+    "verbal": 80,
+    "material": 58,
+    "goldsteinMean": 0.97
+   },
+   {
+    "t": "2026-12-25T14:45:00.000Z",
+    "total": 534,
+    "verbal": 55,
+    "material": 95,
+    "goldsteinMean": 0.18
+   },
+   {
+    "t": "2026-12-25T15:00:00.000Z",
+    "total": 626,
+    "verbal": 90,
+    "material": 81,
+    "goldsteinMean": 0.45
+   },
+   {
+    "t": "2026-12-25T15:15:00.000Z",
+    "total": 560,
+    "verbal": 57,
+    "material": 67,
+    "goldsteinMean": 0.79
+   },
+   {
+    "t": "2026-12-25T15:30:00.000Z",
+    "total": 865,
+    "verbal": 114,
+    "material": 121,
+    "goldsteinMean": 0.79
+   },
+   {
+    "t": "2026-12-25T15:45:00.000Z",
+    "total": 886,
+    "verbal": 107,
+    "material": 204,
+    "goldsteinMean": -0.58
+   },
+   {
+    "t": "2026-12-25T16:00:00.000Z",
+    "total": 451,
+    "verbal": 82,
+    "material": 70,
+    "goldsteinMean": -0.38
+   },
+   {
+    "t": "2026-12-25T16:15:00.000Z",
+    "total": 702,
+    "verbal": 121,
+    "material": 71,
+    "goldsteinMean": 0.65
+   },
+   {
+    "t": "2026-12-25T16:30:00.000Z",
+    "total": 597,
+    "verbal": 79,
+    "material": 59,
+    "goldsteinMean": 0.46
+   },
+   {
+    "t": "2026-12-25T16:45:00.000Z",
+    "total": 691,
+    "verbal": 89,
+    "material": 97,
+    "goldsteinMean": -0.15
+   },
+   {
+    "t": "2026-12-25T17:00:00.000Z",
+    "total": 792,
+    "verbal": 78,
+    "material": 75,
+    "goldsteinMean": 0.95
+   },
+   {
+    "t": "2026-12-25T17:15:00.000Z",
+    "total": 609,
+    "verbal": 82,
+    "material": 71,
+    "goldsteinMean": 0.76
+   },
+   {
+    "t": "2026-12-25T17:30:00.000Z",
+    "total": 869,
+    "verbal": 100,
+    "material": 109,
+    "goldsteinMean": 0.63
+   },
+   {
+    "t": "2026-12-25T17:45:00.000Z",
+    "total": 819,
+    "verbal": 109,
+    "material": 143,
+    "goldsteinMean": -0.1
+   },
+   {
+    "t": "2026-12-25T18:00:00.000Z",
+    "total": 426,
+    "verbal": 50,
+    "material": 59,
+    "goldsteinMean": 0.44
+   },
+   {
+    "t": "2026-12-25T18:15:00.000Z",
+    "total": 528,
+    "verbal": 73,
+    "material": 77,
+    "goldsteinMean": 0.37
+   },
+   {
+    "t": "2026-12-25T18:30:00.000Z",
+    "total": 664,
+    "verbal": 99,
+    "material": 94,
+    "goldsteinMean": 0.26
+   },
+   {
+    "t": "2026-12-25T18:45:00.000Z",
+    "total": 564,
+    "verbal": 63,
+    "material": 70,
+    "goldsteinMean": 0.88
+   },
+   {
+    "t": "2026-12-25T19:00:00.000Z",
+    "total": 491,
+    "verbal": 64,
+    "material": 56,
+    "goldsteinMean": 0.24
+   },
+   {
+    "t": "2026-12-25T19:15:00.000Z",
+    "total": 303,
+    "verbal": 34,
+    "material": 44,
+    "goldsteinMean": 0.82
+   },
+   {
+    "t": "2026-12-25T19:30:00.000Z",
+    "total": 584,
+    "verbal": 69,
+    "material": 91,
+    "goldsteinMean": 0.16
+   },
+   {
+    "t": "2026-12-25T19:45:00.000Z",
+    "total": 514,
+    "verbal": 54,
+    "material": 78,
+    "goldsteinMean": 0.73
+   },
+   {
+    "t": "2026-12-25T20:00:00.000Z",
+    "total": 497,
+    "verbal": 80,
+    "material": 43,
+    "goldsteinMean": 0.76
+   },
+   {
+    "t": "2026-12-25T20:15:00.000Z",
+    "total": 405,
+    "verbal": 62,
+    "material": 65,
+    "goldsteinMean": 0.22
+   },
+   {
+    "t": "2026-12-25T20:30:00.000Z",
+    "total": 1079,
+    "verbal": 132,
+    "material": 188,
+    "goldsteinMean": 0.1
+   },
+   {
+    "t": "2026-12-25T20:45:00.000Z",
+    "total": 601,
+    "verbal": 77,
+    "material": 94,
+    "goldsteinMean": 0.34
+   },
+   {
+    "t": "2026-12-25T21:00:00.000Z",
+    "total": 431,
+    "verbal": 61,
+    "material": 68,
+    "goldsteinMean": 0.08
+   },
+   {
+    "t": "2026-12-25T21:15:00.000Z",
+    "total": 352,
+    "verbal": 64,
+    "material": 53,
+    "goldsteinMean": -0.11
+   },
+   {
+    "t": "2026-12-25T21:30:00.000Z",
+    "total": 304,
+    "verbal": 30,
+    "material": 49,
+    "goldsteinMean": 0.22
+   },
+   {
+    "t": "2026-12-25T21:45:00.000Z",
+    "total": 439,
+    "verbal": 54,
+    "material": 34,
+    "goldsteinMean": 1.6
+   },
+   {
+    "t": "2026-12-25T22:00:00.000Z",
+    "total": 373,
+    "verbal": 55,
+    "material": 65,
+    "goldsteinMean": 0.22
+   },
+   {
+    "t": "2026-12-25T22:15:00.000Z",
+    "total": 478,
+    "verbal": 92,
+    "material": 73,
+    "goldsteinMean": -0.12
+   },
+   {
+    "t": "2026-12-25T22:30:00.000Z",
+    "total": 384,
+    "verbal": 86,
+    "material": 42,
+    "goldsteinMean": -0.07
+   },
+   {
+    "t": "2026-12-25T22:45:00.000Z",
+    "total": 502,
+    "verbal": 67,
+    "material": 52,
+    "goldsteinMean": 0.65
+   },
+   {
+    "t": "2026-12-25T23:00:00.000Z",
+    "total": 313,
+    "verbal": 47,
+    "material": 38,
+    "goldsteinMean": 0.33
+   },
+   {
+    "t": "2026-12-25T23:15:00.000Z",
+    "total": 284,
+    "verbal": 38,
+    "material": 39,
+    "goldsteinMean": 0.5
+   },
+   {
+    "t": "2026-12-25T23:30:00.000Z",
+    "total": 241,
+    "verbal": 35,
+    "material": 43,
+    "goldsteinMean": 0.31
+   },
+   {
+    "t": "2026-12-25T23:45:00.000Z",
+    "total": 358,
+    "verbal": 65,
+    "material": 55,
+    "goldsteinMean": 0.13
+   },
+   {
+    "t": "2026-12-26T00:00:00.000Z",
+    "total": 900,
+    "verbal": 131,
+    "material": 136,
+    "goldsteinMean": -0.18
+   },
+   {
+    "t": "2026-12-26T00:15:00.000Z",
+    "total": 512,
+    "verbal": 69,
+    "material": 64,
+    "goldsteinMean": 0.53
+   },
+   {
+    "t": "2026-12-26T00:30:00.000Z",
+    "total": 475,
+    "verbal": 86,
+    "material": 88,
+    "goldsteinMean": -0.41
+   },
+   {
+    "t": "2026-12-26T00:45:00.000Z",
+    "total": 427,
+    "verbal": 56,
+    "material": 58,
+    "goldsteinMean": 0.38
+   },
+   {
+    "t": "2026-12-26T01:00:00.000Z",
+    "total": 381,
+    "verbal": 53,
+    "material": 65,
+    "goldsteinMean": -0.17
+   },
+   {
+    "t": "2026-12-26T01:15:00.000Z",
+    "total": 685,
+    "verbal": 119,
+    "material": 100,
+    "goldsteinMean": -0.21
+   },
+   {
+    "t": "2026-12-26T01:30:00.000Z",
+    "total": 280,
+    "verbal": 43,
+    "material": 49,
+    "goldsteinMean": -0.45
+   },
+   {
+    "t": "2026-12-26T01:45:00.000Z",
+    "total": 357,
+    "verbal": 64,
+    "material": 56,
+    "goldsteinMean": 0.17
+   },
+   {
+    "t": "2026-12-26T02:00:00.000Z",
+    "total": 631,
+    "verbal": 75,
+    "material": 69,
+    "goldsteinMean": 1.02
+   },
+   {
+    "t": "2026-12-26T02:15:00.000Z",
+    "total": 476,
+    "verbal": 42,
+    "material": 54,
+    "goldsteinMean": 1.42
+   },
+   {
+    "t": "2026-12-26T02:30:00.000Z",
+    "total": 540,
+    "verbal": 78,
+    "material": 86,
+    "goldsteinMean": 0.27
+   },
+   {
+    "t": "2026-12-26T02:45:00.000Z",
+    "total": 308,
+    "verbal": 57,
+    "material": 39,
+    "goldsteinMean": 0.56
+   },
+   {
+    "t": "2026-12-26T03:00:00.000Z",
+    "total": 185,
+    "verbal": 40,
+    "material": 35,
+    "goldsteinMean": -0.78
+   },
+   {
+    "t": "2026-12-26T03:15:00.000Z",
+    "total": 224,
+    "verbal": 36,
+    "material": 26,
+    "goldsteinMean": 0.72
+   },
+   {
+    "t": "2026-12-26T03:30:00.000Z",
+    "total": 501,
+    "verbal": 79,
+    "material": 66,
+    "goldsteinMean": 0.29
+   },
+   {
+    "t": "2026-12-26T03:45:00.000Z",
+    "total": 276,
+    "verbal": 46,
+    "material": 58,
+    "goldsteinMean": -0.6
+   },
+   {
+    "t": "2026-12-26T04:00:00.000Z",
+    "total": 591,
+    "verbal": 90,
+    "material": 53,
+    "goldsteinMean": 0.49
+   },
+   {
+    "t": "2026-12-26T04:15:00.000Z",
+    "total": 405,
+    "verbal": 67,
+    "material": 75,
+    "goldsteinMean": -0.02
+   },
+   {
+    "t": "2026-12-26T04:30:00.000Z",
+    "total": 350,
+    "verbal": 57,
+    "material": 38,
+    "goldsteinMean": 0.36
+   },
+   {
+    "t": "2026-12-26T04:45:00.000Z",
+    "total": 331,
+    "verbal": 62,
+    "material": 40,
+    "goldsteinMean": 0.34
+   },
+   {
+    "t": "2026-12-26T05:00:00.000Z",
+    "total": 367,
+    "verbal": 49,
+    "material": 50,
+    "goldsteinMean": 0.29
+   },
+   {
+    "t": "2026-12-26T05:15:00.000Z",
+    "total": 314,
+    "verbal": 54,
+    "material": 49,
+    "goldsteinMean": -0.01
+   },
+   {
+    "t": "2026-12-26T05:30:00.000Z",
+    "total": 541,
+    "verbal": 94,
+    "material": 83,
+    "goldsteinMean": 0.28
+   },
+   {
+    "t": "2026-12-26T05:45:00.000Z",
+    "total": 272,
+    "verbal": 33,
+    "material": 34,
+    "goldsteinMean": 0.66
+   },
+   {
+    "t": "2026-12-26T06:00:00.000Z",
+    "total": 300,
+    "verbal": 29,
+    "material": 60,
+    "goldsteinMean": -0.26
+   },
+   {
+    "t": "2026-12-26T06:15:00.000Z",
+    "total": 714,
+    "verbal": 125,
+    "material": 106,
+    "goldsteinMean": -0.13
+   },
+   {
+    "t": "2026-12-26T06:30:00.000Z",
+    "total": 546,
+    "verbal": 73,
+    "material": 94,
+    "goldsteinMean": 0.19
+   },
+   {
+    "t": "2026-12-26T06:45:00.000Z",
+    "total": 382,
+    "verbal": 44,
+    "material": 37,
+    "goldsteinMean": 0.99
+   },
+   {
+    "t": "2026-12-26T07:00:00.000Z",
+    "total": 358,
+    "verbal": 71,
+    "material": 47,
+    "goldsteinMean": 0.17
+   },
+   {
+    "t": "2026-12-26T07:15:00.000Z",
+    "total": 543,
+    "verbal": 71,
+    "material": 89,
+    "goldsteinMean": 0.05
+   },
+   {
+    "t": "2026-12-26T07:30:00.000Z",
+    "total": 729,
+    "verbal": 89,
+    "material": 70,
+    "goldsteinMean": 1.18
+   },
+   {
+    "t": "2026-12-26T07:45:00.000Z",
+    "total": 684,
+    "verbal": 109,
+    "material": 100,
+    "goldsteinMean": 0.2
+   },
+   {
+    "t": "2026-12-26T08:00:00.000Z",
+    "total": 554,
+    "verbal": 81,
+    "material": 71,
+    "goldsteinMean": 0.25
+   },
+   {
+    "t": "2026-12-26T08:15:00.000Z",
+    "total": 543,
+    "verbal": 83,
+    "material": 61,
+    "goldsteinMean": 0.82
+   },
+   {
+    "t": "2026-12-26T08:30:00.000Z",
+    "total": 558,
+    "verbal": 84,
+    "material": 53,
+    "goldsteinMean": 0.86
+   },
+   {
+    "t": "2026-12-26T08:45:00.000Z",
+    "total": 517,
+    "verbal": 79,
+    "material": 62,
+    "goldsteinMean": 0.62
+   },
+   {
+    "t": "2026-12-26T09:00:00.000Z",
+    "total": 414,
+    "verbal": 50,
+    "material": 82,
+    "goldsteinMean": -0.13
+   },
+   {
+    "t": "2026-12-26T09:15:00.000Z",
+    "total": 771,
+    "verbal": 112,
+    "material": 118,
+    "goldsteinMean": 0.24
+   },
+   {
+    "t": "2026-12-26T09:30:00.000Z",
+    "total": 678,
+    "verbal": 116,
+    "material": 144,
+    "goldsteinMean": -0.63
+   },
+   {
+    "t": "2026-12-26T09:45:00.000Z",
+    "total": 364,
+    "verbal": 70,
+    "material": 57,
+    "goldsteinMean": -0.1
+   },
+   {
+    "t": "2026-12-26T10:00:00.000Z",
+    "total": 438,
+    "verbal": 57,
+    "material": 89,
+    "goldsteinMean": -0.44
+   },
+   {
+    "t": "2026-12-26T10:15:00.000Z",
+    "total": 681,
+    "verbal": 88,
+    "material": 124,
+    "goldsteinMean": 0.16
+   },
+   {
+    "t": "2026-12-26T10:30:00.000Z",
+    "total": 412,
+    "verbal": 66,
+    "material": 61,
+    "goldsteinMean": 0.23
+   },
+   {
+    "t": "2026-12-26T10:45:00.000Z",
+    "total": 619,
+    "verbal": 104,
+    "material": 125,
+    "goldsteinMean": -0.68
+   },
+   {
+    "t": "2026-12-26T11:00:00.000Z",
+    "total": 509,
+    "verbal": 89,
+    "material": 51,
+    "goldsteinMean": 0.55
+   },
+   {
+    "t": "2026-12-26T11:15:00.000Z",
+    "total": 679,
+    "verbal": 120,
+    "material": 115,
+    "goldsteinMean": -0.59
+   },
+   {
+    "t": "2026-12-26T11:30:00.000Z",
+    "total": 724,
+    "verbal": 124,
+    "material": 88,
+    "goldsteinMean": 0.38
+   },
+   {
+    "t": "2026-12-26T11:45:00.000Z",
+    "total": 1213,
+    "verbal": 164,
+    "material": 167,
+    "goldsteinMean": 0.72
+   },
+   {
+    "t": "2026-12-26T12:00:00.000Z",
+    "total": 479,
+    "verbal": 93,
+    "material": 54,
+    "goldsteinMean": 0.56
+   },
+   {
+    "t": "2026-12-26T12:15:00.000Z",
+    "total": 911,
+    "verbal": 105,
+    "material": 96,
+    "goldsteinMean": 0.71
+   },
+   {
+    "t": "2026-12-26T12:30:00.000Z",
+    "total": 663,
+    "verbal": 94,
+    "material": 93,
+    "goldsteinMean": 0.13
+   },
+   {
+    "t": "2026-12-26T12:45:00.000Z",
+    "total": 543,
+    "verbal": 100,
+    "material": 98,
+    "goldsteinMean": -0.44
+   },
+   {
+    "t": "2026-12-26T13:00:00.000Z",
+    "total": 564,
+    "verbal": 72,
+    "material": 85,
+    "goldsteinMean": 0.5
+   },
+   {
+    "t": "2026-12-26T13:15:00.000Z",
+    "total": 543,
+    "verbal": 74,
+    "material": 89,
+    "goldsteinMean": 0.28
+   },
+   {
+    "t": "2026-12-26T13:30:00.000Z",
+    "total": 388,
+    "verbal": 62,
+    "material": 50,
+    "goldsteinMean": 0.48
+   },
+   {
+    "t": "2026-12-26T13:45:00.000Z",
+    "total": 494,
+    "verbal": 78,
+    "material": 86,
+    "goldsteinMean": -0.14
+   },
+   {
+    "t": "2026-12-26T14:00:00.000Z",
+    "total": 1073,
+    "verbal": 137,
+    "material": 168,
+    "goldsteinMean": 0.12
+   },
+   {
+    "t": "2026-12-26T14:15:00.000Z",
+    "total": 562,
+    "verbal": 86,
+    "material": 113,
+    "goldsteinMean": -0.65
+   },
+   {
+    "t": "2026-12-26T14:30:00.000Z",
+    "total": 796,
+    "verbal": 109,
+    "material": 189,
+    "goldsteinMean": -0.66
+   },
+   {
+    "t": "2026-12-26T14:45:00.000Z",
+    "total": 383,
+    "verbal": 47,
+    "material": 64,
+    "goldsteinMean": 0.35
+   },
+   {
+    "t": "2026-12-26T15:00:00.000Z",
+    "total": 933,
+    "verbal": 142,
+    "material": 130,
+    "goldsteinMean": 0.28
+   },
+   {
+    "t": "2026-12-26T15:15:00.000Z",
+    "total": 578,
+    "verbal": 89,
+    "material": 109,
+    "goldsteinMean": 0.07
+   },
+   {
+    "t": "2026-12-26T15:30:00.000Z",
+    "total": 585,
+    "verbal": 76,
+    "material": 98,
+    "goldsteinMean": -0.2
+   },
+   {
+    "t": "2026-12-26T15:45:00.000Z",
+    "total": 718,
+    "verbal": 94,
+    "material": 131,
+    "goldsteinMean": -0.32
+   },
+   {
+    "t": "2026-12-26T16:00:00.000Z",
+    "total": 578,
+    "verbal": 108,
+    "material": 90,
+    "goldsteinMean": -0.38
+   },
+   {
+    "t": "2026-12-26T16:15:00.000Z",
+    "total": 752,
+    "verbal": 101,
+    "material": 98,
+    "goldsteinMean": 0.59
+   },
+   {
+    "t": "2026-12-26T16:30:00.000Z",
+    "total": 398,
+    "verbal": 60,
+    "material": 79,
+    "goldsteinMean": -0.38
+   },
+   {
+    "t": "2026-12-26T16:45:00.000Z",
+    "total": 524,
+    "verbal": 74,
+    "material": 71,
+    "goldsteinMean": 0.34
+   }
+  ]
+ }
+}

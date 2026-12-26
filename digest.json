@@ -1,0 +1,116 @@
+{
+ "id": "digest",
+ "source": {
+  "name": "AI-generated summary (claude-sonnet-5-5)",
+  "url": "https://www.anthropic.com/",
+  "license": null
+ },
+ "status": "ok",
+ "fetchedAt": "2026-12-26T05:24:30.366Z",
+ "lastSuccessAt": "2026-12-26T05:24:30.366Z",
+ "error": null,
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "inputTokens": 1805,
+  "outputTokens": 590
+ },
+ "attempts": 1,
+ "firstAttemptDropped": [],
+ "droppedParagraphs": [],
+ "droppedIds": [],
+ "data": {
+  "label": "AI-generated",
+  "paragraphs": [
+   {
+    "text": "In today's headlines on conflict, ibtimes.co.uk reports that Zelenskyy says Russia violated a Christmas ceasefire, with drone and artillery fire leaving dead and wounded. lbc.co.uk reports Ukrainian soldiers welcomed the ceasefire but called it a brief respite, as both sides face accusations of violations.",
+    "sources": [
+     {
+      "title": "Zelenskyy Says Russia Violated Christmas Ceasefire as Drone and Artillery Fire Left Dead and Wounded",
+      "source": "ibtimes.co.uk",
+      "url": "https://www.ibtimes.co.uk/zelenskyy-accuses-russia-christmas-ceasefire-violations-1840865"
+     },
+     {
+      "title": "Ukrainian soldiers welcome Christmas ceasefire but call it a brief respite-as both sides face accusations of violations",
+      "source": "lbc.co.uk",
+      "url": "https://www.lbc.co.uk/article/ukraine-russia-ceasefire-christmas-violations-5HjdptT_2/"
+     }
+    ]
+   },
+   {
+    "text": "jns.org and haaretz.com report an IDF probe found Gaza hostage Tamir Nimrodi was likely killed in an Israeli airstrike. Haaretz adds this was two days after his Oct. 7 abduction. clickorlando.com reports Israel says a soldier was likely killed by Israeli strikes after being abducted by Hamas.",
+    "sources": [
+     {
+      "title": "IDF probe: Gaza hostage Tamir Nimrodi was likely killed in Israeli airstrike",
+      "source": "jns.org",
+      "url": "https://www.jns.org/news/israel-news/idf-probe-gaza-hostage-tamir-nimrodi-was-likely-killed-in-israeli-airstrike"
+     },
+     {
+      "title": "Israel says soldier likely killed by Israeli strikes after abducted by Hamas, and other Mideast news",
+      "source": "clickorlando.com",
+      "url": "https://www.clickorlando.com/news/world/2026/12/25/israel-says-soldier-likely-killed-by-israeli-strikes-after-abducted-by-hamas-and-other-mideast-news/"
+     },
+     {
+      "title": "IDF Probe Finds Hostage Tamir Nimrodi Was Likely Killed in Gaza Airstrike Two Days After Oct. 7 Abduction",
+      "source": "haaretz.com",
+      "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-25/ty-article/.premium/idf-probe-finds-hostage-likely-killed-in-gaza-airstrike-two-days-after-october-7/000001a2-ac03-d5f3-a9f3-bfb35f4b0000"
+     }
+    ]
+   },
+   {
+    "text": "On work and AI, wsj.com (via Hacker News) carries a piece describing a silent hiring freeze rather than mass layoffs. theregister.com (via Hacker News) reports AI layoffs could deprive the UK of enough tax to pay all the bills. npr.org asks whether the U.S. can better prepare for AI, and reuters.com reports AI anxiety moving from layoff worries to existential fears.",
+    "sources": [
+     {
+      "title": "The AI Job Destroyer Isn't Mass Layoffs, but a Silent Hiring Freeze",
+      "source": "wsj.com (via Hacker News)",
+      "url": "https://www.wsj.com/tech/ai/ai-job-market-3f8b974b"
+     },
+     {
+      "title": "AI layoffs could deprive the UK of enough tax to pay all the bills",
+      "source": "theregister.com (via Hacker News)",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/22/ai-layoffs-could-deprive-the-uk-of-enough-tax-to-pay-all-the-bills/5317982"
+     },
+     {
+      "title": "'China Shock' in 2000s led to mass layoffs. Can the U.S. better prepare for AI?",
+      "source": "npr.org (via Hacker News)",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai"
+     },
+     {
+      "title": "AI anxiety moves from layoff worries to existential fears",
+      "source": "reuters.com (via Hacker News)",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/ai-anxiety-moves-layoff-worries-existential-fears-2026-12-16/"
+     }
+    ]
+   },
+   {
+    "text": "The USGS recorded an M7.1 earthquake east of Hokkaido, Japan, an M5.8 quake 34 km ESE of Erciş, Turkey, an M5.4 quake 75 km ENE of Dingxi, China, an M5.2 quake 8 km NNW of Minto, Alaska, and an M3.6 quake 9 km WSW of Hermosa Beach, CA.",
+    "sources": [
+     {
+      "title": "M5.8 earthquake — 34 km ESE of Erciş, Turkey",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn"
+     },
+     {
+      "title": "M7.1 earthquake — East of Hokkaido, Japan",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727"
+     },
+     {
+      "title": "M5.4 earthquake — 75 km ENE of Dingxi, China",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
+     },
+     {
+      "title": "M5.2 earthquake — 8 km NNW of Minto, Alaska",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv"
+     },
+     {
+      "title": "M3.6 earthquake — 9 km WSW of Hermosa Beach, CA",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586944"
+     }
+    ]
+   }
+  ]
+ }
+}
