@@ -1,0 +1,505 @@
+{
+ "id": "gdelt-doc",
+ "source": {
+  "name": "GDELT Project — DOC 2.0 API",
+  "url": "https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/",
+  "license": "Free to use with attribution to the GDELT Project"
+ },
+ "status": "partial",
+ "fetchedAt": "2027-01-02T14:07:50.715Z",
+ "lastSuccessAt": "2027-01-02T14:07:50.715Z",
+ "error": null,
+ "queriesOk": 2,
+ "queriesTotal": 5,
+ "data": {
+  "queries": {
+   "conflictHeadlines": {
+    "key": "conflictHeadlines",
+    "mode": "artlist",
+    "query": "(\"armed conflict\" OR airstrike OR shelling) sourcelang:english",
+    "timespan": "24h",
+    "label": null,
+    "status": "ok",
+    "fetchedAt": "2027-01-02T14:08:05.664Z",
+    "error": null,
+    "items": [
+     {
+      "title": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says – Ghanamma. com",
+      "domain": "ghanamma.com",
+      "language": "English",
+      "date": "2027-01-02T13:45:00Z",
+      "url": "https://www.ghanamma.com/2027/01/02/russian-attacks-killed-six-in-ukraine-during-new-year-ceasefire-kyiv-says/"
+     },
+     {
+      "title": "Israel, Iran and Syria close airspace after US - Israeli strikes; US raises travel warning - International",
+      "domain": "dailymirror.lk",
+      "language": "English",
+      "date": "2027-01-02T13:00:00Z",
+      "url": "https://www.dailymirror.lk/breaking-news/Israel-Iran-and-Syria-close-airspace-after-US-Israeli-strikes-US-raises-travel-warning/108-358556"
+     },
+     {
+      "title": "New Year Truce: 9,775 Russian Violations Recorded, 16 Civilians Killed, Ukraine Says",
+      "domain": "kyivpost.com",
+      "language": "English",
+      "date": "2027-01-02T13:00:00Z",
+      "url": "https://www.kyivpost.com/post/94360"
+     },
+     {
+      "title": "Israel and US launch strikes on Iran as Irish citizens urged to avoid travelling to the wider region - Highland Radio",
+      "domain": "highlandradio.com",
+      "language": "English",
+      "date": "2027-01-02T13:00:00Z",
+      "url": "https://highlandradio.com/2027/01/02/israel-and-us-launch-strikes-on-iran-as-irish-citizens-urged-to-avoid-travelling-to-the-wider-region/"
+     },
+     {
+      "title": "US and Israel target Iran leaders as Iranian drone debris kills 12 in Saudi Arabia | World",
+      "domain": "rockymounttelegram.com",
+      "language": "English",
+      "date": "2027-01-02T13:00:00Z",
+      "url": "http://www.rockymounttelegram.com/news/world/us-and-israel-target-iran-s-leaders-as-iranian-drone-debris-kills-12-in-saudi/article_26e79529-0e97-562a-992f-1bffe9902124.html"
+     },
+     {
+      "title": "US and Israel target Iran leadership in overnight strikes relaunching unpopular war",
+      "domain": "asiaone.com",
+      "language": "English",
+      "date": "2027-01-02T12:30:00Z",
+      "url": "https://www.asiaone.com/world/us-and-israel-target-irans-leadership-overnight-strikes-relaunching-unpopular-war"
+     },
+     {
+      "title": "TIMELINE – 10 months of war: How US - Israeli conflict with Iran unfolded",
+      "domain": "aa.com.tr",
+      "language": "English",
+      "date": "2027-01-02T12:15:00Z",
+      "url": "https://aa.com.tr/en/us-israel-iran-war/timeline-10-months-of-war-how-us-israeli-conflict-with-iran-unfolded/4179427"
+     },
+     {
+      "title": "Nearly 100 people killed in US and Israeli strikes in Iran Saturday, health ministry says – KTBB News, Weather, Talk",
+      "domain": "ktbb.com",
+      "language": "English",
+      "date": "2027-01-02T12:15:00Z",
+      "url": "https://ktbb.com/post/?p=1571594"
+     },
+     {
+      "title": "Nearly 100 people killed in US and Israeli strikes in Iran Saturday, health ministry says",
+      "domain": "dailyadvance.com",
+      "language": "English",
+      "date": "2027-01-02T12:15:00Z",
+      "url": "http://www.dailyadvance.com/news/world/nearly-100-people-killed-in-us-and-israeli-strikes-in-iran-saturday-health-ministry-says/article_14c6617f-453b-589e-b216-4e6d00a032f7.html"
+     },
+     {
+      "title": "US - Iran news today: Nearly 100 people killed, 389 hurt, in US and Israeli strikes in Iran, Iran health ministry says",
+      "domain": "abc7chicago.com",
+      "language": "English",
+      "date": "2027-01-02T12:00:00Z",
+      "url": "https://abc7chicago.com/post/us-iran-news-today-embassy-doha-damaged-drone-attack-conflict-spreads-gulf-region/20222028/"
+     }
+    ]
+   },
+   "aiLayoffHeadlines": {
+    "key": "aiLayoffHeadlines",
+    "mode": "artlist",
+    "query": "(layoffs OR \"job cuts\") (\"artificial intelligence\" OR automation) sourcelang:english",
+    "timespan": "72h",
+    "label": null,
+    "status": "stale",
+    "fetchedAt": "2027-01-02T09:08:30.983Z",
+    "error": "fetch failed",
+    "items": [
+     {
+      "title": "New State Laws Mandate Firms Disclose AI Layoffs, Provide Human Help",
+      "domain": "businessinsider.com",
+      "language": "English",
+      "date": "2027-01-01T18:45:00Z",
+      "url": "https://www.businessinsider.com/new-state-laws-mandate-companies-disclose-ai-layoffs-human-service-2027-1"
+     },
+     {
+      "title": "Bay Area tech layoffs continue as Vanta and Broadcom issue filings",
+      "domain": "nypost.com",
+      "language": "English",
+      "date": "2026-12-31T14:45:00Z",
+      "url": "https://nypost.com/2026/12/31/us-news/bay-area-tech-layoffs-continue-as-vanta-and-broadcom-issue-filings/"
+     },
+     {
+      "title": "America 2026 corporate layoff wave: Which companies cut the most jobs?",
+      "domain": "americanbazaaronline.com",
+      "language": "English",
+      "date": "2026-12-31T14:15:00Z",
+      "url": "https://americanbazaaronline.com/2026/12/31/americas-2026-corporate-layoff-wave-495745/"
+     }
+    ]
+   },
+   "coverageArmedConflict": {
+    "key": "coverageArmedConflict",
+    "mode": "timelinevol",
+    "query": "\"armed conflict\"",
+    "timespan": "30d",
+    "label": "armed conflict",
+    "status": "ok",
+    "fetchedAt": "2027-01-02T14:08:55.230Z",
+    "error": null,
+    "items": [
+     {
+      "date": "2026-12-04",
+      "value": 0.2416
+     },
+     {
+      "date": "2026-12-05",
+      "value": 0.1214
+     },
+     {
+      "date": "2026-12-06",
+      "value": 0.1819
+     },
+     {
+      "date": "2026-12-07",
+      "value": 0.2417
+     },
+     {
+      "date": "2026-12-08",
+      "value": 0.1513
+     },
+     {
+      "date": "2026-12-09",
+      "value": 0.1694
+     },
+     {
+      "date": "2026-12-10",
+      "value": 0.0803
+     },
+     {
+      "date": "2026-12-12",
+      "value": 0
+     },
+     {
+      "date": "2026-12-13",
+      "value": 0
+     },
+     {
+      "date": "2026-12-14",
+      "value": 0.0711
+     },
+     {
+      "date": "2026-12-15",
+      "value": 0.3571
+     },
+     {
+      "date": "2026-12-16",
+      "value": 0.0779
+     },
+     {
+      "date": "2026-12-17",
+      "value": 0.1721
+     },
+     {
+      "date": "2026-12-19",
+      "value": 0.1752
+     },
+     {
+      "date": "2026-12-20",
+      "value": 0.2274
+     },
+     {
+      "date": "2026-12-21",
+      "value": 0.1072
+     },
+     {
+      "date": "2026-12-22",
+      "value": 0.0388
+     },
+     {
+      "date": "2026-12-23",
+      "value": 0.2329
+     },
+     {
+      "date": "2026-12-24",
+      "value": 0.0842
+     },
+     {
+      "date": "2026-12-25",
+      "value": 0.1083
+     },
+     {
+      "date": "2026-12-26",
+      "value": 0.0902
+     },
+     {
+      "date": "2026-12-27",
+      "value": 0.1312
+     },
+     {
+      "date": "2026-12-28",
+      "value": 0.1143
+     },
+     {
+      "date": "2026-12-29",
+      "value": 0.1513
+     },
+     {
+      "date": "2026-12-30",
+      "value": 0.1004
+     },
+     {
+      "date": "2026-12-31",
+      "value": 0.082
+     },
+     {
+      "date": "2027-01-01",
+      "value": 0.0826
+     },
+     {
+      "date": "2027-01-02",
+      "value": 0.2608
+     }
+    ]
+   },
+   "coverageCeasefire": {
+    "key": "coverageCeasefire",
+    "mode": "timelinevol",
+    "query": "ceasefire",
+    "timespan": "30d",
+    "label": "ceasefire",
+    "status": "stale",
+    "fetchedAt": "2027-01-02T10:39:14.306Z",
+    "error": "HTTP 429 from api.gdeltproject.org: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset:",
+    "items": [
+     {
+      "date": "2026-12-04",
+      "value": 0.1798
+     },
+     {
+      "date": "2026-12-05",
+      "value": 0.5867
+     },
+     {
+      "date": "2026-12-06",
+      "value": 0.6366
+     },
+     {
+      "date": "2026-12-07",
+      "value": 0.4834
+     },
+     {
+      "date": "2026-12-08",
+      "value": 0.1261
+     },
+     {
+      "date": "2026-12-09",
+      "value": 0.1694
+     },
+     {
+      "date": "2026-12-10",
+      "value": 0.2812
+     },
+     {
+      "date": "2026-12-12",
+      "value": 0.3883
+     },
+     {
+      "date": "2026-12-13",
+      "value": 0.9159
+     },
+     {
+      "date": "2026-12-14",
+      "value": 1.2091
+     },
+     {
+      "date": "2026-12-15",
+      "value": 0.3247
+     },
+     {
+      "date": "2026-12-16",
+      "value": 0.2672
+     },
+     {
+      "date": "2026-12-17",
+      "value": 0.2212
+     },
+     {
+      "date": "2026-12-19",
+      "value": 0.5256
+     },
+     {
+      "date": "2026-12-20",
+      "value": 0.9665
+     },
+     {
+      "date": "2026-12-21",
+      "value": 0.2911
+     },
+     {
+      "date": "2026-12-22",
+      "value": 0.291
+     },
+     {
+      "date": "2026-12-23",
+      "value": 0.7987
+     },
+     {
+      "date": "2026-12-24",
+      "value": 1.3118
+     },
+     {
+      "date": "2026-12-25",
+      "value": 0.9207
+     },
+     {
+      "date": "2026-12-26",
+      "value": 1.1271
+     },
+     {
+      "date": "2026-12-27",
+      "value": 1.1351
+     },
+     {
+      "date": "2026-12-28",
+      "value": 0.628
+     },
+     {
+      "date": "2026-12-29",
+      "value": 0.5247
+     },
+     {
+      "date": "2026-12-30",
+      "value": 0.755
+     },
+     {
+      "date": "2026-12-31",
+      "value": 0.9384
+     },
+     {
+      "date": "2027-01-01",
+      "value": 1.1224
+     },
+     {
+      "date": "2027-01-02",
+      "value": 1.1662
+     }
+    ]
+   },
+   "coverageSanctions": {
+    "key": "coverageSanctions",
+    "mode": "timelinevol",
+    "query": "sanctions",
+    "timespan": "30d",
+    "label": "sanctions",
+    "status": "stale",
+    "fetchedAt": "2027-01-02T12:09:41.258Z",
+    "error": "HTTP 429 from api.gdeltproject.org: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset:",
+    "items": [
+     {
+      "date": "2026-12-04",
+      "value": 1.2193
+     },
+     {
+      "date": "2026-12-05",
+      "value": 0.7485
+     },
+     {
+      "date": "2026-12-06",
+      "value": 0.8791
+     },
+     {
+      "date": "2026-12-07",
+      "value": 0.9323
+     },
+     {
+      "date": "2026-12-08",
+      "value": 1.3115
+     },
+     {
+      "date": "2026-12-09",
+      "value": 1.1245
+     },
+     {
+      "date": "2026-12-10",
+      "value": 1.3858
+     },
+     {
+      "date": "2026-12-12",
+      "value": 0.7767
+     },
+     {
+      "date": "2026-12-13",
+      "value": 0.5438
+     },
+     {
+      "date": "2026-12-14",
+      "value": 1.458
+     },
+     {
+      "date": "2026-12-15",
+      "value": 1.1039
+     },
+     {
+      "date": "2026-12-16",
+      "value": 1.0242
+     },
+     {
+      "date": "2026-12-17",
+      "value": 0.8358
+     },
+     {
+      "date": "2026-12-19",
+      "value": 0.5606
+     },
+     {
+      "date": "2026-12-20",
+      "value": 1.1939
+     },
+     {
+      "date": "2026-12-21",
+      "value": 1.1795
+     },
+     {
+      "date": "2026-12-22",
+      "value": 0.9216
+     },
+     {
+      "date": "2026-12-23",
+      "value": 0.7321
+     },
+     {
+      "date": "2026-12-24",
+      "value": 0.8545
+     },
+     {
+      "date": "2026-12-25",
+      "value": 1.3721
+     },
+     {
+      "date": "2026-12-26",
+      "value": 0.6763
+     },
+     {
+      "date": "2026-12-27",
+      "value": 1.3728
+     },
+     {
+      "date": "2026-12-28",
+      "value": 2.4883
+     },
+     {
+      "date": "2026-12-29",
+      "value": 1.6601
+     },
+     {
+      "date": "2026-12-30",
+      "value": 1.3547
+     },
+     {
+      "date": "2026-12-31",
+      "value": 0.9234
+     },
+     {
+      "date": "2027-01-01",
+      "value": 0.94
+     },
+     {
+      "date": "2027-01-02",
+      "value": 1.1896
+     }
+    ]
+   }
+  }
+ }
+}

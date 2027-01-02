@@ -1,0 +1,111 @@
+{
+ "id": "digest",
+ "source": {
+  "name": "AI-generated summary (claude-sonnet-5-5)",
+  "url": "https://www.anthropic.com/",
+  "license": null
+ },
+ "status": "ok",
+ "fetchedAt": "2027-01-02T05:24:17.515Z",
+ "lastSuccessAt": "2027-01-02T05:24:17.515Z",
+ "error": null,
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "inputTokens": 2214,
+  "outputTokens": 530
+ },
+ "attempts": 1,
+ "firstAttemptDropped": [],
+ "droppedParagraphs": [],
+ "droppedIds": [],
+ "data": {
+  "label": "AI-generated",
+  "paragraphs": [
+   {
+    "text": "In today's headlines on conflict, rte.ie reports at least 18 people killed after Israeli strikes in Gaza, and pakistantoday.com.pk reports Israeli strikes killed at least 18, described as the highest daily toll. news.az reports 13 Palestinians killed, rescuers say, while samaa.tv reports 12 killed, Palestinian officials say. news.az also reports Ukraine says six civilians were killed during a new year truce with Russia, and english.aawsat.com reports a Houthi offensive on Taiz met fierce resistance.",
+    "sources": [
+     {
+      "title": "Israeli strikes kill at least 18 in Gaza, highest daily toll",
+      "source": "pakistantoday.com.pk",
+      "url": "https://www.pakistantoday.com.pk/2027/01/01/israeli-strikes-kill-at-least-18-in-gaza-highest-daily-toll-under-eisenkot"
+     },
+     {
+      "title": "Ukraine reports six civilians killed during new year truce with Russia",
+      "source": "news.az",
+      "url": "https://news.az/news/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia"
+     },
+     {
+      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+      "source": "news.az",
+      "url": "https://news.az/news/israeli-strikes-kill-13-palestinians-in-gaza-rescuers-say"
+     },
+     {
+      "title": "At least 18 people killed after Israeli strikes in Gaza",
+      "source": "rte.ie",
+      "url": "https://www.rte.ie/news/middle-east/2027/0101/1604450-gaza-middle-east/"
+     },
+     {
+      "title": "Israeli strikes kill 12 people in Gaza, Palestinian officials say",
+      "source": "samaa.tv",
+      "url": "https://www.samaa.tv/2087363228-israeli-strikes-kill-12-people-in-gaza-palestinian-officials-say"
+     },
+     {
+      "title": "Houthi Offensive on Taiz Meets Fierce Resistance and Counterstrikes",
+      "source": "english.aawsat.com",
+      "url": "https://english.aawsat.com/arab-world/5359257-houthi-offensive-taiz-meets-fierce-resistance-and-counterstrikes"
+     }
+    ]
+   },
+   {
+    "text": "On work and AI, businessinsider.com reports new state laws mandate firms disclose AI layoffs and provide human help. reuters.com (via Hacker News) reports a US judge will not block Meta layoffs allegedly guided by AI tools. everycrsreport.com (via Hacker News) carries a report titled as finding reduced hiring rather than widespread layoffs, and nypost.com reports Vanta and Broadcom issued filings amid Bay Area tech layoffs.",
+    "sources": [
+     {
+      "title": "New State Laws Mandate Firms Disclose AI Layoffs, Provide Human Help",
+      "source": "businessinsider.com",
+      "url": "https://www.businessinsider.com/new-state-laws-mandate-companies-disclose-ai-layoffs-human-service-2027-1"
+     },
+     {
+      "title": "US judge will not block Meta layoffs allegedly guided by AI tools",
+      "source": "reuters.com (via Hacker News)",
+      "url": "https://www.reuters.com/legal/litigation/us-judge-will-not-block-meta-layoffs-allegedly-guided-by-ai-tools-2026-12-30/"
+     },
+     {
+      "title": "Impacts of AI on Labor Markets: Not Widespread Layoffs but Reduced Hiring",
+      "source": "everycrsreport.com (via Hacker News)",
+      "url": "https://www.everycrsreport.com/reports/IN12772.html"
+     },
+     {
+      "title": "Bay Area tech layoffs continue as Vanta and Broadcom issue filings",
+      "source": "nypost.com",
+      "url": "https://nypost.com/2026/12/31/us-news/bay-area-tech-layoffs-continue-as-vanta-and-broadcom-issue-filings/"
+     }
+    ]
+   },
+   {
+    "text": "The USGS recorded an M7.1 earthquake east of Hokkaido, Japan, an M5.8 earthquake 34 km ESE of Erciş, Turkey, an M5.4 earthquake 75 km ENE of Dingxi, China, and an M5.2 earthquake 8 km NNW of Minto, Alaska.",
+    "sources": [
+     {
+      "title": "M5.8 earthquake — 34 km ESE of Erciş, Turkey",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn"
+     },
+     {
+      "title": "M7.1 earthquake — East of Hokkaido, Japan",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727"
+     },
+     {
+      "title": "M5.4 earthquake — 75 km ENE of Dingxi, China",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
+     },
+     {
+      "title": "M5.2 earthquake — 8 km NNW of Minto, Alaska",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv"
+     }
+    ]
+   }
+  ]
+ }
+}
